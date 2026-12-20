@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "Bounded PDFium render/native UTF-8 comparison: 14 explicitly listed pages of 17. Same-assistant acquisition quality triage; not complete content review, numeric verification or independent authentication.",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "bytes": 1533301,
+  "pages": 17,
+  "low_text_pages": 1,
+  "visually_inspected_pages": 14,
+  "native_header_candidates": 0,
+  "parsed_email_occurrences": 0,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "unique_messages": null,
+  "ocr_performed": false,
+  "public_site_integrated": false,
+  "files": [
+    {
+      "file_id": "EFTA01262791",
+      "source_sha256": "aa3a884ddcfa9f3852bf1bf2cdb199647dd366685b6f1866a392be4cbfad18ba",
+      "pages": 7,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "inspected_page_text_sha256": {
+        "1": "41f29aa61d3a353f18f3374cb204d4632946dab155a9966e49ba2e28a932af6a",
+        "4": "d07821bd6f6b3e6ad33e7928badcefc7d42d9ece1ec233d30816d0f4f73f7574",
+        "5": "db8d2afeef122ace591f55881a01b386630f2a2d3876ff90cf4624dd013e78c4",
+        "7": "08af9fb4436a7c03f1451bcc8817782fb9bffb14bb03a5861a74d3a57d9e5c73"
+      },
+      "notes": "Compound application/order PDF: sampled pages 1,4,5,7 only. Application signature, order signature/stamp and form-version marker have distinct date roles. Native final-page date recognition is damaged, including the stamped date and crossed-out printed date; source-assisted OCR assessment needed on page 7. No primary date, legal-status or target-identity inference; not complete content review.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01280448",
+      "source_sha256": "f291024db09f3b0e64752032dd69ba13c4fcea4f70f87d727af7d784761ea638",
+      "pages": 2,
+      "low_text_pdf_pages": [
+        2
+      ],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "inspected_page_text_sha256": {
+        "1": "c52393a1622f360f0a5f79c624025293e4a7958c884af43b423336b62065de02",
+        "2": "dd4fdfdbd7d63d94f69726f8c76696c18d29589ba662420301c58fc53585a343"
+      },
+      "notes": "Two-page cheque front/back. Handwritten payee, amount and date are poorly captured on front despite substantial native noise; reverse has rotated endorsement handwriting largely absent from extraction and is the low-text page. Bounded OCR assessment needed on both pages with orientation considered. No verified transaction, settlement, identity or primary date; redactions remain unavailable.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01282042",
+      "source_sha256": "502a92a1e8f062ce965820ed8c293e2112822462652b07215f51d1703cf7fa73",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "b38b99f331b582a86559829f569d8b83dd69f3092db328277bd90df6f6bae528"
+      },
+      "notes": "Single-page completed tax form with redacted identifier and handwritten signature/date area. Native text corrupts printed form fields and omits handwritten date while retaining form-revision text. Assess signature/date region separately from template revision; no inferred identifier, authenticated signature or primary date. No native replacement.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01285837",
+      "source_sha256": "2de0b5473e24e1a4856d923f33c75f437fd4258eeca2e1d6b14abc387a597e67",
+      "pages": 4,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "inspected_page_text_sha256": {
+        "1": "805eb5f0736396e8dc61d93163d415f28423b3bf507c708f55065b382319c040",
+        "2": "945c8f0d137d1314de5b6ae7698f839915e3856bcae7d4f90d1d2bda924d953a",
+        "3": "54cacd6b7c3a758595f78312f1a4d72101d4a3c1566eb2aa27e371cecc1c1aaa",
+        "4": "8d6c83a7557e96d6852f8bed9efbd7b4d402fe0073eb69234ede68de6cfdf167"
+      },
+      "notes": "Four-page bank statement, all pages visually inspected for acquisition quality only. Transaction table reading order/columns flatten and numeric punctuation/digits are errorful; descriptions include source redactions. Reporting period, balance as-of dates and row dates must remain separate. Bounded OCR/table-layout assessment needed before numeric/date-role use; no verified transactions, associations or primary date assigned.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01288148",
+      "source_sha256": "110792ae852560cc4465a743f9cef3b9e9ebabbe58aed4b6d2c95c98ee1cf36a",
+      "pages": 3,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "inspected_page_text_sha256": {
+        "1": "57254c790156658453f4f9b3ae2969d1c658ef55c2080db67b47d6ca090a4c6f",
+        "2": "e0c8395996bff0b37ed18116726f0acf5de7a99f3675be065630c0932caa359f",
+        "3": "b11d2a3a1bbae1af0bb94c2b7e562fe4e91fbf1d70c05054872b081df511a385"
+      },
+      "notes": "Three-page bank statement, all pages visually inspected for acquisition quality only. Native beginning-balance recognition differs from visible digits, and tables/boilerplate have errors despite high text volume. Bounded source-assisted numeric/table assessment needed, especially page 1. Reporting period, balance as-of dates and transaction dates are distinct; no verified balances, transactions, identity or primary date.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    }
+  ]
+}
