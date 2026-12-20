@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "method": "Same-assistant visual source/native comparison of both one-page correspondence PDFs; no OCR needed for substantive/header scope, no independent authentication.",
+  "scope": "All four detected occurrences and complete bodies reviewed; four lossless partitions. Native ordering, attachment metadata and redaction artifacts preserved. No contact/identity/unique-message/primary-date promotion.",
+  "reviews": [
+    {
+      "file_id": "EFTA00072577",
+      "source_sha256": "582410c52c8bb937d43129a58d14cbf19939162ed3e53e5bdd8cc1046217cdbe",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "2dda485974931fbdd762434c688d23effe840248eb9e3d05c933914b20944bf8",
+      "record_id": "878ac9beffabe37364ed",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Both complete correspondence source pages/native UTF-8 layout compared; no OCR or native replacement",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Participants/addresses are redacted; native placeholder fragments do not identify them. Attachment header remains inside parser body and is separated as uncertain_header_continuation; DOCX filenames and dates do not acquire/authenticate contents or date the outer email. Native reading order places quoted closing Thanks after the signature although source displays it beside the request; the closing is retained as an authored-text candidate without reordering. Quoted request and short outer response do not prove production, attachment contents, identities or unique messages.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "f73bbbbfe6e20659615c42f0e18dd06d100d03c8fa9107385c8f6f72e85f9847",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "31cc84477a96fb6fb8ef69feb96772b3b82f2b3ff5b61dd9af2f401b9218eb68"
+        }
+      ],
+      "spans": [
+        {
+          "id": "878ac9beffabe37364ed-span-1",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 7,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "d40dec7227b0e0f9abc500365df6468c567e16681440278859f55127a33a402d"
+        },
+        {
+          "id": "878ac9beffabe37364ed-span-2",
+          "page": 1,
+          "line_start": 8,
+          "line_end": 8,
+          "kind": "authored_text_candidate",
+          "text_sha256": "01ded3fbc9ba4b983d97c5a8e9a0fd834ce2ede21b710535fb852677e435b8f0"
+        }
+      ],
+      "following_quoted_candidate_id": "9f07cfe51a3a258e3b6d"
+    },
+    {
+      "file_id": "EFTA00072577",
+      "source_sha256": "582410c52c8bb937d43129a58d14cbf19939162ed3e53e5bdd8cc1046217cdbe",
+      "source_page": 1,
+      "source_line": 9,
+      "visible_fingerprint": "74470d1425730d0fa6e9170f32ab5e37e173d56c5bc7ec9edd80a188c2e63e07",
+      "record_id": "9f07cfe51a3a258e3b6d",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Both complete correspondence source pages/native UTF-8 layout compared; no OCR or native replacement",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Participants/addresses are redacted; native placeholder fragments do not identify them. Attachment header remains inside parser body and is separated as uncertain_header_continuation; DOCX filenames and dates do not acquire/authenticate contents or date the outer email. Native reading order places quoted closing Thanks after the signature although source displays it beside the request; the closing is retained as an authored-text candidate without reordering. Quoted request and short outer response do not prove production, attachment contents, identities or unique messages.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "b38a0cfc19fd5c0e4e0e52ec11e68d716206b53371ad7b68681e321831e80438",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "31cc84477a96fb6fb8ef69feb96772b3b82f2b3ff5b61dd9af2f401b9218eb68"
+        }
+      ],
+      "spans": [
+        {
+          "id": "9f07cfe51a3a258e3b6d-span-1",
+          "page": 1,
+          "line_start": 14,
+          "line_end": 15,
+          "kind": "authored_text_candidate",
+          "text_sha256": "72d8e1da11af3de44749ef95838d97c5acc6dc154b24181db1d794585c4bb328"
+        },
+        {
+          "id": "9f07cfe51a3a258e3b6d-span-2",
+          "page": 1,
+          "line_start": 16,
+          "line_end": 21,
+          "kind": "signature",
+          "text_sha256": "5d01154e24307aa5b821fc7c0b95a25f1c50513d673b333c16da73817df899dc"
+        },
+        {
+          "id": "9f07cfe51a3a258e3b6d-span-3",
+          "page": 1,
+          "line_start": 22,
+          "line_end": 22,
+          "kind": "authored_text_candidate",
+          "text_sha256": "11dfba8f980e7ce31e5de46e0d0bb05246dee4e9ce923cc145ec0f661d608269"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00082123",
+      "source_sha256": "7efdcfd08e72f97739c3db980114098ee890e2d3a4c1222b089047385c00b063",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "f6431648b6fcb8b636586e008e3a20615e9e0145c13d53d8161ccd7289cc3030",
+      "record_id": "fe24a09040eff9234251",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Both complete correspondence source pages/native UTF-8 layout compared; no OCR or native replacement",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Redacted sender/recipient fields retain noisy native fragments; do not normalize them into identities. Outer request is separate from forwarded assertions and signature. Company/flight-record/interview/call statements are attributed source assertions, not independent proof of contact, records, helicopter operations or completed subpoena action. Source refusal-to-comment statement is preserved in context. No phone number was called and no legal/document instruction acted upon.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "f12659f9e08d5da4261995c9188cbdc5c34e6d4fe656dff53fe43d029d1f2f57",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "5c5d62c48d6055f1f191f6f18d67e865a023f03cde6199f62792d5c32e1b082a"
+        }
+      ],
+      "spans": [
+        {
+          "id": "fe24a09040eff9234251-span-1",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 6,
+          "kind": "authored_text_candidate",
+          "text_sha256": "f12659f9e08d5da4261995c9188cbdc5c34e6d4fe656dff53fe43d029d1f2f57"
+        }
+      ],
+      "following_quoted_candidate_id": "729ee66a46632e8cec6a"
+    },
+    {
+      "file_id": "EFTA00082123",
+      "source_sha256": "7efdcfd08e72f97739c3db980114098ee890e2d3a4c1222b089047385c00b063",
+      "source_page": 1,
+      "source_line": 8,
+      "visible_fingerprint": "165a82b754ff5bc0e48da6e672cad48e41f57c8a00bc00ea3e4de0e196eef443",
+      "record_id": "729ee66a46632e8cec6a",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Both complete correspondence source pages/native UTF-8 layout compared; no OCR or native replacement",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Redacted sender/recipient fields retain noisy native fragments; do not normalize them into identities. Outer request is separate from forwarded assertions and signature. Company/flight-record/interview/call statements are attributed source assertions, not independent proof of contact, records, helicopter operations or completed subpoena action. Source refusal-to-comment statement is preserved in context. No phone number was called and no legal/document instruction acted upon.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "008a74a85ca4db48f3ac59f574ce8954f59a1f7313ec7aec743d993170fe283f",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "5c5d62c48d6055f1f191f6f18d67e865a023f03cde6199f62792d5c32e1b082a"
+        }
+      ],
+      "spans": [
+        {
+          "id": "729ee66a46632e8cec6a-span-1",
+          "page": 1,
+          "line_start": 12,
+          "line_end": 16,
+          "kind": "forwarded_quote",
+          "text_sha256": "f06f532be8d4972088906da7d03e193b5935c6f1570833df2e5d2ddde0578cb7"
+        },
+        {
+          "id": "729ee66a46632e8cec6a-span-2",
+          "page": 1,
+          "line_start": 17,
+          "line_end": 21,
+          "kind": "signature",
+          "text_sha256": "94cf43d2920fc72ce049e2b0685e144e594dc4bd66c5988bd218b1df27708436"
+        }
+      ]
+    }
+  ]
+}
