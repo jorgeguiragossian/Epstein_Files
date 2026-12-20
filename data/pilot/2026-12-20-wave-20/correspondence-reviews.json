@@ -1,0 +1,460 @@
+{
+  "schema_version": 1,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "method": "Same-assistant source/native comparison of all four email PDF pages, complete native line ranges and two local OCR layout attempts; not independent authentication.",
+  "scope": "Eleven detected occurrences and complete bodies reviewed; eleven lossless partitions. Header displacement, URLs, redactions and printed page-number furniture retained; no verified identity/contact/unique-message/primary-date claims.",
+  "reviews": [
+    {
+      "file_id": "EFTA02731486",
+      "source_sha256": "efdae1f25ac075e041e7e33d94f5be4ddd32c4285a06859076680a2363bcf7e3",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "ccd4aacc584c115b30537d40d7b0b6c50ea90618ef090d951f0131bb7f329a57",
+      "record_id": "eb65df576746dddda6fa",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Redacted participants and victim/source references remain unavailable; no reconstruction. Allegations, investigative viability assessments and representation statements remain attributed correspondence, not verified events, identities, criminal conduct or legal outcomes. Scheduling and proposed list/calendar actions do not establish completed meetings, production or contacts. Final quoted body spans pages1\u20132; standalone printed page numbers1/2 remain losslessly inside broad authored-text-candidate spans as extraction furniture, not asserted message prose. No native/header/date repair.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "c2b261f82c976d3621f5f545459d1851f6be4be57a39b3d33998ce4efd86c541",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "20935369acc6d0645079e4d55a9e175c21a296c6cb97bf22988310f81914186d"
+        }
+      ],
+      "spans": [
+        {
+          "id": "eb65df576746dddda6fa-span-1",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 9,
+          "kind": "authored_text_candidate",
+          "text_sha256": "c2b261f82c976d3621f5f545459d1851f6be4be57a39b3d33998ce4efd86c541"
+        }
+      ],
+      "following_quoted_candidate_id": "bd209746149945c2bc61"
+    },
+    {
+      "file_id": "EFTA02731486",
+      "source_sha256": "efdae1f25ac075e041e7e33d94f5be4ddd32c4285a06859076680a2363bcf7e3",
+      "source_page": 1,
+      "source_line": 10,
+      "visible_fingerprint": "8b54b21db7f6e8cecceb5bf1b49e1da356a5a5a5cc830de7b1f486947fad930d",
+      "record_id": "bd209746149945c2bc61",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Redacted participants and victim/source references remain unavailable; no reconstruction. Allegations, investigative viability assessments and representation statements remain attributed correspondence, not verified events, identities, criminal conduct or legal outcomes. Scheduling and proposed list/calendar actions do not establish completed meetings, production or contacts. Final quoted body spans pages1\u20132; standalone printed page numbers1/2 remain losslessly inside broad authored-text-candidate spans as extraction furniture, not asserted message prose. No native/header/date repair.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "e61ed0f9007fad2163ae7c38306e696be48dbd422b05b3e2f57eb20c23d5eb74",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "20935369acc6d0645079e4d55a9e175c21a296c6cb97bf22988310f81914186d"
+        }
+      ],
+      "spans": [
+        {
+          "id": "bd209746149945c2bc61-span-1",
+          "page": 1,
+          "line_start": 14,
+          "line_end": 14,
+          "kind": "authored_text_candidate",
+          "text_sha256": "e61ed0f9007fad2163ae7c38306e696be48dbd422b05b3e2f57eb20c23d5eb74"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731486",
+      "source_sha256": "efdae1f25ac075e041e7e33d94f5be4ddd32c4285a06859076680a2363bcf7e3",
+      "source_page": 1,
+      "source_line": 15,
+      "visible_fingerprint": "8da59442c522db7c0663beea3e74eb6fdb9829bd3459498dfa1968b49fad8bff",
+      "record_id": "20adebdfd3c8e8d5d607",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Redacted participants and victim/source references remain unavailable; no reconstruction. Allegations, investigative viability assessments and representation statements remain attributed correspondence, not verified events, identities, criminal conduct or legal outcomes. Scheduling and proposed list/calendar actions do not establish completed meetings, production or contacts. Final quoted body spans pages1\u20132; standalone printed page numbers1/2 remain losslessly inside broad authored-text-candidate spans as extraction furniture, not asserted message prose. No native/header/date repair.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "bbd42ec347a1db9e438806cb5d5200a03c395cb1bfaa531f4926b4e797979936",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "20935369acc6d0645079e4d55a9e175c21a296c6cb97bf22988310f81914186d"
+        }
+      ],
+      "spans": [
+        {
+          "id": "20adebdfd3c8e8d5d607-span-1",
+          "page": 1,
+          "line_start": 19,
+          "line_end": 20,
+          "kind": "authored_text_candidate",
+          "text_sha256": "bbd42ec347a1db9e438806cb5d5200a03c395cb1bfaa531f4926b4e797979936"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731486",
+      "source_sha256": "efdae1f25ac075e041e7e33d94f5be4ddd32c4285a06859076680a2363bcf7e3",
+      "source_page": 1,
+      "source_line": 21,
+      "visible_fingerprint": "f6ef8f4e15fc026850e3d0e86b57a925ecda8617e5a579e64a2562f5389e804d",
+      "record_id": "f184fd591887326b38fb",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Redacted participants and victim/source references remain unavailable; no reconstruction. Allegations, investigative viability assessments and representation statements remain attributed correspondence, not verified events, identities, criminal conduct or legal outcomes. Scheduling and proposed list/calendar actions do not establish completed meetings, production or contacts. Final quoted body spans pages1\u20132; standalone printed page numbers1/2 remain losslessly inside broad authored-text-candidate spans as extraction furniture, not asserted message prose. No native/header/date repair.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "80aad1cffce3ea8fcd2597e6bd5b635895501c6127d4f2dc2bad86b1ac47f355",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "20935369acc6d0645079e4d55a9e175c21a296c6cb97bf22988310f81914186d"
+        }
+      ],
+      "spans": [
+        {
+          "id": "f184fd591887326b38fb-span-1",
+          "page": 1,
+          "line_start": 25,
+          "line_end": 28,
+          "kind": "authored_text_candidate",
+          "text_sha256": "2926892aa4acfca90ee0d1bab737e18cc51982de6cb7359fa35f1330c16fe873"
+        },
+        {
+          "id": "f184fd591887326b38fb-span-2",
+          "page": 1,
+          "line_start": 29,
+          "line_end": 29,
+          "kind": "signature",
+          "text_sha256": "11dfba8f980e7ce31e5de46e0d0bb05246dee4e9ce923cc145ec0f661d608269"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731486",
+      "source_sha256": "efdae1f25ac075e041e7e33d94f5be4ddd32c4285a06859076680a2363bcf7e3",
+      "source_page": 1,
+      "source_line": 30,
+      "visible_fingerprint": "2ef7328825a33562738c4e7b61c74e5476d7f3559875d62fe8f90718b0965f00",
+      "record_id": "6b1973da5434d998ecc1",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Redacted participants and victim/source references remain unavailable; no reconstruction. Allegations, investigative viability assessments and representation statements remain attributed correspondence, not verified events, identities, criminal conduct or legal outcomes. Scheduling and proposed list/calendar actions do not establish completed meetings, production or contacts. Final quoted body spans pages1\u20132; standalone printed page numbers1/2 remain losslessly inside broad authored-text-candidate spans as extraction furniture, not asserted message prose. No native/header/date repair.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "2667665c30959849fed9c21ec45dff32285e8b39de2a52632bed04b6923cb117",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "20935369acc6d0645079e4d55a9e175c21a296c6cb97bf22988310f81914186d"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "7aeb8955d8993da3442f46eceb9a07cf0b80ff9557f7a9183ff0ca5d0d4fd09b"
+        }
+      ],
+      "spans": [
+        {
+          "id": "6b1973da5434d998ecc1-span-1",
+          "page": 1,
+          "line_start": 34,
+          "line_end": 36,
+          "kind": "authored_text_candidate",
+          "text_sha256": "665d0b5a64328485379bed7b782adbdab90396692a8ce9a6cc8b802b17aded16"
+        },
+        {
+          "id": "6b1973da5434d998ecc1-span-2",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 2,
+          "kind": "authored_text_candidate",
+          "text_sha256": "174799970718b4d54a134cfd3381336d6b29e2f92784befc382a63f955c3871c"
+        },
+        {
+          "id": "6b1973da5434d998ecc1-span-3",
+          "page": 2,
+          "line_start": 3,
+          "line_end": 3,
+          "kind": "signature",
+          "text_sha256": "1aa7b1c1d5fb1fd6d299eae251a665c7898baeb43d48fb6b8a5b76da6c6ef739"
+        },
+        {
+          "id": "6b1973da5434d998ecc1-span-4",
+          "page": 2,
+          "line_start": 4,
+          "line_end": 4,
+          "kind": "authored_text_candidate",
+          "text_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731632",
+      "source_sha256": "1f3aa7ef13e2ef3e9372c2d3c291432ff6234e86cb0932f4791ebd7a4dc4f47c",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "d8a99ffe7c447b422906be3a456e2c315dab70399a0fe91f1aba8a135d092964",
+      "record_id": "4cdbcad14dd14184dc7b",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Displaced/damaged outer Sent/Subject values are separated as uncertain header continuation. Organizational signature is separate from proposed-chat prose. Printed page number1 remains in broad authored-text-candidate span as extraction furniture, not asserted message prose. Redacted participants remain unavailable; no identity/contact reconstruction, completed meeting or legal-status finding. Outer/quoted dates not adjudicated.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "4735f32f490e68acd69eb1b36b65bc5982956777d3330430d0c68b1de0f32a90",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "942ad1b7d68b6ea2c45d8e882aafa8a04a874f622376069fe7b7c3405f601ac2"
+        }
+      ],
+      "spans": [
+        {
+          "id": "4cdbcad14dd14184dc7b-span-1",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 7,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "9b8e4ad82acd41ab0d7d0f8b67c96b0d6193733e31169d779e5c2c056cb2f8b4"
+        },
+        {
+          "id": "4cdbcad14dd14184dc7b-span-2",
+          "page": 1,
+          "line_start": 8,
+          "line_end": 8,
+          "kind": "authored_text_candidate",
+          "text_sha256": "3c4f7832e507a8f7cf0a34683606f0b0521e4de74615ffe52ea65e24486e7243"
+        },
+        {
+          "id": "4cdbcad14dd14184dc7b-span-3",
+          "page": 1,
+          "line_start": 9,
+          "line_end": 10,
+          "kind": "signature",
+          "text_sha256": "eaafa290775a3d994e8e1a7adf38a8e2880f50b4fd55e41645a670623fd18023"
+        }
+      ],
+      "following_quoted_candidate_id": "791f4bcb2b137830c891"
+    },
+    {
+      "file_id": "EFTA02731632",
+      "source_sha256": "1f3aa7ef13e2ef3e9372c2d3c291432ff6234e86cb0932f4791ebd7a4dc4f47c",
+      "source_page": 1,
+      "source_line": 11,
+      "visible_fingerprint": "c3fdb725ce374eee39e25c7aec39d8183be44bf0dbe58fed6720bdcf42b077a6",
+      "record_id": "791f4bcb2b137830c891",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Displaced/damaged outer Sent/Subject values are separated as uncertain header continuation. Organizational signature is separate from proposed-chat prose. Printed page number1 remains in broad authored-text-candidate span as extraction furniture, not asserted message prose. Redacted participants remain unavailable; no identity/contact reconstruction, completed meeting or legal-status finding. Outer/quoted dates not adjudicated.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "db1e3c2f43a7c65540849244010cddac4d9b04fa58135d2788c53d6ad1e0f973",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "942ad1b7d68b6ea2c45d8e882aafa8a04a874f622376069fe7b7c3405f601ac2"
+        }
+      ],
+      "spans": [
+        {
+          "id": "791f4bcb2b137830c891-span-1",
+          "page": 1,
+          "line_start": 16,
+          "line_end": 18,
+          "kind": "authored_text_candidate",
+          "text_sha256": "db1e3c2f43a7c65540849244010cddac4d9b04fa58135d2788c53d6ad1e0f973"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731732",
+      "source_sha256": "58a071829f892f659f4bb21450924b1dee0d3b8439249628e3082d71f5becaea",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "35930c349a70c639f5290315502bdc9a0811247806311e28b21a71fa5a5c6e22",
+      "record_id": "cc0b5bf4bb3fcfa13897",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Damaged header dates and native URLs remain literal; linked Senate/SEC documents were not followed, acquired or authenticated. Link labels do not adopt outside findings or establish criminal conduct. Short scheduling/read responses do not verify completed meetings or contacts. Printed page number1 remains in broad authored-text-candidate span as extraction furniture, not asserted message prose; no native repair or identity inference.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "4b12d37489cc1845240defc5dc95b36094437fe9981733d7de77ca34677db4ef",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "f663b8816cbf5bda3329463dbc6061830beaf6e02fb2be530d2f73e4349eb648"
+        }
+      ],
+      "spans": [
+        {
+          "id": "cc0b5bf4bb3fcfa13897-span-1",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 7,
+          "kind": "authored_text_candidate",
+          "text_sha256": "4b12d37489cc1845240defc5dc95b36094437fe9981733d7de77ca34677db4ef"
+        }
+      ],
+      "following_quoted_candidate_id": "4d712dcf16d6e14ded0b"
+    },
+    {
+      "file_id": "EFTA02731732",
+      "source_sha256": "58a071829f892f659f4bb21450924b1dee0d3b8439249628e3082d71f5becaea",
+      "source_page": 1,
+      "source_line": 8,
+      "visible_fingerprint": "6db66acfa1a91cafc39b56a82f0f4ec90cc6f7e96d8d73fb335e979bf98c0190",
+      "record_id": "4d712dcf16d6e14ded0b",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Damaged header dates and native URLs remain literal; linked Senate/SEC documents were not followed, acquired or authenticated. Link labels do not adopt outside findings or establish criminal conduct. Short scheduling/read responses do not verify completed meetings or contacts. Printed page number1 remains in broad authored-text-candidate span as extraction furniture, not asserted message prose; no native repair or identity inference.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "afa085a428f1a267a0eb940d1633ca0a25685b0ba41a81903915f70958bfccd9",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "f663b8816cbf5bda3329463dbc6061830beaf6e02fb2be530d2f73e4349eb648"
+        }
+      ],
+      "spans": [
+        {
+          "id": "4d712dcf16d6e14ded0b-span-1",
+          "page": 1,
+          "line_start": 12,
+          "line_end": 12,
+          "kind": "authored_text_candidate",
+          "text_sha256": "afa085a428f1a267a0eb940d1633ca0a25685b0ba41a81903915f70958bfccd9"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731732",
+      "source_sha256": "58a071829f892f659f4bb21450924b1dee0d3b8439249628e3082d71f5becaea",
+      "source_page": 1,
+      "source_line": 13,
+      "visible_fingerprint": "c771f2072a0d66afbe2a875c805536b2a52157940803c304c873cccb6138431a",
+      "record_id": "9725128d09893e0e0e26",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Damaged header dates and native URLs remain literal; linked Senate/SEC documents were not followed, acquired or authenticated. Link labels do not adopt outside findings or establish criminal conduct. Short scheduling/read responses do not verify completed meetings or contacts. Printed page number1 remains in broad authored-text-candidate span as extraction furniture, not asserted message prose; no native repair or identity inference.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "d18069e53ce42f3bad5dc70c32d0d5517fabf9f46122fca0cb428777b33ebf95",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "f663b8816cbf5bda3329463dbc6061830beaf6e02fb2be530d2f73e4349eb648"
+        }
+      ],
+      "spans": [
+        {
+          "id": "9725128d09893e0e0e26-span-1",
+          "page": 1,
+          "line_start": 17,
+          "line_end": 17,
+          "kind": "authored_text_candidate",
+          "text_sha256": "d18069e53ce42f3bad5dc70c32d0d5517fabf9f46122fca0cb428777b33ebf95"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731732",
+      "source_sha256": "58a071829f892f659f4bb21450924b1dee0d3b8439249628e3082d71f5becaea",
+      "source_page": 1,
+      "source_line": 18,
+      "visible_fingerprint": "7bc081b341cad8a9d0ff0ca4c68dab4d33e8b4628d04dc9d90c7c169bd2dfa93",
+      "record_id": "e7d4d9e425b046729176",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations on two email pages",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Damaged header dates and native URLs remain literal; linked Senate/SEC documents were not followed, acquired or authenticated. Link labels do not adopt outside findings or establish criminal conduct. Short scheduling/read responses do not verify completed meetings or contacts. Printed page number1 remains in broad authored-text-candidate span as extraction furniture, not asserted message prose; no native repair or identity inference.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "c5d1f96c82e3c8ab87427134bf507166627ffd8737e8be78301d8989847c5654",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "f663b8816cbf5bda3329463dbc6061830beaf6e02fb2be530d2f73e4349eb648"
+        }
+      ],
+      "spans": [
+        {
+          "id": "e7d4d9e425b046729176-span-1",
+          "page": 1,
+          "line_start": 22,
+          "line_end": 29,
+          "kind": "authored_text_candidate",
+          "text_sha256": "c5d1f96c82e3c8ab87427134bf507166627ffd8737e8be78301d8989847c5654"
+        }
+      ]
+    }
+  ]
+}

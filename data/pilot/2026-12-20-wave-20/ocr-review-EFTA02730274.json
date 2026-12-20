@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02730274",
+  "dataset": 12,
+  "source_sha256": "049417dd878f5e0c680f12f5962635c42007474d89ff005df29fb8df22c19ed6",
+  "native_extraction_sha256": "1d7f2f34745ced0c39959f1a1fc5f2f61eb579c446df3332f4cb74828293ad50",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison, no external service, complete index review or linked-content authentication.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02730274-page-1-r0.png",
+      "image_sha256": "358865397bd77736adbf72de2044ee1b936b2e3bcce928d4c66158fc9df201ed",
+      "result_path": "extractions/ocr-review/EFTA02730274-page-1-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "e7876462ef8fdb9589f386a4bed593db56a50a2c8c60f846ae549eb3c5f0b6d3",
+      "recognized_lines": 66,
+      "recognized_characters": 1296,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 193,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02730274-page-193-r0.png",
+      "image_sha256": "432abccb8fe48a4ac06c57bf1ee8b5a51cec6c02ea0ad8b814b1ebb5daf73bc9",
+      "result_path": "extractions/ocr-review/EFTA02730274-page-193-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "f45d1d63fa94299a1c3d7a59b288c2fbfe3303239dede0e369e8ba265fc0bb40",
+      "recognized_lines": 67,
+      "recognized_characters": 1698,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 194,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02730274-page-194-r0.png",
+      "image_sha256": "5961084263ebe9e5b2fc38faab7121778562894b82e4a872b2baa6ee6fbb56bb",
+      "result_path": "extractions/ocr-review/EFTA02730274-page-194-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "52e4e3374cfaca7074ab8afd0da7d5be5b772f3e63532dfd36c397c15162b005",
+      "recognized_lines": 65,
+      "recognized_characters": 301,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "e5519739e17508821e31820f03555112d7fc6a0c1f826b2560c7c23017ccf924",
+      "finding": "Local OCR drops most network/path prefixes and folder dates and fragments names/labels into separate runs. It cannot establish a complete directory, underlying contents, media authenticity, identities or a reliable creation day. No path followed, native replacement or literal transcription accepted."
+    },
+    {
+      "pdf_page": 193,
+      "native_text_sha256": "c65e3bd89544b5f37b0775efb860d56b19b02684da6031a0a66f2d73500dcb49",
+      "finding": "Local OCR reads some case/file labels but separates case and section columns from rows. It does not reliably join this page to the count columns on194; no reconciled inventory, cross-page count relation or native replacement accepted."
+    },
+    {
+      "pdf_page": 194,
+      "native_text_sha256": "d2621804965fbb092ec97af69012bed415ceda6fe1a8d52a8d47ed9e227dd59d",
+      "finding": "Local OCR splits section, individual count and running-count columns into separate lists. Source-highlighted row/count discrepancies remain unresolved; no reconciliation, inferred missing records or accepted structured table. Native extraction retained."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02730274-editorial-readings.json",
+    "sha256": "7ba84cb49ecd95f42ec86cebf917dab4078bbc7f17042f74c00e746a63ca534e"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Index sampled only, not complete194-page content/cell review; underlying referenced files unavailable",
+    "Header/date/URL/path/column damage and redactions retained",
+    "No authenticated identities, relationships, media contents, meetings, legal outcomes or allegations",
+    "Primary dates require separate source-role adjudication"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private; findings and source hashes only."
+}

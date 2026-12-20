@@ -1,0 +1,18 @@
+{
+  "candidate_occurrences": 11,
+  "reviewed_candidates": 11,
+  "unreviewed_candidates": 0,
+  "body_partitions": 11,
+  "header_status_counts": {
+    "redacted_or_native_layout_errors": 11
+  },
+  "boundary_status_counts": {
+    "scoped_lossless_partition": 11
+  },
+  "unique_messages": null,
+  "contact_rankings_ready": false,
+  "public_site_integration": false,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "scope": "Eleven detected occurrences and complete bodies reviewed; eleven lossless partitions. Header displacement, URLs, redactions and printed page-number furniture retained; no verified identity/contact/unique-message/primary-date claims."
+}

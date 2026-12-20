@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02731732",
+  "dataset": 12,
+  "source_sha256": "58a071829f892f659f4bb21450924b1dee0d3b8439249628e3082d71f5becaea",
+  "native_extraction_sha256": "8d75aedb3b34fca1557b4f4b67e8aa30642ce13cc9d48ad2c3859ebfe0b960f7",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison, no external service, complete index review or linked-content authentication.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02731732-page-1-r0.png",
+      "image_sha256": "82fb752023f3fca4f7b18e5b09570b1cbcf4fa8442f8d71a1241126bede5d78e",
+      "result_path": "extractions/ocr-review/EFTA02731732-page-1-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "08b5c131732f30911e5c09a8c4158e686fe0450c5b1ad60c5fd91914fef3cef8",
+      "recognized_lines": 29,
+      "recognized_characters": 807,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "f663b8816cbf5bda3329463dbc6061830beaf6e02fb2be530d2f73e4349eb648",
+      "finding": "Local OCR improves some visible words but corrupts a quoted timestamp and truncates/damages URLs and punctuation. No repaired links followed or authoritative header/body replacement accepted; preserve native text, redactions and source-only scheduling statements."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02731732-editorial-readings.json",
+    "sha256": "b7dbe3fc0ee32bda0e63d315fa082bf5c3c26a3f0e9ca1017b7b97ee79585616"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Index sampled only, not complete194-page content/cell review; underlying referenced files unavailable",
+    "Header/date/URL/path/column damage and redactions retained",
+    "No authenticated identities, relationships, media contents, meetings, legal outcomes or allegations",
+    "Primary dates require separate source-role adjudication"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private; findings and source hashes only."
+}
