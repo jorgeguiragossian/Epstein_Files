@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Three displayed outer email dates; two log packets remain uncertain. No handwritten transcription, meeting-event date, new brief or native/parser change.",
+  "reviews": [
+    {
+      "file_id": "EFTA00009767",
+      "dataset": 8,
+      "source_sha256": "9776235afa9a4ce3d8b394851cb4d9d49d9d0b44281e8ee2ac9bf8620792695a",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "DATE: 08/09/2019",
+      "notes": "The sampled check-sheet page displays August 9, 2019, but this eight-page packet has no established single issue/assembly day. Sampled row times and page dates do not date the complete packet or verify observations/compliance. Keep primary date uncertain; no full log transcription or packet-wide date coverage claimed.",
+      "review_method": "Codex visual comparison of cited PDF source dates/roles and exact native UTF-8 evidence; same-assistant editorial adjudication, not independent authentication or complete log review.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "DATE: 08/09/2019",
+          "native_text_sha256": "ba0e9544bc318aed721c04aef32479b4b5fbbae31ddb68b5988e31894572a4b6"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00019486",
+      "dataset": 8,
+      "source_sha256": "6cf4577bd9b04e5a329d5191b41b41312dd7ea266000ca3a9d8f8691b04a219e",
+      "status": "dated",
+      "primary_date": "2021-03-25",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Date: Thu, 25 Mar 2021 13:29:07 +0000",
+      "notes": "Outer email Date row establishes March 25, 2021. Quoted March 24 email and March 8/March 24 attachment-filename dates have separate roles; attachments are not independently acquired or authenticated.",
+      "review_method": "Codex visual comparison of cited PDF source dates/roles and exact native UTF-8 evidence; same-assistant editorial adjudication, not independent authentication or complete log review.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date: Thu, 25 Mar 2021 13:29:07 +0000",
+          "native_text_sha256": "12a23638a2e3512f30738775b4fc78c3d45bf8cca22b529ca8fa57253ab9c2cd"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00027912",
+      "dataset": 8,
+      "source_sha256": "d8b2eb6d732987b5205e801ce0f3281f07b8ef0944da13b9968afb9f4a43691e",
+      "status": "dated",
+      "primary_date": "2019-12-10",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Date: Tue, 10 Dec 2019 16:48:48 +0000",
+      "notes": "Outer email Date row establishes December 10, 2019. Quoted December 9, December 4, December 2 and November 25 correspondence and proposed-program dates remain distinct. Apparent January 10, 2019 source inconsistency remains literal. This does not verify program implementation, payments, representation or legal claims.",
+      "review_method": "Codex visual comparison of cited PDF source dates/roles and exact native UTF-8 evidence; same-assistant editorial adjudication, not independent authentication or complete log review.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date: Tue, 10 Dec 2019 16:48:48 +0000",
+          "native_text_sha256": "56079a1452a9657dcaba580fcf0be1c3e102af3ea6687d9a5495d9e51a38b187"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00033966",
+      "dataset": 8,
+      "source_sha256": "aeae2ab18909472a2ae132fe2e8548b3c2af269a56e224a1a731340b912e9557",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "PLEASE RETURN LOG TO PSYCHOLOGY AFTER",
+      "notes": "Handwritten cover start/end fields describe an observation interval, not a single document issue day. Native extraction omits these fields; the rejected OCR and sampled log pages do not establish a reliable packet-wide primary day. No handwritten dates transcribed or normalized here, and no clinical findings, observations, identities or behaviors verified. Keep primary date uncertain.",
+      "review_method": "Codex visual comparison of cited PDF source dates/roles and exact native UTF-8 evidence; same-assistant editorial adjudication, not independent authentication or complete log review.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "PLEASE RETURN LOG TO PSYCHOLOGY AFTER",
+          "native_text_sha256": "6bf37c52ef0d62b9d5a0b6b5319dfa4855f13656376d03f33d620bb6a5c6f9ad"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00039021",
+      "dataset": 8,
+      "source_sha256": "5b5aad3d4b99033df94d0e5bad36044457155129f57efdf4d1080b90065ff130",
+      "status": "dated",
+      "primary_date": "2023-10-10",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Date: Tue, 10 Oct 2023 19:28:11 +0000",
+      "notes": "Visible email-format Date metadata establishes October 10, 2023 for this communication. It does not establish meeting start/end, attendance or any event. Redacted From/To labels remain unavailable; missing native label colons leave the parser with zero occurrences. This date overlay does not create a parser occurrence or authenticate identity. Embedded links were not followed; unnamed attachment not acquired.",
+      "review_method": "Codex visual comparison of cited PDF source dates/roles and exact native UTF-8 evidence; same-assistant editorial adjudication, not independent authentication or complete log review.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date: Tue, 10 Oct 2023 19:28:11 +0000",
+          "native_text_sha256": "0987fce3ed746770cb2582b1ef4bec74a77ca05de5d9e712a178342c1fce9de7"
+        }
+      ]
+    }
+  ]
+}

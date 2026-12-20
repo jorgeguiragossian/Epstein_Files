@@ -8,9 +8,9 @@
   "public_search_integration": true,
   "reviewed_candidates": 8,
   "lossless_body_partitions": 8,
-  "document_date_status": "unreviewed",
+  "document_date_status": "three_dated_two_uncertain",
   "remaining_review_items": [
-    "Primary dates unreviewed; cover intervals, row times, assembly, outer/quoted email and attachment dates distinct",
+    "Two log packets retain uncertain primary days; cover intervals, row times, assembly, quoted/attachment and meeting dates remain distinct",
     "Log acquisition review sampled five pages of each packet; not full transcription or clinical review",
     "Eight local OCR attempts: zero accepted readings or native replacements",
     "No verified observations, compliance, clinical findings, identities, contacts or unique messages",

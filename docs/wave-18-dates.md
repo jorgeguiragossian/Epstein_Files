@@ -1,0 +1,15 @@
+# Wave 18 primary dates — December 20, 2026
+
+Three source-visible outer email dates are assigned with page-one citations: EFTA00019486 **2021-03-25**, EFTA00027912 **2019-12-10**, and EFTA00039021 **2023-10-10**. Displayed calendar days are retained without timezone conversion. Quoted correspondence, attachment filenames and proposed-program dates retain separate roles; the apparent January 10, 2019 source inconsistency is not repaired. Attachments remain unacquired and source claims remain attributed.
+
+EFTA00009767 and EFTA00033966 remain **uncertain**. A sampled check-sheet date does not establish a single issue/assembly day for the eight-page packet. The observation-log cover describes a handwritten interval, not a single issue date; native/OCR omissions and sampled pages do not support a packet-wide primary day. No handwritten date transcription or clinical, behavioral, observation or compliance finding is accepted. Existing five-page acquisition scopes for each log packet remain unchanged.
+
+The Teams invitation's displayed Date header dates the email-format communication. It does not establish a meeting interval or attendance, and does not create a parser occurrence: redacted/misrecognized From/To labels still yield zero detected occurrences. No embedded links followed or identities authenticated.
+
+Live data totals **240 PDFs / 3,054 pages; 101 dated / 79 uncertain / 60 unreviewed**. There are 36 source-checked briefs and 65 date-evidence-only documents; eight reporting-period PDFs remain unchanged. Email coverage stays 251 occurrences / 177 scoped reviews / 107 partitions. Phase 03 has fifteen acquired/integrated/date-reviewed and ten unacquired; the historical catalog remains incomplete.
+
+All 240 document bodies and the complete email catalog are unchanged. Prior 235 complete document payloads and analysis entries are identical. Only five date reviews and their associated analysis eligibility change; three documents enter dated analysis, while the two uncertain packets remain excluded. Validation passed: 105 offline tests, 301 Python/static comparisons and complete HTTP smoke, including accepted days and excluded quoted/attachment/log dates. UI layout/code unchanged; no fresh visual browser QA claimed. Date-source visual checks cover page one of each PDF; no expanded full-content review claimed.
+
+Private R2 dates snapshot `data/archive/manifest-2026-12-20-wave-18-dates.json` covers **45 files / 14,019,978 bytes**. All unique objects restored temporarily and matched SHA-256; remote manifest matched byte-for-byte and local inventory was revalidated. Manifest SHA-256: `b78a489fb51354d639f93935d45fd2b74619a378f7e00dccea96dd2cd807ceeb`. Receipt pinned alongside it. Source PDFs, native extractions, OCR evidence and provisional layers remain private; originals and Downloads retained.
+
+Next: prepare the next five frozen phase-03 selections from the remaining datasets 10 and 12, checking parent/provenance/current exclusions before the normal-browser download handoff.
