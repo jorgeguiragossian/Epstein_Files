@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "PDFium source-render/native UTF-8 comparison of all 11 PDF pages for acquisition quality and candidate triage. Same-assistant source comparison, not independent authentication, complete message enumeration or verification of underlying claims.",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "bytes": 836463,
+  "pages": 11,
+  "low_text_pages": 1,
+  "visually_inspected_pages": 11,
+  "native_header_candidates": 5,
+  "parsed_email_occurrences": 8,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "unique_messages": null,
+  "ocr_performed": false,
+  "public_site_integrated": false,
+  "files": [
+    {
+      "file_id": "EFTA02212885",
+      "source_sha256": "9610164d3599861f8496e2689eab7cda6afbc2b28300c14d559920186acc0064",
+      "pages": 4,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 1,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "inspected_page_text_sha256": {
+        "1": "c4ff53eaf69f8ecdd6511528fecf37832f14d7382ba48ad60abe949d781d0466",
+        "2": "e06865806c80f73bd14b5b8732d773df434bc8f1a836f06e229d95e2f18da225",
+        "3": "03e6ab9c2367d9f86de927a5a8444ae85e83448a078e52322c8fc05c15efe66b",
+        "4": "d4f8e0f905f26ddc5551c13a4b788dd99ca4a8487a04f3f0789f8ea18a18fcff"
+      },
+      "notes": "Four-page email/forwarded itinerary and travel boilerplate. Native outer labels are detached from date/subject values and omit visible header text/digits; quoted-header languages and inline quotes complicate enumeration. Focused source-assisted header OCR/review needed on page 1. Travel table labels/values flatten; booking/itinerary text does not prove travel, identity or attendance. Preserve redactions; do not follow embedded travel/download links. No primary date assigned.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02214101",
+      "source_sha256": "51d851a97a4a0c9bd3117eb7b71730ba9c2761188e75ef398a04a8a4e421a6c6",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 1,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "41a0b9c6805b530626b71e67343606bfc563c4e5e58b33049909904f030faa0a"
+      },
+      "notes": "Single-page outer email with inline/forwarded quotes and disclaimer. Native sender/header recognition is damaged despite clear visible printed text; focused source-assisted header assessment needed. Contact-number references do not authenticate an identity or establish association. Two parser occurrences are incomplete message enumeration, not unique messages. Dates unreviewed; redacted fields unavailable.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02215611",
+      "source_sha256": "f2c2a42678ed812b9d5b53c71b65a09035746f59c8dd2b93940d76e79fc90e41",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 1,
+      "parsed_email_occurrences": 1,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "7a555778bbb02223a10059fdd844c48af4fd6676bfeb6532a08f02507604bc9c"
+      },
+      "notes": "Single-page reply with nested original-message block. Outer and quoted header values have recognition errors/omissions, including original Sent row and recipient fragments; focused source-assisted header OCR/review needed. Appointment-related text is an attributed source statement, not independent verification of attendance, identity or medical facts. Native fields preserved; no date/contact claims accepted.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02217061",
+      "source_sha256": "255a524d6e06e3a3090bf9ac7e4b8894c53dd16958aafd2dd2cb8f992196614c",
+      "pages": 4,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 2,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "inspected_page_text_sha256": {
+        "1": "7ec10a5ee4dbacef80f002c469261f8c30883adf1ed036c7cee04958f7e99ef3",
+        "2": "ba21211b025e1f1dfe85fc7ead5ac167fb44ae7aedab6578fa3ef86a34e99479",
+        "3": "8f8a73930608e22476347f0f0b70639e5ce7eb6a204ae23827cf4aa15e8e260e",
+        "4": "931827bfbc04d8a01c15a711fcc0c1fe4a0172a689921b978c6dff2c77dc32f2"
+      },
+      "notes": "Four-page nested travel/training chain with quoted messages, image-heavy signatures and repeated disclaimers. Native From label and recipient text are damaged; page-2 forwarded header is not completely enumerated. Focused header assessment needed on pages 1\u20132. Quoted text continues across pages; itinerary/booking requests do not prove completed travel or participation. No identity reconstruction, primary date or unique-message claim.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02218279",
+      "source_sha256": "3f91ab74b8fa52adf6eacaddcda837d83b9d96c19f3154502a547fb14d444398",
+      "pages": 1,
+      "low_text_pdf_pages": [
+        1
+      ],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 1,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "457e0e71a56d3632f6a8a499b0f79d7b13c5061759ae9eebf9863e0000593519"
+      },
+      "notes": "Sparse single-page schedule alert with redacted sender and a displayed event time; native text broadly tracks visible unredacted content. Low-text page is expected sparse layout, not evidence of failed extraction. Parser produces one occurrence, but alert/event text does not establish person-to-person correspondence, sent timestamp, identity or completed action. Needs explicit candidate classification; primary date unreviewed.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    }
+  ]
+}
