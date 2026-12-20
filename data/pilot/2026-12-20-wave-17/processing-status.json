@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "status": "native_search_with_scoped_correspondence_and_acquisition_quality",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "native_extracted_files": 5,
+  "pdf_pages": 26,
+  "public_search_integration": true,
+  "reviewed_candidates": 4,
+  "lossless_body_partitions": 4,
+  "document_date_status": "unreviewed",
+  "remaining_review_items": [
+    "Primary dates unreviewed; issue/appearance/quoted/attachment and assembly roles distinct",
+    "Policy acquisition review sampled five of eighteen pages; not complete content review",
+    "No extra OCR indicated; sparse exhibit divider expected",
+    "No unique-message/contact/identity/legal-status verification",
+    "Referenced DOCX attachments not independently acquired/authenticated"
+  ]
+}
