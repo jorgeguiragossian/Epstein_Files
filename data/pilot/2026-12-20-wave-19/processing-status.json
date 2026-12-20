@@ -8,12 +8,13 @@
   "public_search_integration": true,
   "reviewed_candidates": 0,
   "lossless_body_partitions": 0,
-  "document_date_status": "unreviewed",
+  "document_date_status": "one_dated_four_uncertain",
   "remaining_review_items": [
-    "Primary dates unreviewed; application/order/stamp/form revision, report generation, statement intervals and posting dates distinct",
+    "Four uncertain primary dates; application/order/stamp/form revision, report generation, statement periods and posting dates distinct",
     "All16pages acquisition-compared; eleven bounded OCR attempts on nine pages, zero accepted readings or native replacements",
     "No verified account ownership, identities, signatures, completed transactions, payment purposes, balances or reconciliation",
     "No verified current legal status, service, installation or collection; redacted fields unavailable",
     "No detected correspondence; no fabricated messages, contacts or partitions"
-  ]
+  ],
+  "reviewed_reporting_period_documents": 2
 }

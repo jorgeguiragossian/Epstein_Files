@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROLES={'application_signature_date','court_order_signature_date','form_version_marker','document_year',
        'preliminary_print_timestamp','planned_settlement_date','statement_reporting_period',
-       'portfolio_as_of_date','transaction_reporting_period','handwritten_date_unresolved'}
+       'portfolio_as_of_date','transaction_reporting_period','handwritten_date_unresolved','report_generation_date'}
 
 
 def read(path):

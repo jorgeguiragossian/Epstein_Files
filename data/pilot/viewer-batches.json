@@ -323,14 +323,17 @@
         "metrics.json": "5b9ddf42120a3fa78615acb0ba3b7a12009e7341cbf29d3fba7d2ac2e434240b",
         "quality-review.json": "9d148c73feb7552f1a517b0f8be37c736ff8841d876e7ab967b40cbbc2356dc8",
         "correspondence-reviews.json": "3568af89a636f0c23fc0042db2b1c6ceccc9f802ab4878fc7b2210868859fd82",
-        "processing-status.json": "619c6e97d8faded62abe7fdf7543d6216130276ce05018d86be0c031eff08486",
+        "processing-status.json": "123c56cd1b4a0752721e0be61992e0e1b7cec58cd44d46053450e7b0363c3762",
         "ocr-review-index.json": "31797c503df0dbc85cca6e59c36ac7b4ca07db5a2309f614de98a153fefad4a3",
         "ocr-review-EFTA01262798.json": "05beb23f4cf9294d9c9c35bf61651bfea1b37d5ff578a34ad25b8c0e857499be",
         "ocr-review-EFTA01280446.json": "8997102e77f9a1ec1b8388a20b774e15ebeef6640b9e9cb9294a85492ca4c4d2",
         "ocr-review-EFTA01282041.json": "ff1dc2a3487bee0f05fd16b0e1cb1a91e79a80576a5d1b9d6039b7cb15b71160",
         "ocr-review-EFTA01285834.json": "0d5a9fe27a2bc8c99ab22eddc76b2e2aa5804cfe5e8b006c9c56327c11844836",
-        "ocr-review-EFTA01288145.json": "0b8245a9d29d02266643313ed424c7ce42914410ff4ed55470c37e9ff231c80e"
-      }
+        "ocr-review-EFTA01288145.json": "0b8245a9d29d02266643313ed424c7ce42914410ff4ed55470c37e9ff231c80e",
+        "date-reviews.json": "64d3a7b6a21c38ffb8a9dbd936954690361e343439f9641cf7cd4e2a993295ce",
+        "table-date-role-reviews.json": "9c0b4495be992cef185be28c4681923f5c0b48a2f8cf4caa1189cf3939c60332"
+      },
+      "date_role_mode": "table_date_roles_v1"
     }
   ]
 }

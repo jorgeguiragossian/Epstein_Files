@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "One report generation day; four uncertain primary dates. Two separate statement periods. No repaired native text, new briefs, verified transactions or legal conclusions.",
+  "reviews": [
+    {
+      "file_id": "EFTA01262798",
+      "dataset": 10,
+      "source_sha256": "06a91aba34305e4901f859a81bdf7c4c4d46d176ded434eb9fab6e2672c930dc",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 4,
+      "evidence_quote": "January 7, 2020",
+      "notes": "Combined application/order packet has a January 7, 2020 application day and January 8, 2020 order-area stamp beside an incomplete January dated line. Different component/stamp roles do not establish a single whole-file primary day. Form revision is separate. No filing/service, current legal status, signature authenticity or actual collection verified.",
+      "review_method": "Codex source-render/native UTF-8 date-role comparison with bounded local OCR findings; same-assistant editorial adjudication, not independent authentication or financial/legal verification.",
+      "timezone_policy": "Displayed source calendar day/interval only; no inferred timezone, conversion or timestamp repair.",
+      "inspected_pdf_pages": [
+        4,
+        7
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 4,
+          "quote": "January 7, 2020",
+          "native_text_sha256": "128aa5b2880cc1e5caf025e5a607c1a7ebfb2d50f089c0bf45dae8bb9dde72c1"
+        },
+        {
+          "pdf_page": 7,
+          "quote": "JAN 0 8 2020",
+          "native_text_sha256": "17f9802a035f61376f7831f723c1ee78cc13cc1e25dee4d569387362bdeab51e"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01280446",
+      "dataset": 10,
+      "source_sha256": "b264fd9af440487a9cca5915764d615c2cf44f20f7e4c0202f89899988180964",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "1014 \nBLUE CHIP CAPITAL LLC \n329 SEAWIEEZE AVE \nPALM BEACH. FL 33030 \n2,17y2l14.\\\\ 63-9171.670 \nl uur\\ bmSttr. c4co.  $ 1-01.1-1O \nla:MiC;4-34-581LN-6tP8red r, \u2022 %a DOLLAPS 8 \nFIFTH THIRD BANK \nCONFIDENTIAL SDNY_GM_00033599 \nEFTA_001442 I 2 \nEFTA01280446",
+      "notes": "Handwritten numeric check date is not reliably represented by native/OCR text and is not normalized here. Printed check number is not a date; faint reverse does not establish endorsement, deposit, settlement or a complete-record issue day. Primary date remains uncertain; no identity, signature, amount or completed payment authenticated.",
+      "review_method": "Codex source-render/native UTF-8 date-role comparison with bounded local OCR findings; same-assistant editorial adjudication, not independent authentication or financial/legal verification.",
+      "timezone_policy": "Displayed source calendar day/interval only; no inferred timezone, conversion or timestamp repair.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "1014 \nBLUE CHIP CAPITAL LLC \n329 SEAWIEEZE AVE \nPALM BEACH. FL 33030 \n2,17y2l14.\\\\ 63-9171.670 \nl uur\\ bmSttr. c4co.  $ 1-01.1-1O \nla:MiC;4-34-581LN-6tP8red r, \u2022 %a DOLLAPS 8 \nFIFTH THIRD BANK \nCONFIDENTIAL SDNY_GM_00033599 \nEFTA_001442 I 2 \nEFTA01280446",
+          "native_text_sha256": "d717ca0ef4de4be02626390c1668a0e39eeac4de5eee4f215e6fd94099c6c157"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01282041",
+      "dataset": 10,
+      "source_sha256": "f176042bd7d63fb0448ed2c4a296589b20f21252ed7c269c0d04b90cac61d74a",
+      "status": "dated",
+      "primary_date": "2019-07-11",
+      "date_type": "report",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "7/11/2019 10,43M4",
+      "notes": "Source header generation timestamp displays July 11, 2019. Use its displayed calendar day as the report date, without assigning a time or timezone. Effective transaction dates and source status labels are different roles; no payment completion, ledger, reconciled totals, identity or ownership verified. Native timestamp/amount/table damage remains unchanged.",
+      "review_method": "Codex source-render/native UTF-8 date-role comparison with bounded local OCR findings; same-assistant editorial adjudication, not independent authentication or financial/legal verification.",
+      "timezone_policy": "Displayed source calendar day/interval only; no inferred timezone, conversion or timestamp repair.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "7/11/2019 10,43M4",
+          "native_text_sha256": "373ff7a1d9a53d7f643898c7a2659a893083ea137013ca7c26484bb306e7d5e8"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01285834",
+      "dataset": 10,
+      "source_sha256": "46b05416c401480708a5cfbc8933db38778b784765dbeb502a6f282e3c9723a6",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "November 1. 2015 to Novemba 30. 2015",
+      "notes": "Visible November 1\u201330, 2015 statement reporting interval is reviewed separately. Ending/as-of balance and transaction posting rows do not establish a separately stated issue/creation day. Primary date remains uncertain; no transaction, account ownership, identity or financial reconciliation verified.",
+      "review_method": "Codex source-render/native UTF-8 date-role comparison with bounded local OCR findings; same-assistant editorial adjudication, not independent authentication or financial/legal verification.",
+      "timezone_policy": "Displayed source calendar day/interval only; no inferred timezone, conversion or timestamp repair.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "November 1. 2015 to Novemba 30. 2015",
+          "native_text_sha256": "a148d875761422d1cf3138bec8fd6ce85fdde30e4d6d9213e425d45b3ad927e1"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01288145",
+      "dataset": 10,
+      "source_sha256": "ec932ec94ef08381ea3858d161ab219371cc8ac371d9d59802912f4e12e0f453",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "December 1. 2018 to December 31. 2018",
+      "notes": "Visible December 1\u201331, 2018 statement reporting interval is reviewed separately. Ending/as-of balances, posting rows and year-to-date interest have different roles and do not establish a separately stated issue/creation day. Primary date remains uncertain; financial errors and redactions remain; no ownership, identity or reconciliation verified.",
+      "review_method": "Codex source-render/native UTF-8 date-role comparison with bounded local OCR findings; same-assistant editorial adjudication, not independent authentication or financial/legal verification.",
+      "timezone_policy": "Displayed source calendar day/interval only; no inferred timezone, conversion or timestamp repair.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "December 1. 2018 to December 31. 2018",
+          "native_text_sha256": "68da1aaebf2269c976b760c20b85e0ce71ab94f96c00251018a40672db55fddf"
+        }
+      ]
+    }
+  ]
+}

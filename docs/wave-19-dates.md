@@ -1,0 +1,17 @@
+# Wave 19 date roles — December 20, 2026
+
+EFTA01282041's source header establishes **July 11, 2019** as its report-generation calendar day. Native time damage is preserved; no time/timezone repaired. Effective transaction dates and source status labels have separate roles. This adds one date-evidence-only document, not a verified ledger, payment, owner, recipient or reconciliation.
+
+Four primary dates remain **uncertain**. EFTA01262798 combines an application dated January 7, 2020 and an order-area January 8 stamp beside an incomplete dated line; neither is promoted to a single whole-packet primary day. Form revision is separate; no filing/service/signature/current-legal-status/collection finding. EFTA01280446's handwritten date remains unresolved in native/OCR evidence and is not normalized here; check number and faint reverse do not establish settlement or a complete-record issue day.
+
+Two statement periods are reviewed separately: EFTA01285834 **November 1–30, 2015**, and EFTA01288145 **December 1–31, 2018**. These support interval-overlap exploration across all statement pages, not individual transaction rows. Endpoints, posting dates, balances and interest do not establish an issue/creation day. No financial totals, account ownership, identity or completed transactions authenticated. Redactions unavailable; no printed instructions acted upon.
+
+Seven auxiliary source-bound observations preserve these roles. The validator now explicitly permits `report_generation_date`; its auxiliary layer cannot assign primary dates. Separate primary-date review assigns the single report day. All sixteen pages retain source/native fingerprints from acquisition comparison, with a focused date-source pass on application/order pages 4/7 and page 1 of each other PDF. Same-assistant editorial adjudication, not independent authentication or cell-by-cell financial/legal verification.
+
+Totals: **245 PDFs / 3,070 pages; 102 dated / 83 uncertain / 60 unreviewed**, 36 source-checked briefs / 66 date-evidence-only documents, **10 reviewed reporting-period PDFs**. Email coverage remains 251 occurrences / 177 scoped reviews / 107 partitions. Phase 03 has twenty acquired/integrated/date-reviewed and five unacquired (dataset 12); historical catalog remains incomplete.
+
+All 245 document bodies and the full email catalog are unchanged. Prior 240 complete document payloads/analysis entries are exact. Only five date reviews, seven auxiliary observations and associated analysis eligibility change; all existing quality/OCR findings remain intact. Validation passed: 105 offline tests, 323 Python/static comparisons and complete HTTP smoke, including report/row exclusions, period endpoints and citations. UI layout/code unchanged; no fresh visual browser QA claimed.
+
+Private R2 dates snapshot `data/archive/manifest-2026-12-20-wave-19-dates.json` covers **56 files / 6,482,300 bytes**. All unique objects restored temporarily and matched SHA-256; remote manifest matched byte-for-byte and complete local inventory was revalidated. Manifest SHA-256: `1a4c4a4d464fa1452f3b16df50b020672b693afb27e12c140fc50dbb1213456c`. Receipt pinned alongside it. Raw source/native/OCR/renders and provisional layers remain private; originals and Downloads retained.
+
+Next: prepare the final five frozen phase-03 dataset 12 selections, verify parent/provenance/current exclusions, then use the normal-browser download handoff. This finishes the planned sample only, not the full release.
