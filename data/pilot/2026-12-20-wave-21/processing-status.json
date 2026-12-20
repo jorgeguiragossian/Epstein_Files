@@ -8,9 +8,9 @@
   "public_search_integration": true,
   "reviewed_candidates": 6,
   "lossless_body_partitions": 5,
-  "document_date_status": "unreviewed",
+  "document_date_status": "five_dated",
   "remaining_review_items": [
-    "Primary dates unreviewed;outer/quoted/requested travel/absence/return/copyright dates distinct",
+    "Five outer email days reviewed;quoted/requestedtravel/itinerary/absence/return/copyright/subjectyear roles remain distinct",
     "Four bounded local OCR attempts;zero accepted readings or native replacements;alltenpages acquisition-compared",
     "Visible two-character ok reply omitted by parser body filter;source/native page retains it,no fabricated partition",
     "Automatic-absence notice candidate is not verified personal exchange,actual absence/return/attendance or contacts",

@@ -18,7 +18,7 @@ def main():
     assert overview['documents'] == 255 and overview['pages'] == 3282
     for fid,scope in [('EFTA02218281',[1]),('EFTA02218452',[1,2,3]),('EFTA02218620',[1,2,3]),('EFTA02218785',[1,2]),('EFTA02218986',[1])]:
         doc=get('/api/documents/'+fid)
-        assert doc['date_review']['status']=='unreviewed' and doc['source_quality_review']['inspected_pdf_pages']==scope
+        assert doc['date_review']['status']=='dated' and doc['source_quality_review']['inspected_pdf_pages']==scope
         if fid!='EFTA02218281':
             quality=doc['source_quality_review']['ocr_assessment']
             assert quality['inspected_pdf_pages']==[1] and quality['native_replacement_accepted'] is False
@@ -31,6 +31,10 @@ def main():
     absence=get('/api/emails?document=EFTA02218986')['results'][0]['representative']
     assert absence['source_review']['boundary_status']=='automatic_absence_notice_candidate' and absence['body_partition']
     for fid,day in [('EFTA02218281','2017-08-04'),('EFTA02218452','2017-08-11'),('EFTA02218620','2017-07-06'),('EFTA02218785','2017-08-17'),('EFTA02218986','2017-06-26')]:
+        review=get('/api/documents/'+fid)['date_review']
+        assert review['primary_date']==day and review['date_type']=='email_sent'
+        assert get('/api/search?q='+fid+'&date_from='+day+'&date_to='+day)['total_documents']==1
+    for fid,day in [('EFTA02218452','2017-08-12'),('EFTA02218452','2017-08-13'),('EFTA02218620','2017-07-09'),('EFTA02218986','2017-06-25'),('EFTA02218986','2017-07-02'),('EFTA02218986','2017-07-03')]:
         assert get('/api/search?q='+fid+'&date_from='+day+'&date_to='+day)['total_documents']==0
     for fid,scope in [('EFTA02730274',[1,48,96,97,99,145,193,194]),('EFTA02731486',[1,2]),('EFTA02731632',[1]),('EFTA02731732',[1]),('EFTA02858491',[1,2,3,4])]:
         doc=get('/api/documents/'+fid)
@@ -215,9 +219,9 @@ def main():
     assert page['page']['number'] == 2 and page['page']['text']
     assert get('/api/search?quality=review')['total_documents'] == 109
     assert get('/api/search?q=zzznomatchpilot')['total_documents'] == 0
-    assert overview['date_status_counts']=={'dated':106,'uncertain':84,'unreviewed':65}
+    assert overview['date_status_counts']=={'dated':111,'uncertain':84,'unreviewed':60}
     words=get('/api/words')
-    assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(106,149)
+    assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(111,144)
     reporting=get('/api/words?date_basis=reporting_period')
     assert (reporting['eligible_reporting_period_documents'],reporting['excluded_without_reviewed_period'],reporting['selected_documents'])==(10,245,10)
     selected=get('/api/words?date_basis=reporting_period&date_from=2015-11-30&date_to=2015-11-30')
@@ -233,13 +237,13 @@ def main():
     memo=get('/api/search?q=EFTA00034623&date_from=2019-07-23&date_to=2019-07-23')
     assert memo['total_documents']==0
     timeline=get('/api/timeframes')
-    assert (timeline['selected_documents'],timeline['prepared_briefs'],timeline['date_evidence_only'],timeline['source_checked_briefs'])==(106,36,70,36)
+    assert (timeline['selected_documents'],timeline['prepared_briefs'],timeline['date_evidence_only'],timeline['source_checked_briefs'])==(111,36,75,36)
     assert get('/api/timeframes?date_from=2017-05-23&date_to=2017-05-23')['selected_documents']==0
     dated=get('/api/search?date_from=2019-06-18&date_to=2019-06-18')
     assert dated['total_documents']==1 and dated['results'][0]['id']=='EFTA00008529'
     assert get('/api/search?date_status=uncertain')['total_documents']==84
     assert get('/api/search?date_status=undated')['total_documents']==0
-    assert get('/api/search?date_status=unreviewed')['total_documents']==65
+    assert get('/api/search?date_status=unreviewed')['total_documents']==60
     assert get('/api/search?date_from=2014-01-01&date_to=2014-01-01&q=EFTA02730265')['total_documents']==0
     assert get('/api/documents/EFTA00039806')['date_review']['evidence_page']==2
     people=get('/api/people')['people']
@@ -310,7 +314,7 @@ def main():
     assert get('/api/documents/EFTA02213987')['date_review']['status']=='uncertain'
     assert get('/api/documents/EFTA02216544')['date_review']['primary_date'] is None
     assert get('/api/search?q=EFTA02215291&date_from=2017-06-15&date_to=2017-06-15')['total_documents']==0
-    assert get('/api/timeframes?dataset=11&date_from=2017-05-01&date_to=2017-07-31')['date_evidence_only']==16
+    assert get('/api/timeframes?dataset=11&date_from=2017-05-01&date_to=2017-07-31')['date_evidence_only']==18
     compound=get('/api/documents/EFTA02857524?page=80')['source_quality_review']['component_assessment']
     assert not compound['whole_document_review'] and len(compound['visually_inspected_pdf_pages'])==14
     assert get('/api/documents/EFTA02731708')['page']['text'].strip()=='EFTA02731708'

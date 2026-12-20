@@ -1,0 +1,15 @@
+# Wave 21 primary dates — December 20, 2026
+
+Five source-visible outer Sent days are assigned: EFTA02218281 **2017-08-04**, EFTA02218452 **2017-08-11**, EFTA02218620 **2017-07-06**, EFTA02218785 **2017-08-17**, EFTA02218986 **2017-06-26**. All cite PDF page1. The two travel-service PDFs have clear numeric source dates despite native Sent omissions; exact native fragments remain evidence anchors, with explicit visual-source adjudication notes. No native/OCR transcription repair or email-parser mutation is accepted. Displayed calendar days retained without timezone inference/conversion.
+
+Quoted message timestamps, requested August12travel versus13AUGitinerary, requested July9travel, absence June25–July2, stated July3return, copyright footers and subject publication year remain different roles. No silent itinerary correction, ticket/payment/travel/meeting/absence/attendance/identity/contact findings. Booking/issue/Done language remains source text. Redactions unavailable; embedded instructions not executed or links/attachments independently authenticated.
+
+The short `ok` reply remains present on source/native page but omitted by parser body filtering; no fabricated partition. The out-of-office occurrence remains an automatic-absence candidate, not verified personal exchange. Existing inline quote/signature/disclaimer partitions and OCR limitations remain unchanged.
+
+Totals: **255 PDFs /3,282pages;111dated /84uncertain /60unreviewed**;36source-checked briefs/75date-evidence-only documents;ten reporting-period PDFs. Email coverage stays268occurrences/194scoped reviews/123partitions. Phase04fiveacquired/integrated/date-reviewed,tenunacquired;454,388sourcebytes so far. The plan remains a sample, not full-release completeness.
+
+All255document bodies and the full email catalog are unchanged;prior250complete payloads/analysis entries exact. Five date overlays activate five dated analysis entries;two enter the existing May–July2017dataset11timeframe. Validation passed:105offline tests,367Python/static comparisons and complete HTTP smoke, including source citations, accepted primary days, excluded travel/absence dates and the preserved short-response limitation. Source date visual review covers page1of eachPDF;earlier all-ten-page quality scope unchanged. Same-assistant editorial review,not independent authentication. UI layout/code unchanged;no fresh visual browser QA claimed.
+
+Private R2 dates snapshot `data/archive/manifest-2026-12-20-wave-21-dates.json` covers **39 files /2,236,433bytes**. Every unique object restored temporarily and matched SHA-256;remote manifest matched byte-for-byte and complete local inventory revalidated. Manifest SHA-256: `0e910250c3d82acebb3eb6247914b79d1a412467c958b48e935ee2fd9580213e`. Receipt pinned alongside it. Raw source/native/OCR/renders and provisional layers remain private;originals and Downloads retained.
+
+Next: prepare the next five frozen phase04dataset9entries for normal-browser download, verifying the parent/source-projection hashes and current255published URL exclusions. The remaining dataset10wave follows after that review/integration/date pass.

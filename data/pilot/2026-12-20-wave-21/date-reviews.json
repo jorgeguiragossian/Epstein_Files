@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Five visible outer Sent days,including two native header omissions. Native/parser text unchanged;travel/absence/quoted/copyright/subject-year roles distinct,no new briefs.",
+  "reviews": [
+    {
+      "file_id": "EFTA02218281",
+      "dataset": 11,
+      "source_sha256": "a9a9d832c3d4f4d5b28c1cf27fa6688d6b55857aae2a815cb91a0f592736afeb",
+      "status": "dated",
+      "primary_date": "2017-08-04",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Sent Fri 8/4/2017 2:00:03 PM",
+      "notes": "Visible outer Sent row establishes August4,2017. Quoted same-day9:59AM row and travel intentions are separate. The source/native ok reply remains omitted from parsed body; date overlay does not change that parser limitation or verify identity, contacts or travel.",
+      "review_method": "Codex visual source-header/native UTF-8 date-role comparison; editorial date overlay only,not native transcription repair,parser mutation,independent authentication or verification of travel/meetings/absence.",
+      "timezone_policy": "Displayed source calendar day only;no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Sent Fri 8/4/2017 2:00:03 PM",
+          "native_text_sha256": "aab11757cc8f1e83f0a0312e2b2c57ffe391279bbda5ded507bcc75f43293638"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02218452",
+      "dataset": 11,
+      "source_sha256": "42c0cac275547174e564c236908cd7295d758fbf00f6a20559efa95709bf6ae0",
+      "status": "dated",
+      "primary_date": "2017-08-11",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Sent: 1.2017 3:11:02 PM",
+      "notes": "Source outer Sent row clearly displays Fri8/11/2017,despite missing day/month digits in native text. Use August11,2017 as displayed outer email day; native fragment and parser fields unchanged. Quoted Aug11messages,requested SaturdayAug12,source13AUGitinerary and2015copyright differ. No silent itinerary repair,issued-ticket/payment/travel/passenger/identity/contact verification.",
+      "review_method": "Codex visual source-header/native UTF-8 date-role comparison; editorial date overlay only,not native transcription repair,parser mutation,independent authentication or verification of travel/meetings/absence.",
+      "timezone_policy": "Displayed source calendar day only;no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Sent: 1.2017 3:11:02 PM",
+          "native_text_sha256": "ba13d88eb7873a220ae4ea46c2d2c1837e1b8459c3fb6974e3954312ff86758c"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02218620",
+      "dataset": 11,
+      "source_sha256": "c7aa9af51364985b67ee737f542064371df249bc3937643b4d704a943415e7c5",
+      "status": "dated",
+      "primary_date": "2017-07-06",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Sent: Thur",
+      "notes": "Source outer Sent row clearly displays Thur7/6/2017 7:12:13PM,while native extraction retains only Thur. Assign displayed July6,2017 calendar day from source,not by substituting a quoted message date or repairing native/parser fields. Quoted Jul6times,requested SundayJuly9travel,fares and2015copyright differ;Done/issue language does not verify tickets,payment,travel or identities.",
+      "review_method": "Codex visual source-header/native UTF-8 date-role comparison; editorial date overlay only,not native transcription repair,parser mutation,independent authentication or verification of travel/meetings/absence.",
+      "timezone_policy": "Displayed source calendar day only;no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Sent: Thur",
+          "native_text_sha256": "e1ef21aa3eea809aca380e7130f5bcf95da002b90a9ae6bc58746ac357c6de3a"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02218785",
+      "dataset": 11,
+      "source_sha256": "39069d5bb48caf709a4519c4bdc9f4bded98d8b69c8686c207797448a704087a",
+      "status": "dated",
+      "primary_date": "2017-08-17",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Sent: Thur 8/17/2017 6:34:26 PM",
+      "notes": "Visible outer Sent row establishes August17,2017. Quoted same-day2:05PM email and scheduling/meeting explanations are separate roles,not evidence of completed calls/meetings,affiliations,identities or contacts. Native/header/signature omissions and redactions preserved.",
+      "review_method": "Codex visual source-header/native UTF-8 date-role comparison; editorial date overlay only,not native transcription repair,parser mutation,independent authentication or verification of travel/meetings/absence.",
+      "timezone_policy": "Displayed source calendar day only;no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Sent: Thur 8/17/2017 6:34:26 PM",
+          "native_text_sha256": "eff487f5dc5a8cf427f89fa61d5e03ff384c2e69698948237367deba20329566"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02218986",
+      "dataset": 11,
+      "source_sha256": "53f31fc8c8131897496c0b629fd527cb52d2312f6f55cb13ee47fd620eb3f50c",
+      "status": "dated",
+      "primary_date": "2017-06-26",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Sent Mon 6/26/2017 12:43:57 AM",
+      "notes": "Visible outer Sent row establishes June26,2017 for the automatic-absence notice candidate. Stated June25\u2013July2absence,July3return and2017subject publication year are distinct;do not establish actual absence,return,attendance or identities. No personal-exchange/contact claim,recipient reconstruction or instruction execution;native body damage retained.",
+      "review_method": "Codex visual source-header/native UTF-8 date-role comparison; editorial date overlay only,not native transcription repair,parser mutation,independent authentication or verification of travel/meetings/absence.",
+      "timezone_policy": "Displayed source calendar day only;no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Sent Mon 6/26/2017 12:43:57 AM",
+          "native_text_sha256": "c8446e22fbf82737a0d8541885d5608e8b9f4522f29ed20dd8529106dd292d94"
+        }
+      ]
+    }
+  ]
+}
