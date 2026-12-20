@@ -1,0 +1,15 @@
+# Wave 15 integration — December 20, 2026
+
+Five dataset 12 PDFs add eleven pages: the viewer now contains **225 PDFs / 2,992 pages**. All 25 frozen phase-02 selections are acquired and integrated. This completes the bounded expansion plan, not the full DOJ release or catalog.
+
+The combined correspondence/indexed-OCR path pins metadata and validates source/native/page/image/result evidence. Three flagged documents retain explicit OCR notices and unchanged damaged native text. Twelve scoped reviews and lossless body partitions preserve page-spanning header/body boundaries, incomplete nested enumeration, displaced header material and pagination artifacts. Investigative reports, proffer/memo allegations and quoted statements remain attributed source content; no identity, association, verified payment, completed contact or underlying allegation is independently established. Referenced attachments/exhibits are not separately acquired by mention.
+
+Email coverage is **232 detected occurrences / 158 scoped reviews / 88 lossless body partitions**. These are not verified unique-message or contact counts. All **220 prior complete document payloads, 220 existing email records, existing groups and earlier word/timeframe entries remain identical**. Literal name-phrase coverage for Ghislaine Maxwell increases by one document/two pages; the 22-phrase vocabulary is unchanged and does not resolve identities.
+
+Date coverage is **83 dated / 77 uncertain / 65 unreviewed**. All five new primary dates remain unreviewed and excluded from dated analysis. Existing eight reporting-period PDFs, 36 source-checked briefs and 47 date-evidence-only documents are unchanged. Primary-date review is a separate milestone.
+
+Validation passed: 105 offline tests, 226 Python/static API comparisons and complete HTTP smoke, including new document/quality scopes, correspondence partitions, date exclusions, existing name/date/search/word/timeframe functions, input errors and PDF byte ranges. Updated smoke expectations account for the five additions, twelve occurrences/partitions and literal phrase counts. UI code/layout is unchanged; no fresh visual browser QA claimed.
+
+Private R2 integration snapshot `data/archive/manifest-2026-12-20-wave-15-integration.json` covers **34 files / 6,160,725 bytes**. Every unique object restored temporarily and matched SHA-256; the remote manifest matched byte-for-byte and local inventory was revalidated. Manifest SHA-256: `3856676bccbc8fe545c4c9d67ff8a03287e70e303601f34b1fdb5845f8742840`. Pinned receipt is tracked alongside it. Raw PDF/native/OCR evidence remains ignored/private; static publication contains no source PDF copies, OCR images/results, credentials or provisional transcription layers. Original evidence and Downloads remain intact.
+
+Next: review the five primary dates, keeping outer email/report days separate from memo/call, quoted-email, entry/drafted/interview, template, source collection and current-as-of dates. After that, choose the next bounded acquisition/catalog milestone; current coverage remains a pilot.
