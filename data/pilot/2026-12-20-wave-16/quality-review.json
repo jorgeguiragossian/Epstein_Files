@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "PDFium source-render/native UTF-8 comparison of all nine PDF pages for acquisition quality and candidate triage. Same-assistant editorial review, not independent authentication, complete message enumeration or verification of claims.",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "bytes": 442534,
+  "pages": 9,
+  "low_text_pages": 0,
+  "visually_inspected_pages": 9,
+  "native_header_candidates": 3,
+  "parsed_email_occurrences": 7,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "unique_messages": null,
+  "ocr_performed": false,
+  "public_site_integrated": false,
+  "files": [
+    {
+      "file_id": "EFTA02212889",
+      "source_sha256": "78ce27becbb9c05f4e20eef842759d9015dd892756d1ef46f50cb202c26cb61b",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 1,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "ffe12275ae82d30351390884caad844dce61aae08e2b376f5bf24a2811eb09ba"
+      },
+      "notes": "Single-page email. Native To/Cc text is badly damaged despite visible printed fields and the parser starts at From, omitting preceding recipient evidence. Focused page-1 source-assisted header OCR assessment needed. Body discusses a proposed meeting/time window, not proof of attendance or any association beyond literal source text. Redacted fields remain unavailable; primary date unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02214100",
+      "source_sha256": "15de08895f876c9058ec2fa0efadd1479218998c459045941d435bc98b339d73",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 1,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "aedd6a74e7f55a5c93df4fe19a40ec959baa931be218d65e6f38614fd97dd9b4"
+      },
+      "notes": "Single-page outer email with inline quoted message. Visible recipient name is absent from native To; labels/date values are displaced. Focused page-1 header OCR assessment needed. Inline quote is not separately enumerated; referenced image attachments appear as filenames, not acquired image content. Travel/project statements do not independently establish travel or activity; no primary date or identity adjudication.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02215608",
+      "source_sha256": "1502a33740a2210134c31dead5a6fac022707770c290da683afa3457171f10cf",
+      "pages": 3,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 1,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "inspected_page_text_sha256": {
+        "1": "97a2ba3a9cfd433b71494bda2842ab579151e08cd3463a284ba141d3c164ef75",
+        "2": "9bd59cb7a08b95beb69ff8fcb811440dffe31362c55bf22ac31f944fe7bdee3f",
+        "3": "6d2af5b71225e19cd5e58c0288669903770c61efe7dd46bb84297d78efd8eba1"
+      },
+      "notes": "Three-page outer email, inline quote and forwarded shipment notification/table/boilerplate. Native recipient and forwarded subject recognition are incomplete; focused page-1 header OCR assessment needed. Labels/values flatten, and ship/delivery/notification/generated/transit dates have distinct roles. Notification claims are source statements, not independently verified delivery, contents or recipient identity. Nested enumeration incomplete; links/instructions not followed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02217059",
+      "source_sha256": "d050cafb86c8e691104ecac0043d9ee977980ff18d8ba8124f2a015ad730aa6b",
+      "pages": 2,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 1,
+      "parsed_email_occurrences": 1,
+      "visually_inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "inspected_page_text_sha256": {
+        "1": "ba6d795112609fafb1258b7bb13808dbb3d8d57383d155bf7f31bd62b0a53c56",
+        "2": "039785cce7a6cb7aadc2924416f07fc45b19470c3e29c74d4e0b10ac01c2fbe3"
+      },
+      "notes": "Two-page deeply nested chain. Native From label is damaged, outer date detached, and quoted-header fields are incompletely recognized; focused page-1 header OCR assessment needed. Only one parser occurrence despite additional visible forwarding on page 2. Quoted text spans pages and includes an image/redaction artifact. Planned dates and house-use requests do not verify use, travel, attendance or redacted identities. Preserve source text and incomplete enumeration; primary date unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02218277",
+      "source_sha256": "0c379741ac092cd4ed6b3fc440ab31f158fc0f0b52508ac7d1ec8d5ecbae64f7",
+      "pages": 2,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 1,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "inspected_page_text_sha256": {
+        "1": "fd92ffb2595efe2a0a5426a3094d797995517508b39d958ad5bbd93126809af7",
+        "2": "163f5b3269d4c433101c499fe3f75c53a11b66ef49ef054493f848235879228f"
+      },
+      "notes": "Two-page email/forwarded chain with inline quotes and page-spanning quoted body. Substantive native text largely retained with minor name/punctuation errors; source To/addresses include redactions. Image references are placeholders, not verified device images/serials, ownership or usage. Inline quotes are not separately enumerated. No inferred identities/contact rankings or primary date assigned.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    }
+  ]
+}
