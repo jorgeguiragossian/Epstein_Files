@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA00027912",
+  "dataset": 8,
+  "source_sha256": "d8b2eb6d732987b5205e801ce0f3281f07b8ef0944da13b9968afb9f4a43691e",
+  "native_extraction_sha256": "f4030441122c361bc4a84fa700c92bc4007307f2b1cb5621d278da3dd89562ce",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison. No external service, enhancement or complete log transcription.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA00027912-page-1.png",
+      "image_sha256": "5a04ca402fa116d7ee93f8252aa47e47e7d0049d85be3f728f05abfea52eaaba",
+      "result_path": "extractions/ocr-review/EFTA00027912-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "71a891776b4dde3292806168278fab1cf0badea997a7fe5b66036598e6d1f756",
+      "recognized_lines": 48,
+      "recognized_characters": 1079,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 2,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA00027912-page-2.png",
+      "image_sha256": "1d780de318286e24adb3fd72508341448bb7b20c6f7070f7d5a17f2914b79adf",
+      "result_path": "extractions/ocr-review/EFTA00027912-page-2.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "1d53ff4edaea01f46d12b8a8b73d0deb0abc0b7e3b2385d83fed385eeb65aeb8",
+      "recognized_lines": 58,
+      "recognized_characters": 2364,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "56079a1452a9657dcaba580fcf0be1c3e102af3ea6687d9a5495d9e51a38b187",
+      "finding": "Local OCR omits outer timestamp digits/fields and reorders crowded recipients across To/Cc/Subject/body boundaries. Some names read more clearly but no address/name repair, identity resolution or native replacement accepted."
+    },
+    {
+      "pdf_page": 2,
+      "native_text_sha256": "47e5b3c58053038ea6d4f19e48d3f4f0c3078ead3e308a805ff1fe0271dc45d8",
+      "finding": "Local OCR drops/damages signature content and reorders recipient fragments; full-page recognition does not repair header/body associations reliably. Preserve native text and source inconsistencies, with explicit uncertain-header spans; no replacement or verified legal/program claim."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA00027912-editorial-readings.json",
+    "sha256": "008770d39643c242a11613a785e2439e45e8241f4a1fe0ed1e85d821eaa6cfc5"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Sampled scope only, not complete log/content transcription",
+    "Handwritten row/time/signature relationships unreliable; no authenticated observations or clinical conclusions",
+    "Recipient/header displacement and redactions retained",
+    "Primary dates, log intervals and row/event times require separate adjudication"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private; findings and source hashes only."
+}

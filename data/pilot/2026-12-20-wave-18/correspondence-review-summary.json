@@ -1,0 +1,18 @@
+{
+  "candidate_occurrences": 8,
+  "reviewed_candidates": 8,
+  "unreviewed_candidates": 0,
+  "body_partitions": 8,
+  "header_status_counts": {
+    "redacted_or_native_layout_errors": 8
+  },
+  "boundary_status_counts": {
+    "scoped_lossless_partition": 8
+  },
+  "unique_messages": null,
+  "contact_rankings_ready": false,
+  "public_site_integration": false,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "scope": "Eight detected occurrences and complete bodies reviewed; eight lossless partitions. Native header displacement/signature damage/source date inconsistencies retained; no identity/contact/unique-message/primary-date promotion. Separate invitation remains unenumerated."
+}

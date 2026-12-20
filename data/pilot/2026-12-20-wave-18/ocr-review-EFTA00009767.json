@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA00009767",
+  "dataset": 8,
+  "source_sha256": "9776235afa9a4ce3d8b394851cb4d9d49d9d0b44281e8ee2ac9bf8620792695a",
+  "native_extraction_sha256": "197d0a5ad00a241b1b9bfdd08c8034586cfa3691cb47cf84ee20e648550e84b2",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison. No external service, enhancement or complete log transcription.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA00009767-page-1.png",
+      "image_sha256": "20b1907ae479a7177109644e7d789cabe22eddf67243a6dbd485de75d37425d9",
+      "result_path": "extractions/ocr-review/EFTA00009767-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "8a8bf410774857d2b4ae516ac19c796cea269c3b23832033416867de8df8b503",
+      "recognized_lines": 84,
+      "recognized_characters": 1340,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 7,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA00009767-page-7.png",
+      "image_sha256": "f226bb5bd7e717d673d4fb2b2b24baaa97ea0c052e13ed8d938f8d775862b5a3",
+      "result_path": "extractions/ocr-review/EFTA00009767-page-7.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "ab0eefca77f87097b7120dbc0a7c18a4eb73e72a345e4fbcd7ccd1ffa71e9e54",
+      "recognized_lines": 82,
+      "recognized_characters": 1167,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 8,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA00009767-page-8.png",
+      "image_sha256": "a8e6eb4dda4d7df51b97311c0419aef16898994117351b9cc2266fbee291a732",
+      "result_path": "extractions/ocr-review/EFTA00009767-page-8.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "3fb76c42a74515423acb7cf6d2fe2b42fed22444cd1b2c3820a78fd94291a219",
+      "recognized_lines": 1,
+      "recognized_characters": 12,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "ba0e9544bc318aed721c04aef32479b4b5fbbae31ddb68b5988e31894572a4b6",
+      "finding": "Local OCR retains printed date/labels but misses most handwritten entries and corrupts printed time ranges, digits, columns and reading order. It cannot produce a trustworthy row-level observation table; no transcription, native replacement or verified observations accepted."
+    },
+    {
+      "pdf_page": 7,
+      "native_text_sha256": "1527b6d9aaa587c8deed62c334e810332c96ad5a329bb804f8da25ddcf74810e",
+      "finding": "Local OCR misses handwritten date and most handwritten times while scrambling columns and printed intervals. Source date label and row times are different roles; no normalized date, identity, signature or observation/compliance inference accepted."
+    },
+    {
+      "pdf_page": 8,
+      "native_text_sha256": "98ca75d6c5a7b1a30ca0a5e326241d325fb6e346385d1169a4e9d0b0af1d8b4f",
+      "finding": "Local OCR recognizes only the EFTA page stamp on the faint noisy scan. This does not certify the page blank or establish a recoverable transcription; no enhancement/reconstruction or native replacement accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA00009767-editorial-readings.json",
+    "sha256": "3847f18f1748c42914fa521a2ef0c1174b85ad77b4caccbba664c47feb32e343"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Sampled scope only, not complete log/content transcription",
+    "Handwritten row/time/signature relationships unreliable; no authenticated observations or clinical conclusions",
+    "Recipient/header displacement and redactions retained",
+    "Primary dates, log intervals and row/event times require separate adjudication"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private; findings and source hashes only."
+}

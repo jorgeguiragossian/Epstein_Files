@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "method": "Same-assistant source/native review of all five correspondence PDF pages, using acquisition source renders, complete native line ranges and two local OCR layout attempts. Not independent authentication.",
+  "scope": "Eight detected occurrences and complete bodies reviewed; eight lossless partitions. Native header displacement/signature damage/source date inconsistencies retained; no identity/contact/unique-message/primary-date promotion. Separate invitation remains unenumerated.",
+  "reviews": [
+    {
+      "file_id": "EFTA00019486",
+      "source_sha256": "6cf4577bd9b04e5a329d5191b41b41312dd7ea266000ca3a9d8f8691b04a219e",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "c72ffc9b8e4c1f3285ed925fe1d2528f488beca72d605e290528ab1861e6641a",
+      "record_id": "40e7ace945f8db5f71cb",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Redacted participants retain organizational/native placeholder fragments without identity reconstruction. Attachment metadata and displaced recipient/header fragments remain inside parser bodies and are separated from substantive prose/signatures. Referenced PDF/DOCX drafts are not independently acquired/authenticated; filename/quoted dates are not outer dates. Short responses and draft-review requests do not establish completed production or contacts.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "206a09ad1f1d48394f5fd3539c4cb1548e52c6e021501851f4deebd42adcd791",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "12a23638a2e3512f30738775b4fc78c3d45bf8cca22b529ca8fa57253ab9c2cd"
+        }
+      ],
+      "spans": [
+        {
+          "id": "40e7ace945f8db5f71cb-span-1",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 8,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "1429d47fb01d8326907dc0042b6e874c9bb32ee4f0652de32f403faf407e9db0"
+        },
+        {
+          "id": "40e7ace945f8db5f71cb-span-2",
+          "page": 1,
+          "line_start": 9,
+          "line_end": 9,
+          "kind": "authored_text_candidate",
+          "text_sha256": "3a0726b00cd3382878c7a3294644869d74ad87bf88e9fee232a70fb564814ce1"
+        }
+      ],
+      "following_quoted_candidate_id": "3f929e5d46dd92beb965"
+    },
+    {
+      "file_id": "EFTA00019486",
+      "source_sha256": "6cf4577bd9b04e5a329d5191b41b41312dd7ea266000ca3a9d8f8691b04a219e",
+      "source_page": 1,
+      "source_line": 10,
+      "visible_fingerprint": "4f2d225422c1d7f2499df5f6955e2bfc7dfede26f4e87a6d25fe02d2fdba048c",
+      "record_id": "3f929e5d46dd92beb965",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Redacted participants retain organizational/native placeholder fragments without identity reconstruction. Attachment metadata and displaced recipient/header fragments remain inside parser bodies and are separated from substantive prose/signatures. Referenced PDF/DOCX drafts are not independently acquired/authenticated; filename/quoted dates are not outer dates. Short responses and draft-review requests do not establish completed production or contacts.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "e78d41839c83b48081c2fd9c99ded4aabc7d57684fa5fd5fcf1f572794f35fc2",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "12a23638a2e3512f30738775b4fc78c3d45bf8cca22b529ca8fa57253ab9c2cd"
+        }
+      ],
+      "spans": [
+        {
+          "id": "3f929e5d46dd92beb965-span-1",
+          "page": 1,
+          "line_start": 15,
+          "line_end": 17,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "a3907d09b23bb77324055ad47f10e3d1ea2b4e7ee43a1613f43b18363de8f042"
+        },
+        {
+          "id": "3f929e5d46dd92beb965-span-2",
+          "page": 1,
+          "line_start": 18,
+          "line_end": 19,
+          "kind": "authored_text_candidate",
+          "text_sha256": "0f610e33a3cb46b4571b31247f5363da399473d1b8d48960265777b0ad66f5c4"
+        },
+        {
+          "id": "3f929e5d46dd92beb965-span-3",
+          "page": 1,
+          "line_start": 20,
+          "line_end": 23,
+          "kind": "signature",
+          "text_sha256": "c4fe47ee5a0a66a5fd8a362b7b93f33ccac1a41618a14586d9a310a23fa11029"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00027912",
+      "source_sha256": "d8b2eb6d732987b5205e801ce0f3281f07b8ef0944da13b9968afb9f4a43691e",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "98ff1d64db822ef63df9aad768e78066d0b179e40c2afeada18cc802cb1b36cd",
+      "record_id": "de7d7f35c347ceb26e45",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Crowded recipient/Cc/header fragments flatten and displace into bodies; explicit uncertain-header partitions preserve them without recipient repair or identity resolution. Multiple bodies and one header continue across pages. On-behalf attribution, damaged signatures and literal Jan. 10, 2019 reference remain source text, without correction or proof of representation. Program proposals, independence assertions and disputed claims are attributed correspondence, not verified implementation, payments or legal conclusions. No links/instructions acted upon.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "d2ab48a210132af6cb656ea67e61729bb54e16c358d00bc3ec5c49aa12af1939",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "56079a1452a9657dcaba580fcf0be1c3e102af3ea6687d9a5495d9e51a38b187"
+        }
+      ],
+      "spans": [
+        {
+          "id": "de7d7f35c347ceb26e45-span-1",
+          "page": 1,
+          "line_start": 5,
+          "line_end": 5,
+          "kind": "authored_text_candidate",
+          "text_sha256": "3050d21d6aa694b99a7fc48eb57d390b64d64543e0ee9c78aadec620ad81fc73"
+        },
+        {
+          "id": "de7d7f35c347ceb26e45-span-2",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 9,
+          "kind": "signature",
+          "text_sha256": "9c5ebe2c2a9cf508268ccac914e6d58804ebbd7f8f45af1e1bfca0d412b69be3"
+        }
+      ],
+      "following_quoted_candidate_id": "7c9aa3008550380a7f72"
+    },
+    {
+      "file_id": "EFTA00027912",
+      "source_sha256": "d8b2eb6d732987b5205e801ce0f3281f07b8ef0944da13b9968afb9f4a43691e",
+      "source_page": 1,
+      "source_line": 10,
+      "visible_fingerprint": "716472773b3cd055bfe68a1a37f0c663f8c5aeeba9092b919271145d5189a5e1",
+      "record_id": "7c9aa3008550380a7f72",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Crowded recipient/Cc/header fragments flatten and displace into bodies; explicit uncertain-header partitions preserve them without recipient repair or identity resolution. Multiple bodies and one header continue across pages. On-behalf attribution, damaged signatures and literal Jan. 10, 2019 reference remain source text, without correction or proof of representation. Program proposals, independence assertions and disputed claims are attributed correspondence, not verified implementation, payments or legal conclusions. No links/instructions acted upon.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "f0f9f79b4d5ef246584bac220e2d88f5f760e4adf4f158ba3cae5532d3e6b908",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "56079a1452a9657dcaba580fcf0be1c3e102af3ea6687d9a5495d9e51a38b187"
+        }
+      ],
+      "spans": [
+        {
+          "id": "7c9aa3008550380a7f72-span-1",
+          "page": 1,
+          "line_start": 13,
+          "line_end": 23,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "0d6d48731fd704d1f5d71c228c517b35226b3367e6c29f34529f64cdb4020b2f"
+        },
+        {
+          "id": "7c9aa3008550380a7f72-span-2",
+          "page": 1,
+          "line_start": 24,
+          "line_end": 25,
+          "kind": "authored_text_candidate",
+          "text_sha256": "15184da22788bbf6823168f6a8f228b260acc15a47815da86d221d2bc7e88c7a"
+        },
+        {
+          "id": "7c9aa3008550380a7f72-span-3",
+          "page": 1,
+          "line_start": 26,
+          "line_end": 31,
+          "kind": "signature",
+          "text_sha256": "d179526174c1992f3eda4840a9c2cd8c51faf7563bf237c716b89942cbcd3c7f"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00027912",
+      "source_sha256": "d8b2eb6d732987b5205e801ce0f3281f07b8ef0944da13b9968afb9f4a43691e",
+      "source_page": 1,
+      "source_line": 32,
+      "visible_fingerprint": "7c8bc26ac7d33d0d1b5c5535538892989cfdffdf142419d10e885c767bc63e92",
+      "record_id": "092f23c7fd47090002ad",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Crowded recipient/Cc/header fragments flatten and displace into bodies; explicit uncertain-header partitions preserve them without recipient repair or identity resolution. Multiple bodies and one header continue across pages. On-behalf attribution, damaged signatures and literal Jan. 10, 2019 reference remain source text, without correction or proof of representation. Program proposals, independence assertions and disputed claims are attributed correspondence, not verified implementation, payments or legal conclusions. No links/instructions acted upon.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "aadbbc8f0d502634e875f539abaf8ae59ba2fad4627503cfd4b424f494d519d6",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "56079a1452a9657dcaba580fcf0be1c3e102af3ea6687d9a5495d9e51a38b187"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "47e5b3c58053038ea6d4f19e48d3f4f0c3078ead3e308a805ff1fe0271dc45d8"
+        }
+      ],
+      "spans": [
+        {
+          "id": "092f23c7fd47090002ad-span-1",
+          "page": 1,
+          "line_start": 38,
+          "line_end": 38,
+          "kind": "authored_text_candidate",
+          "text_sha256": "c4d25093b169c3c0661f6bccae93d9489f07439a943c8126411460a921499720"
+        },
+        {
+          "id": "092f23c7fd47090002ad-span-2",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 10,
+          "kind": "authored_text_candidate",
+          "text_sha256": "745ae12d474796e70e1fbbb9692afbd3fb5671cf1cca323aebfda81aab2f4b28"
+        },
+        {
+          "id": "092f23c7fd47090002ad-span-3",
+          "page": 2,
+          "line_start": 11,
+          "line_end": 12,
+          "kind": "signature",
+          "text_sha256": "5313ebdaf8187305296f6d64682770fcb2065dfab726a60b56973db95f9bfd9e"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00027912",
+      "source_sha256": "d8b2eb6d732987b5205e801ce0f3281f07b8ef0944da13b9968afb9f4a43691e",
+      "source_page": 2,
+      "source_line": 13,
+      "visible_fingerprint": "1eff3c40d1f15c57680714b9dc14349c2fbf194d4cd921814a39737e1227e40e",
+      "record_id": "3da7132bc98895ba7383",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Crowded recipient/Cc/header fragments flatten and displace into bodies; explicit uncertain-header partitions preserve them without recipient repair or identity resolution. Multiple bodies and one header continue across pages. On-behalf attribution, damaged signatures and literal Jan. 10, 2019 reference remain source text, without correction or proof of representation. Program proposals, independence assertions and disputed claims are attributed correspondence, not verified implementation, payments or legal conclusions. No links/instructions acted upon.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "15f69e8de6c19735851cdb86de21a669acbe6017a31ff8cf70d5f014ef2ce0d6",
+      "page_evidence": [
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "47e5b3c58053038ea6d4f19e48d3f4f0c3078ead3e308a805ff1fe0271dc45d8"
+        }
+      ],
+      "spans": [
+        {
+          "id": "3da7132bc98895ba7383-span-1",
+          "page": 2,
+          "line_start": 18,
+          "line_end": 23,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "c517aa585a8a7c03e43949b5e4248d480b2c14a8133f67f36ad79ac218b80497"
+        },
+        {
+          "id": "3da7132bc98895ba7383-span-2",
+          "page": 2,
+          "line_start": 24,
+          "line_end": 31,
+          "kind": "authored_text_candidate",
+          "text_sha256": "df9e138ff58bf9bc1dbfebef4a9cb06ba07c1e677c3ce8191429116410b06fe1"
+        },
+        {
+          "id": "3da7132bc98895ba7383-span-3",
+          "page": 2,
+          "line_start": 32,
+          "line_end": 33,
+          "kind": "signature",
+          "text_sha256": "b3a6dff1fadcc0dfb3c6fe7b4598d68f2da9234e84f92e6de0402ddc2210ab32"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00027912",
+      "source_sha256": "d8b2eb6d732987b5205e801ce0f3281f07b8ef0944da13b9968afb9f4a43691e",
+      "source_page": 2,
+      "source_line": 34,
+      "visible_fingerprint": "4875e3b7c401c16fd23d4f90ca970d3db86a63f86682cd2a200d9ba6186f8e12",
+      "record_id": "afc4c41f455d5b3f6ee6",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Crowded recipient/Cc/header fragments flatten and displace into bodies; explicit uncertain-header partitions preserve them without recipient repair or identity resolution. Multiple bodies and one header continue across pages. On-behalf attribution, damaged signatures and literal Jan. 10, 2019 reference remain source text, without correction or proof of representation. Program proposals, independence assertions and disputed claims are attributed correspondence, not verified implementation, payments or legal conclusions. No links/instructions acted upon.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "7adf1a41762baeab1f209f9895219d02ded4fec5f7702d9e7eb3a836fcfdae0d",
+      "page_evidence": [
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "47e5b3c58053038ea6d4f19e48d3f4f0c3078ead3e308a805ff1fe0271dc45d8"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "42670bedf7b91957098361da66186e038cdca775c12bb728a127506cd76a2e04"
+        }
+      ],
+      "spans": [
+        {
+          "id": "afc4c41f455d5b3f6ee6-span-1",
+          "page": 2,
+          "line_start": 38,
+          "line_end": 43,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "6ac397c5328ccc3c9fab69c5a651b14b7c40797f4462492db19b69a8d56da1ba"
+        },
+        {
+          "id": "afc4c41f455d5b3f6ee6-span-2",
+          "page": 3,
+          "line_start": 1,
+          "line_end": 3,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "4cd04d36b4fa68a06067f81cac9b0ea8a729247c4a24f89a489c2862d6e61b7d"
+        },
+        {
+          "id": "afc4c41f455d5b3f6ee6-span-3",
+          "page": 3,
+          "line_start": 4,
+          "line_end": 21,
+          "kind": "authored_text_candidate",
+          "text_sha256": "57ee3b12d5e67b14dff8ddbbdba2ddb92e672dee6e21eaec36229d6854a4e819"
+        },
+        {
+          "id": "afc4c41f455d5b3f6ee6-span-4",
+          "page": 3,
+          "line_start": 22,
+          "line_end": 25,
+          "kind": "signature",
+          "text_sha256": "71a658a69b9d67835e0c77903cc0e12594e40a33000f64b3d44d788fe6788cd2"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00027912",
+      "source_sha256": "d8b2eb6d732987b5205e801ce0f3281f07b8ef0944da13b9968afb9f4a43691e",
+      "source_page": 3,
+      "source_line": 26,
+      "visible_fingerprint": "0dff554cc1d110d7c7a9f9db6fa42ad40fdb39406094325bc6d11e951366536b",
+      "record_id": "956183de9685bbdd8819",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Complete detected header/body pages compared with acquisition source renders and native UTF-8 line ranges; bounded local OCR supports layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Crowded recipient/Cc/header fragments flatten and displace into bodies; explicit uncertain-header partitions preserve them without recipient repair or identity resolution. Multiple bodies and one header continue across pages. On-behalf attribution, damaged signatures and literal Jan. 10, 2019 reference remain source text, without correction or proof of representation. Program proposals, independence assertions and disputed claims are attributed correspondence, not verified implementation, payments or legal conclusions. No links/instructions acted upon.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "ee2a8b1f590bf4126e55c196bd758d4982cd8af11b5521f04834ee962132cb36",
+      "page_evidence": [
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "42670bedf7b91957098361da66186e038cdca775c12bb728a127506cd76a2e04"
+        },
+        {
+          "pdf_page": 4,
+          "native_text_sha256": "30c4b0730cbf1af60c8b2a4ea4172f1c11a4937a7755519a57f55a17ba90f191"
+        }
+      ],
+      "spans": [
+        {
+          "id": "956183de9685bbdd8819-span-1",
+          "page": 3,
+          "line_start": 31,
+          "line_end": 39,
+          "kind": "authored_text_candidate",
+          "text_sha256": "e0ec9111a71b226cb8f39b99870e19af13a913b9732fc3dbb3469039aea69b91"
+        },
+        {
+          "id": "956183de9685bbdd8819-span-2",
+          "page": 4,
+          "line_start": 1,
+          "line_end": 5,
+          "kind": "authored_text_candidate",
+          "text_sha256": "8103726515d944fccc97b6a9c67fd8f4aca41a47e668a1a1974d017714a42b0e"
+        },
+        {
+          "id": "956183de9685bbdd8819-span-3",
+          "page": 4,
+          "line_start": 6,
+          "line_end": 7,
+          "kind": "signature",
+          "text_sha256": "b3a6dff1fadcc0dfb3c6fe7b4598d68f2da9234e84f92e6de0402ddc2210ab32"
+        },
+        {
+          "id": "956183de9685bbdd8819-span-4",
+          "page": 4,
+          "line_start": 8,
+          "line_end": 15,
+          "kind": "disclaimer",
+          "text_sha256": "b6ddc4da7b9e723095f8bbfbddbe7371bfe375fed3734518ee86e4e92e44b737"
+        }
+      ]
+    }
+  ]
+}

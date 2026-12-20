@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA00033966",
+  "dataset": 8,
+  "source_sha256": "aeae2ab18909472a2ae132fe2e8548b3c2af269a56e224a1a731340b912e9557",
+  "native_extraction_sha256": "1cd798b85101cae2c432d5cefbeea4bf2956e442aa4acf2be23971184c557792",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison. No external service, enhancement or complete log transcription.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA00033966-page-1.png",
+      "image_sha256": "cd8559bc159fccca14da15038e788ecf498b59cb29bf344f8f3b4ed1ed4e9589",
+      "result_path": "extractions/ocr-review/EFTA00033966-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "33cb691e0fdf972165c54fa9a5fcacbfe4db0594e99ad3c7addce81dbd2ea5d5",
+      "recognized_lines": 24,
+      "recognized_characters": 506,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 7,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA00033966-page-7.png",
+      "image_sha256": "62e439307af66fae3a2916f2ea40042397ff28fa0d67a803b592821275d6ef7c",
+      "result_path": "extractions/ocr-review/EFTA00033966-page-7.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "8b441784773eec4a73cc4dddaee2224686d65575b34786fb41172ad99de5682a",
+      "recognized_lines": 13,
+      "recognized_characters": 126,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 13,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA00033966-page-13.png",
+      "image_sha256": "f3e91826a44883a000e65e8e012cffa9431a111299facec55c2e0c29275d30fa",
+      "result_path": "extractions/ocr-review/EFTA00033966-page-13.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "d98ff39b034e4cdfa5f5ccad3b47ea808e599964bc984609f378ea241a9fea5f",
+      "recognized_lines": 8,
+      "recognized_characters": 81,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "6bf37c52ef0d62b9d5a0b6b5319dfa4855f13656376d03f33d620bb6a5c6f9ad",
+      "finding": "Local OCR reads printed cover labels but omits handwritten name/registration and observation start/end fields. No literal transcription, normalized interval, native replacement, identity authentication or clinical inference accepted."
+    },
+    {
+      "pdf_page": 7,
+      "native_text_sha256": "8d354941800e89cd851cf6cf6f873f797f9c870948e3799d37cd1edc28c612ab",
+      "finding": "Local OCR produces sparse gibberish instead of a reliable handwritten observation-entry transcription. Times, prose, signatures and row associations remain unverified; no clinical facts, behavior or observations authenticated."
+    },
+    {
+      "pdf_page": 13,
+      "native_text_sha256": "69193029f3180ac5f20cce90e5b391c0178b9e97c7154b9a96eccb4bf5a69da6",
+      "finding": "Local OCR misses nearly all handwritten last-page entries and yields short noisy fragments/stamps. No reliable end-time/event transcription, diagnosis, behavior, identity or native replacement accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA00033966-editorial-readings.json",
+    "sha256": "f5e4125703e6a7d52815734c63ebe979a0684051a8c56d9ff28e066095921b03"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Sampled scope only, not complete log/content transcription",
+    "Handwritten row/time/signature relationships unreliable; no authenticated observations or clinical conclusions",
+    "Recipient/header displacement and redactions retained",
+    "Primary dates, log intervals and row/event times require separate adjudication"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private; findings and source hashes only."
+}
