@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02217061",
+  "dataset": 11,
+  "source_sha256": "255a524d6e06e3a3090bf9ac7e4b8894c53dd16958aafd2dd2cb8f992196614c",
+  "native_extraction_sha256": "bb6ec546c3c194affbb4dd2ce2d4cd9ab47e3bbd5ce6c594d0dcdf7251eae0d4",
+  "method": "Local Windows.Media.Ocr en-US on PDFium scale-3 full-page renders; visual source/native comparison. No external OCR service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02217061-page-1.png",
+      "image_sha256": "246bd3bd7f93c67a4ffcef848a79d9fb6ae9e9b93b8220a5495f4febcc95dd85",
+      "result_path": "extractions/ocr-review/EFTA02217061-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "1fa0f5d4d239c4c48c3008ab384e944102f21afadf16fd8dc664e6e347d0e7b6",
+      "recognized_lines": 35,
+      "recognized_characters": 1129,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 2,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02217061-page-2.png",
+      "image_sha256": "c7139aafdbab9c1facd07207fe09afd543d2f86808410a491fb5edd1eb935d8b",
+      "result_path": "extractions/ocr-review/EFTA02217061-page-2.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "f8126cf75de313e37cebf77ff4dc90d1dd7b917f178e06d86a3cdbc7b2eb2e8c",
+      "recognized_lines": 22,
+      "recognized_characters": 784,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "7ec10a5ee4dbacef80f002c469261f8c30883adf1ed036c7cee04958f7e99ef3",
+      "finding": "Local OCR improves some label recognition but retains incomplete recipient/name text and omits or damages quote/time/address/flight fragments. Source pages show nested forwarding not fully enumerated. No native replacement or completed-travel/training inference accepted."
+    },
+    {
+      "pdf_page": 2,
+      "native_text_sha256": "ba21211b025e1f1dfe85fc7ead5ac167fb44ae7aedab6578fa3ef86a34e99479",
+      "finding": "Local OCR improves some label recognition but retains incomplete recipient/name text and omits or damages quote/time/address/flight fragments. Source pages show nested forwarding not fully enumerated. No native replacement or completed-travel/training inference accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02217061-editorial-readings.json",
+    "sha256": "541af37bff2dd0f457af3acd688c1984a8ba306b5332b6fa7362b3015d4db33d"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Redacted identities unavailable",
+    "Incomplete/damaged native and OCR headers; nested enumeration incomplete",
+    "Sent, quoted, planned-event and document dates require separate adjudication"
+  ],
+  "publication": "Raw OCR/images and editorial layers remain ignored private evidence; findings and source hashes only."
+}

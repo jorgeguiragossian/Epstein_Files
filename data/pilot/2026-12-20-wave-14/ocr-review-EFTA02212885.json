@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02212885",
+  "dataset": 11,
+  "source_sha256": "9610164d3599861f8496e2689eab7cda6afbc2b28300c14d559920186acc0064",
+  "native_extraction_sha256": "4da4a64f1d8d33c814836ba4a11284216831ebd968f5928eba76af12e47800be",
+  "method": "Local Windows.Media.Ocr en-US on PDFium scale-3 full-page renders; visual source/native comparison. No external OCR service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02212885-page-1.png",
+      "image_sha256": "ac078c89a14c528d49f8f0f6c4e7a285091df51bc0f9f89ac3cf7248c6ab5d83",
+      "result_path": "extractions/ocr-review/EFTA02212885-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "1e8d33ccd15087460c77dcb0c561ba43d19ea85baf26dba38489a7630ef10150",
+      "recognized_lines": 39,
+      "recognized_characters": 1376,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "c4ff53eaf69f8ecdd6511528fecf37832f14d7382ba48ad60abe949d781d0466",
+      "finding": "Local OCR partially recovers visible recipient/header text but still corrupts labels, times and forwarded date digits. Native labels/values remain detached. No replacement or literal transcription accepted; compare source directly for header interpretation."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02212885-editorial-readings.json",
+    "sha256": "062ab2a341dbf1678afa017ae40a66ea719c4294e87369f674d51a83eeefea65"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Redacted identities unavailable",
+    "Incomplete/damaged native and OCR headers; nested enumeration incomplete",
+    "Sent, quoted, planned-event and document dates require separate adjudication"
+  ],
+  "publication": "Raw OCR/images and editorial layers remain ignored private evidence; findings and source hashes only."
+}

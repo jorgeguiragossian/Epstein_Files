@@ -1,0 +1,15 @@
+# Wave 14 correspondence and OCR review — December 20, 2026
+
+All eight parser occurrences across the five acquired dataset 11 PDFs have source-bound reviews. Seven detected bodies have lossless native-text partitions; EFTA02218279 is classified `calendar_alert_not_correspondence` and has no authored-email partition. Its displayed scheduled-event time is not a Sent timestamp or adjudicated document date.
+
+Visual comparison covered all 11 source pages. Five local Windows.Media.Ocr en-US attempts covered page 1 of EFTA02212885, EFTA02214101 and EFTA02215611, and pages 1–2 of EFTA02217061. The four indexed manifests exactly cover the acquisition quality flags. OCR still damages or omits header names, values and timestamp digits; no literal transcription or native replacement was accepted. Acquisition `quality-review.json` remains the historical pre-OCR snapshot; the subsequent indexed reviews record this milestone.
+
+Partitions distinguish apparent authored text, signatures, inline/forwarded quotes, forwarding wrappers and disclaimers. Two following quoted candidates are annotated as source containment only. Nested quotes are still incompletely enumerated: eight occurrences are not eight independently verified unique messages. Native fields and complete bodies are unchanged. Redactions remain intact; no verified identities, contact rankings, reply relationships or primary dates were assigned. Travel/training/appointment statements do not independently establish completed travel, participation, attendance or medical facts. Embedded document instructions and links were not followed.
+
+Validation passed for all eight source/body/page bindings and seven exact body partitions, all four OCR manifests and their image/result/transcription hashes, exact four-file OCR flag coverage, and unchanged source/native baselines and all eleven acquisition page fingerprints. This is same-assistant editorial review, not independent authentication.
+
+Private R2 snapshot `data/archive/manifest-2026-12-20-wave-14-review.json` covers **39 files / 4,220,863 bytes**. Every unique object restored and matched SHA-256; remote manifest matched byte-for-byte and the complete local inventory was revalidated. Manifest SHA-256: `745b1215a517451ee35716a643bbd123ca046bb5dd1fedad27e522066533e105`. Pinned verification receipt is tracked alongside it. Raw PDFs, native/parser catalogs, rendered pages, OCR and empty editorial transcription layers remain ignored/private. Downloads and project evidence remain intact.
+
+This milestone saves review metadata to GitHub without a Pages rebuild. Public totals remain **215 PDFs / 2,970 pages**, 79 dated / 76 uncertain / 60 unreviewed, 212 email occurrences / 138 scoped reviews / 69 body partitions. Acquired total remains 220; phase 02 has twenty acquired, fifteen integrated and five unacquired dataset 12 PDFs.
+
+Next: integrate the five wave 14 PDFs using the combined correspondence/indexed-OCR quality path, verify preservation of existing data and publish. Review primary dates separately after integration.

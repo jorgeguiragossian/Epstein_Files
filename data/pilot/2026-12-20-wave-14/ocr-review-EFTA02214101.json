@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02214101",
+  "dataset": 11,
+  "source_sha256": "51d851a97a4a0c9bd3117eb7b71730ba9c2761188e75ef398a04a8a4e421a6c6",
+  "native_extraction_sha256": "df2e4d695cb516a50a884e4c1c0a375ca4eb8c97522df678e8ef3a30a0cf687b",
+  "method": "Local Windows.Media.Ocr en-US on PDFium scale-3 full-page renders; visual source/native comparison. No external OCR service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02214101-page-1.png",
+      "image_sha256": "39f96f74e68f4b8f6d17ddfe90ca2e04212b2e67826488ef3954a29f83a50748",
+      "result_path": "extractions/ocr-review/EFTA02214101-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "f24d5d1d95fdb705285267767f7f6f9630851d84669d0a15e5cdb427479df9cf",
+      "recognized_lines": 37,
+      "recognized_characters": 1139,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "41a0b9c6805b530626b71e67343606bfc563c4e5e58b33049909904f030faa0a",
+      "finding": "Local OCR still damages the outer sender, splits body reading order and loses digits in the forwarded timestamp. It reads a visible address more clearly, but no identity inference or native correction is accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02214101-editorial-readings.json",
+    "sha256": "f1652a331667039576ccd91f01baccf11f6966b2d99ef045c6c62c15ff83e59a"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Redacted identities unavailable",
+    "Incomplete/damaged native and OCR headers; nested enumeration incomplete",
+    "Sent, quoted, planned-event and document dates require separate adjudication"
+  ],
+  "publication": "Raw OCR/images and editorial layers remain ignored private evidence; findings and source hashes only."
+}

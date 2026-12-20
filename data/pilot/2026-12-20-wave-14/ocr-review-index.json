@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Four acquisition-flagged files; five source pages, five local OCR attempts; zero native replacements or literal transcriptions.",
+  "reviews": [
+    {
+      "file_id": "EFTA02212885",
+      "review_file": "ocr-review-EFTA02212885.json",
+      "review_sha256": "fa18c94447b4dee8610458c90fc4b8ca815d321e0a96646596b27ad77abc99fb"
+    },
+    {
+      "file_id": "EFTA02214101",
+      "review_file": "ocr-review-EFTA02214101.json",
+      "review_sha256": "b3e0e5770f1db296892cc6081a66169cd1527a14aad5e18621da6d74af021ccb"
+    },
+    {
+      "file_id": "EFTA02215611",
+      "review_file": "ocr-review-EFTA02215611.json",
+      "review_sha256": "2b50fe7bddbd24aaaf4086c09f60c586600e0f6f3672202668dc26af77a5ab4d"
+    },
+    {
+      "file_id": "EFTA02217061",
+      "review_file": "ocr-review-EFTA02217061.json",
+      "review_sha256": "6ba977829e62271bb00922648d7a33e88e9df1b46a0bc65dcc27a98471382f6f"
+    }
+  ]
+}

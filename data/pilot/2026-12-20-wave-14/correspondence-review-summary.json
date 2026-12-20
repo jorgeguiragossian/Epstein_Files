@@ -1,0 +1,19 @@
+{
+  "candidate_occurrences": 8,
+  "reviewed_candidates": 8,
+  "unreviewed_candidates": 0,
+  "body_partitions": 7,
+  "header_status_counts": {
+    "redacted_or_native_layout_errors": 8
+  },
+  "boundary_status_counts": {
+    "scoped_lossless_partition": 7,
+    "calendar_alert_not_correspondence": 1
+  },
+  "unique_messages": null,
+  "contact_rankings_ready": false,
+  "public_site_integration": false,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "scope": "Eight detected occurrences reviewed: seven lossless native-body partitions and one non-correspondence schedule alert. Nested enumeration remains incomplete; no identity/contact/primary-date promotion."
+}

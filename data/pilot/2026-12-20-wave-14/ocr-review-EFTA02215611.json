@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02215611",
+  "dataset": 11,
+  "source_sha256": "f2c2a42678ed812b9d5b53c71b65a09035746f59c8dd2b93940d76e79fc90e41",
+  "native_extraction_sha256": "106f1aa94b64cf6cf077cb5d07a3d4077311dd8a8c24906cff5e9020b4c7c227",
+  "method": "Local Windows.Media.Ocr en-US on PDFium scale-3 full-page renders; visual source/native comparison. No external OCR service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02215611-page-1.png",
+      "image_sha256": "1f9cefc665beefa99bd8c5dced326d82c5e087772645abce5fa4d9127c4167c1",
+      "result_path": "extractions/ocr-review/EFTA02215611-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "afb0bb4de804479132401c1658ed2e4002108c7e33c312c225035f931f5485ef",
+      "recognized_lines": 21,
+      "recognized_characters": 558,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "7a555778bbb02223a10059fdd844c48af4fd6676bfeb6532a08f02507604bc9c",
+      "finding": "Local OCR omits the outer recipient/Cc and sent-time digits; original-message date remains damaged. Source shows a nested original-message block, not separately enumerated by the parser. No replacement, identity or medical inference accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02215611-editorial-readings.json",
+    "sha256": "1236ae363af0ff3beb8c47e29f237e84b715cd141c6fe42993066d83a2e14454"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Redacted identities unavailable",
+    "Incomplete/damaged native and OCR headers; nested enumeration incomplete",
+    "Sent, quoted, planned-event and document dates require separate adjudication"
+  ],
+  "publication": "Raw OCR/images and editorial layers remain ignored private evidence; findings and source hashes only."
+}
