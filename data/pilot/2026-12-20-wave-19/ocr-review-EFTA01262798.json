@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA01262798",
+  "dataset": 10,
+  "source_sha256": "06a91aba34305e4901f859a81bdf7c4c4d46d176ded434eb9fab6e2672c930dc",
+  "native_extraction_sha256": "9f141af7be33399aa94d0938137f88c42b3560b6296b28384e551f84678cfd9a",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; check reverse additionally rotated 90 and 270 degrees. Source/native comparison; no external service or complete financial transcription.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 4,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01262798-page-4-r0.png",
+      "image_sha256": "5f757aa5c54514e1d2e72b2d7315ddadf15bb15c75fed872a9a8412c2a6df365",
+      "result_path": "extractions/ocr-review/EFTA01262798-page-4-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "0634adbb4d284446bbe7a511009290746fc8fddcd338d61271a4ac477519a2e7",
+      "recognized_lines": 31,
+      "recognized_characters": 1813,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 7,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01262798-page-7-r0.png",
+      "image_sha256": "2764b5c0064fbcba85e305fb3f8cd4fae81e6c890884c08553b2d262fbd09377",
+      "result_path": "extractions/ocr-review/EFTA01262798-page-7-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "9a9f4e50f5c64a4b01ba90ccd21a8af5a4c35cb7dce676ca6dedc40f3ad2f2e7",
+      "recognized_lines": 14,
+      "recognized_characters": 324,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 4,
+      "native_text_sha256": "128aa5b2880cc1e5caf025e5a607c1a7ebfb2d50f089c0bf45dae8bb9dde72c1",
+      "finding": "Local OCR retains printed application date but damages statutory symbols, signature/name content and form-version punctuation. Native text remains authoritative extraction; no signature authentication, identity repair, legal-status conclusion or replacement accepted. Application day and form revision are distinct roles."
+    },
+    {
+      "pdf_page": 7,
+      "native_text_sha256": "17f9802a035f61376f7831f723c1ee78cc13cc1e25dee4d569387362bdeab51e",
+      "finding": "Local OCR retains printed January/month and JAN 0 8 2020 stamp but does not fill the blank day in the dated line; signature-area text and stamp/issue association remain separate. No issue/filing/service date adjudicated, no completed collection or native replacement accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA01262798-editorial-readings.json",
+    "sha256": "184b1d347cb40d7476214784819bf701923a4b4e14438975270405b8d3e4142f"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Nine-page bounded OCR scope across five PDFs, not complete financial/legal content verification",
+    "Dates, amounts, handwriting and row/column associations remain unreliable; no verified identities, signatures, transactions or reconciliation",
+    "Application/order/stamp/form revision, report generation, statement interval and posting dates require separate role adjudication",
+    "Redacted data unavailable; no reconstruction or embedded instruction execution"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private; findings and source hashes only."
+}

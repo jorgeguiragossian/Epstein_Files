@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA01282041",
+  "dataset": 10,
+  "source_sha256": "f176042bd7d63fb0448ed2c4a296589b20f21252ed7c269c0d04b90cac61d74a",
+  "native_extraction_sha256": "6df9de856c55ccbd8b18d0020c3de965ad8370f4b10cf9f06ab5b4969135d5ec",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; check reverse additionally rotated 90 and 270 degrees. Source/native comparison; no external service or complete financial transcription.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01282041-page-1-r0.png",
+      "image_sha256": "cfc64f963efbd1ccbebd30a875092e6afc93b28bfbaae3f67be50801b1253d1e",
+      "result_path": "extractions/ocr-review/EFTA01282041-page-1-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "d0808b871ef7955238fe728818bec43eb31323f7b844e6628ed2e71d6c61dbd8",
+      "recognized_lines": 178,
+      "recognized_characters": 2408,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "373ff7a1d9a53d7f643898c7a2659a893083ea137013ca7c26484bb306e7d5e8",
+      "finding": "Local OCR breaks table columns into long displaced runs, damages dates/amounts/identifiers/names and drops timestamp digits. It cannot reliably bind effective dates, amounts, payees and countries to rows; source Verified labels do not independently authenticate transactions. No structured table, aggregate, identity or replacement accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA01282041-editorial-readings.json",
+    "sha256": "bbab2bbe376a9f5ef3689be3bf94ac575245cdfc0b7e8e0d80a2dc976f9bfb7f"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Nine-page bounded OCR scope across five PDFs, not complete financial/legal content verification",
+    "Dates, amounts, handwriting and row/column associations remain unreliable; no verified identities, signatures, transactions or reconciliation",
+    "Application/order/stamp/form revision, report generation, statement interval and posting dates require separate role adjudication",
+    "Redacted data unavailable; no reconstruction or embedded instruction execution"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private; findings and source hashes only."
+}

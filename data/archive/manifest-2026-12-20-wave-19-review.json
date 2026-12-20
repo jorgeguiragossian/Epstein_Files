@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "bucket": "epstein-files-archive",
+  "batch": "2026-12-20-wave-19",
+  "source_revision": "d3278a8776eb9646f49740b57cbb33efebdec34a",
+  "scope": "Every current file in the selected batch (or all data/pilot if no batch), including PDFs, native/OCR evidence and metadata. Excludes Downloads, temporary QA sheets, software dependencies, credentials and Git internals.",
+  "files": [
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/cache/ds10-EFTA01262798.pdf",
+      "bytes": 708905,
+      "sha256": "06a91aba34305e4901f859a81bdf7c4c4d46d176ded434eb9fab6e2672c930dc",
+      "object_key": "evidence/sha256/06a91aba34305e4901f859a81bdf7c4c4d46d176ded434eb9fab6e2672c930dc"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/cache/ds10-EFTA01280446.pdf",
+      "bytes": 66131,
+      "sha256": "b264fd9af440487a9cca5915764d615c2cf44f20f7e4c0202f89899988180964",
+      "object_key": "evidence/sha256/b264fd9af440487a9cca5915764d615c2cf44f20f7e4c0202f89899988180964"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/cache/ds10-EFTA01282041.pdf",
+      "bytes": 59032,
+      "sha256": "f176042bd7d63fb0448ed2c4a296589b20f21252ed7c269c0d04b90cac61d74a",
+      "object_key": "evidence/sha256/f176042bd7d63fb0448ed2c4a296589b20f21252ed7c269c0d04b90cac61d74a"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/cache/ds10-EFTA01285834.pdf",
+      "bytes": 199177,
+      "sha256": "46b05416c401480708a5cfbc8933db38778b784765dbeb502a6f282e3c9723a6",
+      "object_key": "evidence/sha256/46b05416c401480708a5cfbc8933db38778b784765dbeb502a6f282e3c9723a6"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/cache/ds10-EFTA01288145.pdf",
+      "bytes": 172318,
+      "sha256": "ec932ec94ef08381ea3858d161ab219371cc8ac371d9d59802912f4e12e0f453",
+      "object_key": "evidence/sha256/ec932ec94ef08381ea3858d161ab219371cc8ac371d9d59802912f4e12e0f453"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/correspondence-review-summary.json",
+      "bytes": 591,
+      "sha256": "9bae9c422f2966dcf0f3c1aff4e8343bf8f8448ba0d582ca1ee543429e895ce3",
+      "object_key": "evidence/sha256/9bae9c422f2966dcf0f3c1aff4e8343bf8f8448ba0d582ca1ee543429e895ce3"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/correspondence-reviews.json",
+      "bytes": 559,
+      "sha256": "3568af89a636f0c23fc0042db2b1c6ceccc9f802ab4878fc7b2210868859fd82",
+      "object_key": "evidence/sha256/3568af89a636f0c23fc0042db2b1c6ceccc9f802ab4878fc7b2210868859fd82"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/downloads.json",
+      "bytes": 6891,
+      "sha256": "a5476121e15755d8fff2bb20391d2148d2d2568a8c2070c10e6aacfcd790aa91",
+      "object_key": "evidence/sha256/a5476121e15755d8fff2bb20391d2148d2d2568a8c2070c10e6aacfcd790aa91"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/correspondence-reviewed/catalog.json",
+      "bytes": 321,
+      "sha256": "0794bf8b5b0508efb88a20d34a33285fbb1ea52b45b6a0157445ec899b924afd",
+      "object_key": "evidence/sha256/0794bf8b5b0508efb88a20d34a33285fbb1ea52b45b6a0157445ec899b924afd"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ds10-EFTA01262798.json",
+      "bytes": 22726,
+      "sha256": "9f141af7be33399aa94d0938137f88c42b3560b6296b28384e551f84678cfd9a",
+      "object_key": "evidence/sha256/9f141af7be33399aa94d0938137f88c42b3560b6296b28384e551f84678cfd9a"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ds10-EFTA01280446.json",
+      "bytes": 2536,
+      "sha256": "8e28d17e5452e3313c4b310c0be27b635458dcdf0e2151f6126d42ea1b3283e5",
+      "object_key": "evidence/sha256/8e28d17e5452e3313c4b310c0be27b635458dcdf0e2151f6126d42ea1b3283e5"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ds10-EFTA01282041.json",
+      "bytes": 14678,
+      "sha256": "6df9de856c55ccbd8b18d0020c3de965ad8370f4b10cf9f06ab5b4969135d5ec",
+      "object_key": "evidence/sha256/6df9de856c55ccbd8b18d0020c3de965ad8370f4b10cf9f06ab5b4969135d5ec"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ds10-EFTA01285834.json",
+      "bytes": 12461,
+      "sha256": "a65f727fc9febdcb78d716c5d9dbc582b1cca30df3cf89bda821554bc9cb0b42",
+      "object_key": "evidence/sha256/a65f727fc9febdcb78d716c5d9dbc582b1cca30df3cf89bda821554bc9cb0b42"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ds10-EFTA01288145.json",
+      "bytes": 12785,
+      "sha256": "c036f318de3b0c6b31faebbe174ace993e33836803725be2c1dc77e40fae9c34",
+      "object_key": "evidence/sha256/c036f318de3b0c6b31faebbe174ace993e33836803725be2c1dc77e40fae9c34"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/native-email-candidates.json",
+      "bytes": 103,
+      "sha256": "91db15df7c8937b159c1b84dd06155b128761f066d994ca022824d127c590145",
+      "object_key": "evidence/sha256/91db15df7c8937b159c1b84dd06155b128761f066d994ca022824d127c590145"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/attempt-plan.json",
+      "bytes": 6150,
+      "sha256": "008df433d2f913716e6f19efa0cc0a24d446edbd4bee3392efdc951eb189b2e5",
+      "object_key": "evidence/sha256/008df433d2f913716e6f19efa0cc0a24d446edbd4bee3392efdc951eb189b2e5"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01262798-editorial-readings.json",
+      "bytes": 152,
+      "sha256": "184b1d347cb40d7476214784819bf701923a4b4e14438975270405b8d3e4142f",
+      "object_key": "evidence/sha256/184b1d347cb40d7476214784819bf701923a4b4e14438975270405b8d3e4142f"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01262798-page-4-r0.json",
+      "bytes": 105886,
+      "sha256": "0634adbb4d284446bbe7a511009290746fc8fddcd338d61271a4ac477519a2e7",
+      "object_key": "evidence/sha256/0634adbb4d284446bbe7a511009290746fc8fddcd338d61271a4ac477519a2e7"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01262798-page-4-r0.png",
+      "bytes": 811413,
+      "sha256": "5f757aa5c54514e1d2e72b2d7315ddadf15bb15c75fed872a9a8412c2a6df365",
+      "object_key": "evidence/sha256/5f757aa5c54514e1d2e72b2d7315ddadf15bb15c75fed872a9a8412c2a6df365"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01262798-page-7-r0.json",
+      "bytes": 21104,
+      "sha256": "9a9f4e50f5c64a4b01ba90ccd21a8af5a4c35cb7dce676ca6dedc40f3ad2f2e7",
+      "object_key": "evidence/sha256/9a9f4e50f5c64a4b01ba90ccd21a8af5a4c35cb7dce676ca6dedc40f3ad2f2e7"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01262798-page-7-r0.png",
+      "bytes": 245993,
+      "sha256": "2764b5c0064fbcba85e305fb3f8cd4fae81e6c890884c08553b2d262fbd09377",
+      "object_key": "evidence/sha256/2764b5c0064fbcba85e305fb3f8cd4fae81e6c890884c08553b2d262fbd09377"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01280446-editorial-readings.json",
+      "bytes": 152,
+      "sha256": "d2c85b9b60af96b1bc91d8ce9d138fc462658d07ea37c7a279e2af7b1c4ba126",
+      "object_key": "evidence/sha256/d2c85b9b60af96b1bc91d8ce9d138fc462658d07ea37c7a279e2af7b1c4ba126"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01280446-page-1-r0.json",
+      "bytes": 10781,
+      "sha256": "356b39243f8df9d43d6462b1883e36015f9c70f7bd651eb170e77545ff08d3c2",
+      "object_key": "evidence/sha256/356b39243f8df9d43d6462b1883e36015f9c70f7bd651eb170e77545ff08d3c2"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01280446-page-1-r0.png",
+      "bytes": 269385,
+      "sha256": "8034f6e7daeac779b1daf51d1e782f5f08e9e54d0ca90e5a8ee7f7da048735a7",
+      "object_key": "evidence/sha256/8034f6e7daeac779b1daf51d1e782f5f08e9e54d0ca90e5a8ee7f7da048735a7"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01280446-page-2-r0.json",
+      "bytes": 3547,
+      "sha256": "abd37e4c06f96b7d054ae9b0c6ed4606c8e66e47188ce973c3e533c48453e660",
+      "object_key": "evidence/sha256/abd37e4c06f96b7d054ae9b0c6ed4606c8e66e47188ce973c3e533c48453e660"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01280446-page-2-r0.png",
+      "bytes": 188342,
+      "sha256": "2e92f95663a9db9edf40b763eaa9ebc235b80fee8d90abdee766cdee2364337b",
+      "object_key": "evidence/sha256/2e92f95663a9db9edf40b763eaa9ebc235b80fee8d90abdee766cdee2364337b"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01280446-page-2-r270.json",
+      "bytes": 4110,
+      "sha256": "a60861b56da58af7b09dad00f1ffb418a333ae8d0f903cfddb66ded9a4084c04",
+      "object_key": "evidence/sha256/a60861b56da58af7b09dad00f1ffb418a333ae8d0f903cfddb66ded9a4084c04"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01280446-page-2-r270.png",
+      "bytes": 205339,
+      "sha256": "fcc2d4410e3d5746e032e73302682a22a8824de381d115c98696058af94b742b",
+      "object_key": "evidence/sha256/fcc2d4410e3d5746e032e73302682a22a8824de381d115c98696058af94b742b"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01280446-page-2-r90.json",
+      "bytes": 1367,
+      "sha256": "92139d2c3b047c5c665e2e97014d974b74a55f16eb64b6d407928019007d2448",
+      "object_key": "evidence/sha256/92139d2c3b047c5c665e2e97014d974b74a55f16eb64b6d407928019007d2448"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01280446-page-2-r90.png",
+      "bytes": 204620,
+      "sha256": "12e62131530c07fdc91f282528071a99b2726cc9a76f0e8c064407a769c2c01d",
+      "object_key": "evidence/sha256/12e62131530c07fdc91f282528071a99b2726cc9a76f0e8c064407a769c2c01d"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01282041-editorial-readings.json",
+      "bytes": 152,
+      "sha256": "bbab2bbe376a9f5ef3689be3bf94ac575245cdfc0b7e8e0d80a2dc976f9bfb7f",
+      "object_key": "evidence/sha256/bbab2bbe376a9f5ef3689be3bf94ac575245cdfc0b7e8e0d80a2dc976f9bfb7f"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01282041-page-1-r0.json",
+      "bytes": 145194,
+      "sha256": "d0808b871ef7955238fe728818bec43eb31323f7b844e6628ed2e71d6c61dbd8",
+      "object_key": "evidence/sha256/d0808b871ef7955238fe728818bec43eb31323f7b844e6628ed2e71d6c61dbd8"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01282041-page-1-r0.png",
+      "bytes": 741024,
+      "sha256": "cfc64f963efbd1ccbebd30a875092e6afc93b28bfbaae3f67be50801b1253d1e",
+      "object_key": "evidence/sha256/cfc64f963efbd1ccbebd30a875092e6afc93b28bfbaae3f67be50801b1253d1e"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01285834-editorial-readings.json",
+      "bytes": 152,
+      "sha256": "516939b83f0e0232227b9e3545d266838259dbfb97719ffbd755b72e748193b8",
+      "object_key": "evidence/sha256/516939b83f0e0232227b9e3545d266838259dbfb97719ffbd755b72e748193b8"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01285834-page-1-r0.json",
+      "bytes": 68441,
+      "sha256": "8c01b9c70c8776bd7ebee086b5b01c80ad387729eea195d1b805d62367790c34",
+      "object_key": "evidence/sha256/8c01b9c70c8776bd7ebee086b5b01c80ad387729eea195d1b805d62367790c34"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01285834-page-1-r0.png",
+      "bytes": 458074,
+      "sha256": "506c37fe81984d653a7c2e9cb00d82070d2de744d15e83f7fe33448d4f604f8f",
+      "object_key": "evidence/sha256/506c37fe81984d653a7c2e9cb00d82070d2de744d15e83f7fe33448d4f604f8f"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01285834-page-2-r0.json",
+      "bytes": 97594,
+      "sha256": "0cca7542f650dc5c89bd8ad301fa3340e0f8ce7b751e7f1095da3e468ab9ba58",
+      "object_key": "evidence/sha256/0cca7542f650dc5c89bd8ad301fa3340e0f8ce7b751e7f1095da3e468ab9ba58"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01285834-page-2-r0.png",
+      "bytes": 596425,
+      "sha256": "050cf5f5cbcb4a255ed3d0bee07aa05dbee9bebc565b6fccbfa58d6e6c531936",
+      "object_key": "evidence/sha256/050cf5f5cbcb4a255ed3d0bee07aa05dbee9bebc565b6fccbfa58d6e6c531936"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01288145-editorial-readings.json",
+      "bytes": 152,
+      "sha256": "002018995355402f6f017b641cf8ab39b077fb7f0f69369b147708d9a1d30502",
+      "object_key": "evidence/sha256/002018995355402f6f017b641cf8ab39b077fb7f0f69369b147708d9a1d30502"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01288145-page-1-r0.json",
+      "bytes": 74912,
+      "sha256": "741b139a72d10865fda48086f50d76b3a0977dfc2cd9e6ffe639f5d8120bf945",
+      "object_key": "evidence/sha256/741b139a72d10865fda48086f50d76b3a0977dfc2cd9e6ffe639f5d8120bf945"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01288145-page-1-r0.png",
+      "bytes": 444201,
+      "sha256": "29d0297bc0524e460abf27e9e8039a0afaa1b019e91d2dbccc7f929bf0daa0a9",
+      "object_key": "evidence/sha256/29d0297bc0524e460abf27e9e8039a0afaa1b019e91d2dbccc7f929bf0daa0a9"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01288145-page-2-r0.json",
+      "bytes": 70104,
+      "sha256": "d1d2e7dd79d96a2b91b259ec70f203a8cd9e8f14b461064394b4e70c74092890",
+      "object_key": "evidence/sha256/d1d2e7dd79d96a2b91b259ec70f203a8cd9e8f14b461064394b4e70c74092890"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/extractions/ocr-review/EFTA01288145-page-2-r0.png",
+      "bytes": 357964,
+      "sha256": "619da0421c92628f6594bad62f9a1724541e9849d4d5cec4b9ba8ea6bf01b90a",
+      "object_key": "evidence/sha256/619da0421c92628f6594bad62f9a1724541e9849d4d5cec4b9ba8ea6bf01b90a"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/metrics.csv",
+      "bytes": 1315,
+      "sha256": "68533d7f58cb1795bb1317912ca68a476f9b82316cb897f88ec8e7de9ccced2b",
+      "object_key": "evidence/sha256/68533d7f58cb1795bb1317912ca68a476f9b82316cb897f88ec8e7de9ccced2b"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/metrics.json",
+      "bytes": 13417,
+      "sha256": "5b9ddf42120a3fa78615acb0ba3b7a12009e7341cbf29d3fba7d2ac2e434240b",
+      "object_key": "evidence/sha256/5b9ddf42120a3fa78615acb0ba3b7a12009e7341cbf29d3fba7d2ac2e434240b"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/ocr-review-EFTA01262798.json",
+      "bytes": 3906,
+      "sha256": "05beb23f4cf9294d9c9c35bf61651bfea1b37d5ff578a34ad25b8c0e857499be",
+      "object_key": "evidence/sha256/05beb23f4cf9294d9c9c35bf61651bfea1b37d5ff578a34ad25b8c0e857499be"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/ocr-review-EFTA01280446.json",
+      "bytes": 5116,
+      "sha256": "8997102e77f9a1ec1b8388a20b774e15ebeef6640b9e9cb9294a85492ca4c4d2",
+      "object_key": "evidence/sha256/8997102e77f9a1ec1b8388a20b774e15ebeef6640b9e9cb9294a85492ca4c4d2"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/ocr-review-EFTA01282041.json",
+      "bytes": 2876,
+      "sha256": "ff1dc2a3487bee0f05fd16b0e1cb1a91e79a80576a5d1b9d6039b7cb15b71160",
+      "object_key": "evidence/sha256/ff1dc2a3487bee0f05fd16b0e1cb1a91e79a80576a5d1b9d6039b7cb15b71160"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/ocr-review-EFTA01285834.json",
+      "bytes": 3822,
+      "sha256": "0d5a9fe27a2bc8c99ab22eddc76b2e2aa5804cfe5e8b006c9c56327c11844836",
+      "object_key": "evidence/sha256/0d5a9fe27a2bc8c99ab22eddc76b2e2aa5804cfe5e8b006c9c56327c11844836"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/ocr-review-EFTA01288145.json",
+      "bytes": 3829,
+      "sha256": "0b8245a9d29d02266643313ed424c7ce42914410ff4ed55470c37e9ff231c80e",
+      "object_key": "evidence/sha256/0b8245a9d29d02266643313ed424c7ce42914410ff4ed55470c37e9ff231c80e"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/ocr-review-index.json",
+      "bytes": 1254,
+      "sha256": "31797c503df0dbc85cca6e59c36ac7b4ca07db5a2309f614de98a153fefad4a3",
+      "object_key": "evidence/sha256/31797c503df0dbc85cca6e59c36ac7b4ca07db5a2309f614de98a153fefad4a3"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/quality-review.json",
+      "bytes": 7471,
+      "sha256": "9d148c73feb7552f1a517b0f8be37c736ff8841d876e7ab967b40cbbc2356dc8",
+      "object_key": "evidence/sha256/9d148c73feb7552f1a517b0f8be37c736ff8841d876e7ab967b40cbbc2356dc8"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-19/selection.json",
+      "bytes": 8376,
+      "sha256": "4e5602a8592bd0462093baeb7d6dcf9e25b4a489301b6d2e3b8aaa793100bc50",
+      "object_key": "evidence/sha256/4e5602a8592bd0462093baeb7d6dcf9e25b4a489301b6d2e3b8aaa793100bc50"
+    }
+  ],
+  "file_count": 53,
+  "total_bytes": 6463326
+}

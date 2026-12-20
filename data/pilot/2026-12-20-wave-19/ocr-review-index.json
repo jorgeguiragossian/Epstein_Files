@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Five flagged PDFs; eleven local OCR attempts on nine source pages, including three check-reverse orientations. Zero literal transcriptions/native replacements or structured transactions.",
+  "reviews": [
+    {
+      "file_id": "EFTA01262798",
+      "review_file": "ocr-review-EFTA01262798.json",
+      "review_sha256": "05beb23f4cf9294d9c9c35bf61651bfea1b37d5ff578a34ad25b8c0e857499be"
+    },
+    {
+      "file_id": "EFTA01280446",
+      "review_file": "ocr-review-EFTA01280446.json",
+      "review_sha256": "8997102e77f9a1ec1b8388a20b774e15ebeef6640b9e9cb9294a85492ca4c4d2"
+    },
+    {
+      "file_id": "EFTA01282041",
+      "review_file": "ocr-review-EFTA01282041.json",
+      "review_sha256": "ff1dc2a3487bee0f05fd16b0e1cb1a91e79a80576a5d1b9d6039b7cb15b71160"
+    },
+    {
+      "file_id": "EFTA01285834",
+      "review_file": "ocr-review-EFTA01285834.json",
+      "review_sha256": "0d5a9fe27a2bc8c99ab22eddc76b2e2aa5804cfe5e8b006c9c56327c11844836"
+    },
+    {
+      "file_id": "EFTA01288145",
+      "review_file": "ocr-review-EFTA01288145.json",
+      "review_sha256": "0b8245a9d29d02266643313ed424c7ce42914410ff4ed55470c37e9ff231c80e"
+    }
+  ]
+}
