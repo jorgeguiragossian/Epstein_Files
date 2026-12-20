@@ -8,12 +8,12 @@
   "public_search_integration": true,
   "reviewed_candidates": 12,
   "lossless_body_partitions": 12,
-  "document_date_status": "unreviewed",
+  "document_date_status": "five_dated",
   "remaining_review_items": [
-    "Primary dates unreviewed; report/template/collection/as-of/interview and email/quoted/call dates distinct",
     "Nested message enumeration incomplete; no unique-message/contact verification",
     "Damaged native/OCR headers preserved; no replacements",
     "Investigative allegations and proffers remain attributed source statements",
-    "Referenced attachments/exhibits not separately acquired or verified"
+    "Referenced attachments/exhibits not separately acquired or verified",
+    "Primary dates are report/entry/outer-Sent days, not verification of alleged events or quoted transmissions"
   ]
 }

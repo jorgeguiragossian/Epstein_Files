@@ -16,12 +16,17 @@ def get(path):
 def main():
     overview = get('/api/overview')
     assert overview['documents'] == 225 and overview['pages'] == 2992
-    for fid in ['EFTA02730271','EFTA02731484','EFTA02731630','EFTA02731729','EFTA02858495']:
-        assert get('/api/documents/'+fid)['date_review']['status']=='unreviewed'
+    for fid,day,role in [('EFTA02730271','2022-03-21','report'),('EFTA02731484','2023-07-21','email_sent'),('EFTA02731630','2024-03-05','email_sent'),('EFTA02731729','2021-08-17','email_sent'),('EFTA02858495','2019-10-22','report')]:
+        review=get('/api/documents/'+fid)['date_review']
+        assert review['status']=='dated' and review['primary_date']==day and review['date_type']==role
+        assert get('/api/search?q='+fid+'&date_from='+day+'&date_to='+day)['total_documents']==1
     for fid in ['EFTA02730271','EFTA02731630','EFTA02731729']:
         assessment=get('/api/documents/'+fid)['source_quality_review']['ocr_assessment']
         assert assessment['inspected_pdf_pages']==[1] and assessment['native_replacement_accepted'] is False
-    assert get('/api/search?q=EFTA02731484&date_from=2023-07-21&date_to=2023-07-21')['total_documents']==0
+    assert get('/api/search?q=EFTA02730271&date_from=2022-01-19&date_to=2022-01-19')['total_documents']==0
+    assert get('/api/search?q=EFTA02731630&date_from=2024-03-04&date_to=2024-03-04')['total_documents']==0
+    assert get('/api/search?q=EFTA02731729&date_from=2021-08-16&date_to=2021-08-16')['total_documents']==0
+    assert get('/api/search?q=EFTA02858495&date_from=2019-10-21&date_to=2019-10-21')['total_documents']==0
     assert get('/api/search?q=EFTA02858495&date_from=2019-10-16&date_to=2019-10-16')['total_documents']==0
     for fid,count in [('EFTA02731484',2),('EFTA02731630',6),('EFTA02731729',4)]:
         result=get('/api/emails?document='+fid)
@@ -115,9 +120,9 @@ def main():
     assert page['page']['number'] == 2 and page['page']['text']
     assert get('/api/search?quality=review')['total_documents'] == 105
     assert get('/api/search?q=zzznomatchpilot')['total_documents'] == 0
-    assert overview['date_status_counts']=={'dated':83,'uncertain':77,'unreviewed':65}
+    assert overview['date_status_counts']=={'dated':88,'uncertain':77,'unreviewed':60}
     words=get('/api/words')
-    assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(83,142)
+    assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(88,137)
     reporting=get('/api/words?date_basis=reporting_period')
     assert (reporting['eligible_reporting_period_documents'],reporting['excluded_without_reviewed_period'],reporting['selected_documents'])==(8,217,8)
     selected=get('/api/words?date_basis=reporting_period&date_from=2015-11-30&date_to=2015-11-30')
@@ -133,13 +138,13 @@ def main():
     memo=get('/api/search?q=EFTA00034623&date_from=2019-07-23&date_to=2019-07-23')
     assert memo['total_documents']==0
     timeline=get('/api/timeframes')
-    assert (timeline['selected_documents'],timeline['prepared_briefs'],timeline['date_evidence_only'],timeline['source_checked_briefs'])==(83,36,47,36)
+    assert (timeline['selected_documents'],timeline['prepared_briefs'],timeline['date_evidence_only'],timeline['source_checked_briefs'])==(88,36,52,36)
     assert get('/api/timeframes?date_from=2017-05-23&date_to=2017-05-23')['selected_documents']==0
     dated=get('/api/search?date_from=2019-06-18&date_to=2019-06-18')
     assert dated['total_documents']==1 and dated['results'][0]['id']=='EFTA00008529'
     assert get('/api/search?date_status=uncertain')['total_documents']==77
     assert get('/api/search?date_status=undated')['total_documents']==0
-    assert get('/api/search?date_status=unreviewed')['total_documents']==65
+    assert get('/api/search?date_status=unreviewed')['total_documents']==60
     assert get('/api/search?date_from=2014-01-01&date_to=2014-01-01&q=EFTA02730265')['total_documents']==0
     assert get('/api/documents/EFTA00039806')['date_review']['evidence_page']==2
     people=get('/api/people')['people']
