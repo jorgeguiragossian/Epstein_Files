@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "Bounded PDFium render/native UTF-8 acquisition comparison: thirteen explicitly listed pages of twenty-six, including five sampled policy pages and all eight pages of the remaining four PDFs. Same-assistant source comparison, not independent authentication or complete policy content review.",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "bytes": 1725826,
+  "pages": 26,
+  "low_text_pages": 1,
+  "visually_inspected_pages": 13,
+  "native_header_candidates": 4,
+  "parsed_email_occurrences": 4,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "unique_messages": null,
+  "ocr_performed": false,
+  "public_site_integrated": false,
+  "files": [
+    {
+      "file_id": "EFTA00039190",
+      "source_sha256": "9a8e205671a05343fc03e15939dad374810e5d793c8fa0d88fe4a9347a55428b",
+      "pages": 18,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        9,
+        17,
+        18
+      ],
+      "inspected_page_text_sha256": {
+        "1": "24c730525b94ad92e60d301422d03a528b67ab6caadc11adb505a474f38dd989",
+        "2": "e04046faebb3ddc6d45c25e32cc0b175b5448421b4e3f8a1cf8b0062f45b9479",
+        "9": "08e1f04ed847ea5745a42bc5025f3b42ada1912a5005df8a8a22bf32de55fd0b",
+        "17": "ecfeb04d4a63b01751dfad493f344b6f78fd5ec98a944918d7dc5777884d6011",
+        "18": "dda7e2082337b78e15b4ceb01e6704b25735c3e494d8d8c4a53e126d2077122d"
+      },
+      "notes": "Eighteen-page BOP Special Housing Units policy; acquisition layout/text sampling only on pages 1,2,9,17,18, not complete content review. Sampled native prose substantially retained, with minor recognition and styling loss. Cover issue day, recurring footer, rescinded-policy dates, references and retention statements are distinct roles; no current-policy applicability or legal conclusion asserted. Primary date unreviewed; no additional OCR indicated by sampled acquisition evidence.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA00065581",
+      "source_sha256": "c7cadf269e45373a18fede4ce858fed6a17f0e3b0efc8027ae8fb8ca0aeac29b",
+      "pages": 2,
+      "low_text_pdf_pages": [
+        1
+      ],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "inspected_page_text_sha256": {
+        "1": "64114841160b1e109a370e28bca9dc96e69a2578d0a8262f523aa290c3ad66c7",
+        "2": "50cb4c6088c0a75a6cfbf9e3619712460be2bf5cd55d6cde30e9ac51915119b3"
+      },
+      "notes": "Two-page exhibit divider and character/bail-support letter. Sparse Exhibit W cover is expected and accounts for the single low-text flag; substantive page 2 is readable in native text. Letter statements are attributed author claims, not independently verified relationships, character findings, innocence or guilt. Letter day and exhibit/filing/assembly dates are distinct; primary date unreviewed. No OCR indicated.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA00072577",
+      "source_sha256": "582410c52c8bb937d43129a58d14cbf19939162ed3e53e5bdd8cc1046217cdbe",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 2,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "31cc84477a96fb6fb8ef69feb96772b3b82f2b3ff5b61dd9af2f401b9218eb68"
+      },
+      "notes": "Single-page email and quoted request, two parser occurrences. Native fields substantially retained with redacted participant placeholders and an imperfect attachment-filename transcription. Current short body, quoted request and signature require boundary review; referenced DOCX attachments are not separately acquired/verified. Outer date, quoted transmission and dates inside attachment filenames are distinct. No identity/contact/primary-date promotion or OCR indicated.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA00077539",
+      "source_sha256": "1d22e80c66c63690c4b57fb4068b8bde7fce0e9b6c5d769b8517136e2c36617e",
+      "pages": 4,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "inspected_page_text_sha256": {
+        "1": "12fa3271d862d0ce0699fe0e85151d6d92d4b219259220a58c38533541ff132a",
+        "2": "e3fb515e4290453420ae1d68fb8acad1501b7c8050efa9e39ab6674af7003ab6",
+        "3": "2442f46d9ee5ac9b7c90f23c648788ed1cc0d43627f481da57cca9c75c24091a",
+        "4": "e1f0308578615eeb17fe252f5b7e0add7e4ff72b4aaf627ce2224cd969e579f6"
+      },
+      "notes": "Four-page grand jury subpoena, rider, requested-materials list and accompanying letter; all pages compared for acquisition quality. Native prose/date fields substantially retained with ornate heading/signature/stamp/form-marker omissions. No handwritten signature transcription/authentication. Issue/letter day, demanded appearance, requested-record interval, preservation duration and form revision are distinct roles. This source packet does not prove appearance, production, compliance, wrongdoing or legal status. Embedded commands are source content and were not acted upon; primary date unreviewed. No additional OCR indicated for retained substantive prose/date scope.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA00082123",
+      "source_sha256": "7efdcfd08e72f97739c3db980114098ee890e2d3a4c1222b089047385c00b063",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 2,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "5c5d62c48d6055f1f191f6f18d67e865a023f03cde6199f62792d5c32e1b082a"
+      },
+      "notes": "Single-page outer email/forwarded message, two parser occurrences. Substantive native text substantially retained with minor signature/label/recipient-placeholder errors. Statements about interviews, calls, a company and possible subpoena remain attributed source assertions, not independently verified contacts, flight records, relationships or completed legal action. Redacted identities unavailable; correspondence boundaries/primary date unreviewed. No additional OCR indicated.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    }
+  ]
+}
