@@ -281,6 +281,7 @@ async function openDocument(id, page, focus = false) {
         panel.append(node('p','evidence-note','Observed starts are not complete component segmentation. No primary date or verified legal status is assigned.'));
       }
       const roles={application_signature_date:'Application signature date',court_order_signature_date:'Court order signature date',form_version_marker:'Form / version marker',document_year:'Document year',preliminary_print_timestamp:'Preliminary print timestamp',planned_settlement_date:'Planned settlement date',statement_reporting_period:'Statement reporting period',portfolio_as_of_date:'Portfolio as-of date',transaction_reporting_period:'Transaction reporting period',handwritten_date_unresolved:'Handwritten date · unresolved'};
+      if(quality.date_role_review_scope)panel.append(node('p','evidence-note',quality.date_role_review_scope));
       const details=node('details','evidence');details.append(node('summary','',`Date roles & source evidence (${quality.date_observations.length})`));
       for(const observation of quality.date_observations){
         const section=node('div','');

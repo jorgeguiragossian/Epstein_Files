@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "Codex source comparison across all 17 PDF pages in acquisition/OCR/date-role passes, including three additional application/order pages. Layout/date-role scope only; not cell-by-cell financial verification, independent authentication or complete content analysis.",
+  "scope": "Separate auxiliary date roles and two statement reporting periods; native text preserved, all five primary dates uncertain.",
+  "reviews": [
+    {
+      "file_id": "EFTA01262791",
+      "source_sha256": "aa3a884ddcfa9f3852bf1bf2cdb199647dd366685b6f1866a392be4cbfad18ba",
+      "layout_status": "source_checked_date_roles_native_unchanged",
+      "notes": "Compound PDF contains an application dated December 31, 2019 and an order with crossed-out December 31 text and a visible JAN 02 2020 stamp. These are distinct components/events; no single primary date assigned to the combined file. Form-version footers are separate. Native/OCR date damage remains unchanged; no authenticated signature or legal-status finding.",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "41f29aa61d3a353f18f3374cb204d4632946dab155a9966e49ba2e28a932af6a"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "3281fe861fab0c8f64cfaca0e7cf4d453aa4d86c9030503aebed7533e8bb1ff8"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "40c207c395073e73d4edfe556465b130d3d41f195bbe9a00817591d1301ee7ef"
+        },
+        {
+          "pdf_page": 4,
+          "native_text_sha256": "d07821bd6f6b3e6ad33e7928badcefc7d42d9ece1ec233d30816d0f4f73f7574"
+        },
+        {
+          "pdf_page": 5,
+          "native_text_sha256": "db8d2afeef122ace591f55881a01b386630f2a2d3876ff90cf4624dd013e78c4"
+        },
+        {
+          "pdf_page": 6,
+          "native_text_sha256": "0df0a7b26313922f5c6afc1ffde86a7f4695268fc59a6445b4f2860507fafcc3"
+        },
+        {
+          "pdf_page": 7,
+          "native_text_sha256": "08af9fb4436a7c03f1451bcc8817782fb9bffb14bb03a5861a74d3a57d9e5c73"
+        }
+      ],
+      "date_observations": [
+        {
+          "role": "application_signature_date",
+          "pdf_page": 4,
+          "native_quote": "December 31, 2019",
+          "normalized_day": "2019-12-31",
+          "note": "Application date only; distinct from order stamp, no primary date assigned."
+        },
+        {
+          "role": "court_order_signature_date",
+          "pdf_page": 7,
+          "native_quote": "Wifst 0 2 2020.",
+          "normalized_day": "2020-01-02",
+          "note": "Editorial source reading of visible JAN 02 2020 stamp beside order signature; native quote is damaged and preserved. Crossed-out printed date is not used. No signature authentication or primary-date assignment."
+        },
+        {
+          "role": "form_version_marker",
+          "pdf_page": 7,
+          "native_quote": "2017.02.06",
+          "excluded_from_primary_assignment": true
+        }
+      ],
+      "layout_evidence": [],
+      "eligibility": {
+        "structured_ledger": false,
+        "verified_transactions": false,
+        "identity_inference": false,
+        "primary_date_assignment": false
+      }
+    },
+    {
+      "file_id": "EFTA01280448",
+      "source_sha256": "f291024db09f3b0e64752032dd69ba13c4fcea4f70f87d727af7d784761ea638",
+      "layout_status": "source_checked_date_roles_native_unchanged",
+      "notes": "Cheque face has handwritten numeric date with unresolved month/day reading and native/OCR omissions. Cheque number is not a date. Reverse endorsement does not establish settlement, deposit completion or a single whole-record issue day. No primary date or party identity inferred.",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "c52393a1622f360f0a5f79c624025293e4a7958c884af43b423336b62065de02"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "dd4fdfdbd7d63d94f69726f8c76696c18d29589ba662420301c58fc53585a343"
+        }
+      ],
+      "date_observations": [
+        {
+          "role": "handwritten_date_unresolved",
+          "pdf_page": 1,
+          "native_quote": "1016 \nBLUE MP CAPITAL LLC , a21 SD.= AVE \n6 ,C e Vicker.s \n3.- \u2014 ouspaci -411911c) \nPOI \nmai  I 1% LP \nI s 'JO \nCONFIDENTIAL \nC141171.00 \nSDNY_GM 00013601 \nEFTA_00144214 \nEFTA01280448",
+          "note": "Native page context is quoted because handwriting is not faithfully extracted. No normalized date, identity or verified payment accepted."
+        }
+      ],
+      "layout_evidence": [],
+      "eligibility": {
+        "structured_ledger": false,
+        "verified_transactions": false,
+        "identity_inference": false,
+        "primary_date_assignment": false
+      }
+    },
+    {
+      "file_id": "EFTA01282042",
+      "source_sha256": "502a92a1e8f062ce965820ed8c293e2112822462652b07215f51d1703cf7fa73",
+      "layout_status": "source_checked_date_roles_native_unchanged",
+      "notes": "Handwritten signing-date area is not reliably captured and is not normalized here. December 2011/12.2011 identifies the printed form revision, not this signing day. No primary date, signature authentication or redacted identifier inferred.",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "b38b99f331b582a86559829f569d8b83dd69f3092db328277bd90df6f6bae528"
+        }
+      ],
+      "date_observations": [
+        {
+          "role": "form_version_marker",
+          "pdf_page": 1,
+          "native_quote": "Form W-9 (Rev. 12.2011)",
+          "excluded_from_primary_assignment": true
+        },
+        {
+          "role": "handwritten_date_unresolved",
+          "pdf_page": 1,
+          "native_quote": "Date a",
+          "note": "Native Date-label fragment; handwritten signing date is absent/errorful. No normalized signing day accepted."
+        }
+      ],
+      "layout_evidence": [],
+      "eligibility": {
+        "structured_ledger": false,
+        "verified_transactions": false,
+        "identity_inference": false,
+        "primary_date_assignment": false
+      }
+    },
+    {
+      "file_id": "EFTA01285837",
+      "source_sha256": "2de0b5473e24e1a4856d923f33c75f437fd4258eeca2e1d6b14abc387a597e67",
+      "layout_status": "source_checked_date_roles_native_unchanged",
+      "notes": "Visible November 1\u201330, 2015 statement reporting period is reviewed separately. Ending balance as-of day and row transaction dates do not establish a separately stated issue/creation day. Primary date remains uncertain; table/amount errors and redactions remain.",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "805eb5f0736396e8dc61d93163d415f28423b3bf507c708f55065b382319c040"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "945c8f0d137d1314de5b6ae7698f839915e3856bcae7d4f90d1d2bda924d953a"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "54cacd6b7c3a758595f78312f1a4d72101d4a3c1566eb2aa27e371cecc1c1aaa"
+        },
+        {
+          "pdf_page": 4,
+          "native_text_sha256": "8d6c83a7557e96d6852f8bed9efbd7b4d402fe0073eb69234ede68de6cfdf167"
+        }
+      ],
+      "date_observations": [
+        {
+          "role": "statement_reporting_period",
+          "pdf_page": 1,
+          "native_quote": "November I. 2015 to November 30. 2015",
+          "period_start": "2015-11-01",
+          "period_end": "2015-11-30",
+          "note": "Source-checked statement interval only. Period overlap selects all pages for exploration, not individual transaction rows; this does not assign a primary issue date or verify financial figures."
+        }
+      ],
+      "layout_evidence": [],
+      "eligibility": {
+        "structured_ledger": false,
+        "verified_transactions": false,
+        "identity_inference": false,
+        "primary_date_assignment": false
+      }
+    },
+    {
+      "file_id": "EFTA01288148",
+      "source_sha256": "110792ae852560cc4465a743f9cef3b9e9ebabbe58aed4b6d2c95c98ee1cf36a",
+      "layout_status": "source_checked_date_roles_native_unchanged",
+      "notes": "Visible December 1\u201331, 2018 statement reporting period is reviewed separately. As-of balances, year-to-date interest and transaction dates are different roles; no separately established statement issue/creation day. Primary date remains uncertain and financial recognition errors are preserved.",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "57254c790156658453f4f9b3ae2969d1c658ef55c2080db67b47d6ca090a4c6f"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "e0c8395996bff0b37ed18116726f0acf5de7a99f3675be065630c0932caa359f"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "b11d2a3a1bbae1af0bb94c2b7e562fe4e91fbf1d70c05054872b081df511a385"
+        }
+      ],
+      "date_observations": [
+        {
+          "role": "statement_reporting_period",
+          "pdf_page": 1,
+          "native_quote": "December 1. 2018 to December 31. 2018",
+          "period_start": "2018-12-01",
+          "period_end": "2018-12-31",
+          "note": "Source-checked statement interval only. Period overlap selects all pages for exploration, not individual transaction rows; this does not assign a primary issue date or verify financial figures."
+        }
+      ],
+      "layout_evidence": [],
+      "eligibility": {
+        "structured_ledger": false,
+        "verified_transactions": false,
+        "identity_inference": false,
+        "primary_date_assignment": false
+      }
+    }
+  ]
+}

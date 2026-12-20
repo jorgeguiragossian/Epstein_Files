@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Five uncertain primary dates; component/signing/template/reporting/as-of/row dates kept separate. No corrected native text or new briefs.",
+  "reviews": [
+    {
+      "file_id": "EFTA01262791",
+      "dataset": 10,
+      "source_sha256": "aa3a884ddcfa9f3852bf1bf2cdb199647dd366685b6f1866a392be4cbfad18ba",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 4,
+      "evidence_quote": "December 31, 2019",
+      "notes": "Compound PDF contains an application dated December 31, 2019 and an order with crossed-out December 31 text and a visible JAN 02 2020 stamp. These are distinct components/events; no single primary date assigned to the combined file. Form-version footers are separate. Native/OCR date damage remains unchanged; no authenticated signature or legal-status finding.",
+      "review_method": "Codex source-render/native UTF-8 date-role comparison with existing bounded OCR findings; editorial adjudication, not independent authentication.",
+      "timezone_policy": "No inferred timezone or date conversion.",
+      "inspected_pdf_pages": [
+        4,
+        7
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 4,
+          "quote": "December 31, 2019",
+          "native_text_sha256": "d07821bd6f6b3e6ad33e7928badcefc7d42d9ece1ec233d30816d0f4f73f7574"
+        },
+        {
+          "pdf_page": 7,
+          "quote": "Wifst 0 2 2020.",
+          "native_text_sha256": "08af9fb4436a7c03f1451bcc8817782fb9bffb14bb03a5861a74d3a57d9e5c73"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01280448",
+      "dataset": 10,
+      "source_sha256": "f291024db09f3b0e64752032dd69ba13c4fcea4f70f87d727af7d784761ea638",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "1016 \nBLUE MP CAPITAL LLC , a21 SD.= AVE \n6 ,C e Vicker.s \n3.- \u2014 ouspaci -411911c) \nPOI \nmai  I 1% LP \nI s 'JO \nCONFIDENTIAL \nC141171.00 \nSDNY_GM 00013601 \nEFTA_00144214 \nEFTA01280448",
+      "notes": "Cheque face has handwritten numeric date with unresolved month/day reading and native/OCR omissions. Cheque number is not a date. Reverse endorsement does not establish settlement, deposit completion or a single whole-record issue day. No primary date or party identity inferred.",
+      "review_method": "Codex source-render/native UTF-8 date-role comparison with existing bounded OCR findings; editorial adjudication, not independent authentication.",
+      "timezone_policy": "No inferred timezone or date conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "1016 \nBLUE MP CAPITAL LLC , a21 SD.= AVE \n6 ,C e Vicker.s \n3.- \u2014 ouspaci -411911c) \nPOI \nmai  I 1% LP \nI s 'JO \nCONFIDENTIAL \nC141171.00 \nSDNY_GM 00013601 \nEFTA_00144214 \nEFTA01280448",
+          "native_text_sha256": "c52393a1622f360f0a5f79c624025293e4a7958c884af43b423336b62065de02"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01282042",
+      "dataset": 10,
+      "source_sha256": "502a92a1e8f062ce965820ed8c293e2112822462652b07215f51d1703cf7fa73",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Form W-9 (Rev. 12.2011)",
+      "notes": "Handwritten signing-date area is not reliably captured and is not normalized here. December 2011/12.2011 identifies the printed form revision, not this signing day. No primary date, signature authentication or redacted identifier inferred.",
+      "review_method": "Codex source-render/native UTF-8 date-role comparison with existing bounded OCR findings; editorial adjudication, not independent authentication.",
+      "timezone_policy": "No inferred timezone or date conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Form W-9 (Rev. 12.2011)",
+          "native_text_sha256": "b38b99f331b582a86559829f569d8b83dd69f3092db328277bd90df6f6bae528"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01285837",
+      "dataset": 10,
+      "source_sha256": "2de0b5473e24e1a4856d923f33c75f437fd4258eeca2e1d6b14abc387a597e67",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "November I. 2015 to November 30. 2015",
+      "notes": "Visible November 1\u201330, 2015 statement reporting period is reviewed separately. Ending balance as-of day and row transaction dates do not establish a separately stated issue/creation day. Primary date remains uncertain; table/amount errors and redactions remain.",
+      "review_method": "Codex source-render/native UTF-8 date-role comparison with existing bounded OCR findings; editorial adjudication, not independent authentication.",
+      "timezone_policy": "No inferred timezone or date conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "November I. 2015 to November 30. 2015",
+          "native_text_sha256": "805eb5f0736396e8dc61d93163d415f28423b3bf507c708f55065b382319c040"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01288148",
+      "dataset": 10,
+      "source_sha256": "110792ae852560cc4465a743f9cef3b9e9ebabbe58aed4b6d2c95c98ee1cf36a",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "December 1. 2018 to December 31. 2018",
+      "notes": "Visible December 1\u201331, 2018 statement reporting period is reviewed separately. As-of balances, year-to-date interest and transaction dates are different roles; no separately established statement issue/creation day. Primary date remains uncertain and financial recognition errors are preserved.",
+      "review_method": "Codex source-render/native UTF-8 date-role comparison with existing bounded OCR findings; editorial adjudication, not independent authentication.",
+      "timezone_policy": "No inferred timezone or date conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "December 1. 2018 to December 31. 2018",
+          "native_text_sha256": "57254c790156658453f4f9b3ae2969d1c658ef55c2080db67b47d6ca090a4c6f"
+        }
+      ]
+    }
+  ]
+}

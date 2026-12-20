@@ -41,6 +41,27 @@ def load_ocr_assessments(folder, pinned):
     return result
 
 
+def attach_date_roles(folder, pinned, prepared):
+    name = 'table-date-role-reviews.json'
+    if name not in pinned or hashlib.sha256((folder/name).read_bytes()).hexdigest() != pinned[name]:
+        raise ValueError('Date-role overlay requires unchanged pinned evidence')
+    script('check-table-date-review').validate(folder)
+    metadata = read(folder/name)
+    rows = {r['file_id']:r for r in metadata['reviews']}
+    if set(rows) != {m['file_id'] for m, _, _, _ in prepared}:
+        raise ValueError('Date-role overlay coverage changed')
+    for metric, _, _, _ in prepared:
+        quality = metric.get('source_quality_review')
+        if quality is None or quality.get('date_observations'):
+            raise ValueError('Date-role overlay needs quality review without prior observations')
+    for metric, _, _, _ in prepared:
+        row = rows[metric['file_id']]
+        quality = metric['source_quality_review']
+        quality['date_observations'] = row['date_observations']
+        quality['date_role_review_scope'] = metadata['method'] + ' ' + row['notes']
+        quality['date_role_inspected_pdf_pages'] = [e['pdf_page'] for e in row['page_evidence']]
+
+
 def load_expansions():
     try:
         from .email_parser import parse_document
@@ -137,6 +158,10 @@ def load_expansions():
             for metric, _, _, _ in current:
                 if metric['file_id'] in assessments:
                     metric['source_quality_review']['ocr_assessment'] = assessments[metric['file_id']]
+        if batch.get('date_role_mode') == 'table_date_roles_v1':
+            attach_date_roles(folder, batch['evidence_sha256'], current)
+        elif batch.get('date_role_mode'):
+            raise ValueError('Unsupported date-role overlay mode')
         checked = {}
         for record in reviewed['records']:
             checked.setdefault(record['file_id'], []).append(record)
