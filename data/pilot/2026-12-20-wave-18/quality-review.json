@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "Bounded PDFium source-render/native UTF-8 acquisition comparison: sixteen listed pages of twenty-seven, comprising five of eight check-sheet pages, five of thirteen observation-log pages and all six pages of three other PDFs. Same-assistant quality triage, not independent authentication, complete log transcription or complete clinical/row/content review.",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "bytes": 4435039,
+  "pages": 27,
+  "low_text_pages": 1,
+  "visually_inspected_pages": 16,
+  "native_header_candidates": 8,
+  "parsed_email_occurrences": 8,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "unique_messages": null,
+  "ocr_performed": false,
+  "public_site_integrated": false,
+  "files": [
+    {
+      "file_id": "EFTA00009767",
+      "source_sha256": "9776235afa9a4ce3d8b394851cb4d9d49d9d0b44281e8ee2ac9bf8620792695a",
+      "pages": 8,
+      "low_text_pdf_pages": [
+        8
+      ],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        4,
+        7,
+        8
+      ],
+      "inspected_page_text_sha256": {
+        "1": "ba0e9544bc318aed721c04aef32479b4b5fbbae31ddb68b5988e31894572a4b6",
+        "2": "dd7bba4becb084d04e4836dd2de5b0fd2764c88a1b68113366a6885417c96351",
+        "4": "3f03a77dcee94e78c009f3d8ad06bcb888ec673edeb0af4b504d05bd2c71bf80",
+        "7": "1527b6d9aaa587c8deed62c334e810332c96ad5a329bb804f8da25ddcf74810e",
+        "8": "98ca75d6c5a7b1a30ca0a5e326241d325fb6e346385d1169a4e9d0b0af1d8b4f"
+      },
+      "notes": "Eight-page handwritten check-sheet packet; only pages 1,2,4,7,8 visually compared for acquisition quality. Native time columns/handwriting flatten and corrupt digits despite substantial character counts; faint noisy page 8 is the low-text page and is not certified blank. Bounded source-assisted OCR/layout assessment needed on representative check/handwritten/faint pages before any row/date use. Printed and handwritten date labels, row times and packet assembly/issue roles differ. No verified observations, staff identities/signatures, compliance or primary date; redactions unavailable. Not complete transcription or all-page content review.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA00019486",
+      "source_sha256": "6cf4577bd9b04e5a329d5191b41b41312dd7ea266000ca3a9d8f8691b04a219e",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 2,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "12a23638a2e3512f30738775b4fc78c3d45bf8cca22b529ca8fa57253ab9c2cd"
+      },
+      "notes": "One-page outer email and quoted draft/discovery request, two parser occurrences. Native organizational fragments/recipient placeholders and displaced header material remain imperfect; substantive/date text largely retained. Attachment filenames do not separately acquire/verify draft contents. Outer/quoted and filename dates distinct. Redacted identities unavailable; correspondence boundaries and primary date unreviewed. No additional acquisition OCR indicated.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA00027912",
+      "source_sha256": "d8b2eb6d732987b5205e801ce0f3281f07b8ef0944da13b9968afb9f4a43691e",
+      "pages": 4,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 6,
+      "parsed_email_occurrences": 6,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "inspected_page_text_sha256": {
+        "1": "56079a1452a9657dcaba580fcf0be1c3e102af3ea6687d9a5495d9e51a38b187",
+        "2": "47e5b3c58053038ea6d4f19e48d3f4f0c3078ead3e308a805ff1fe0271dc45d8",
+        "3": "42670bedf7b91957098361da66186e038cdca775c12bb728a127506cd76a2e04",
+        "4": "30c4b0730cbf1af60c8b2a4ea4172f1c11a4937a7755519a57f55a17ba90f191"
+      },
+      "notes": "Four-page compensation-program email chain, all pages compared for acquisition quality; six detected occurrences. Crowded multi-line recipient/Cc headers and signature text have damaged names/reading order and displaced fragments, with headers/bodies spanning pages. Bounded source-assisted header/layout OCR assessment needed especially pages 1\u20132; no native repair. Proposed program terms and disputed claims are attributed correspondence, not verified implementation, legal status, representation or payments. Preserve redactions and literal native source dates, including apparent inconsistencies; primary date/boundaries unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA00033966",
+      "source_sha256": "aeae2ab18909472a2ae132fe2e8548b3c2af269a56e224a1a731340b912e9557",
+      "pages": 13,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        7,
+        12,
+        13
+      ],
+      "inspected_page_text_sha256": {
+        "1": "6bf37c52ef0d62b9d5a0b6b5319dfa4855f13656376d03f33d620bb6a5c6f9ad",
+        "2": "b2a8f5ed4da8a7dfa035481c4268474ad6ad89aa344ca8781f7410638a372a12",
+        "7": "8d354941800e89cd851cf6cf6f873f797f9c870948e3799d37cd1edc28c612ab",
+        "12": "bf5903f767ec3f6faa47d92ef015327100527a73e448f422b87bdffc3c65bd28",
+        "13": "69193029f3180ac5f20cce90e5b391c0178b9e97c7154b9a96eccb4bf5a69da6"
+      },
+      "notes": "Thirteen-page handwritten observation-log packet; only pages 1,2,7,12,13 visually compared for acquisition quality. Native text misses cover handwriting and corrupts chart/observation entries and timestamps despite no low-text flag. Bounded source-assisted handwriting/layout OCR assessment needed on cover and representative entry pages. Cover interval, chart dates, row times and packet issue/assembly day are distinct. No verified clinical facts, diagnosis, behavior, observation occurrence, identity or signatures; redactions unavailable. Not complete transcription or all-page content review.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA00039021",
+      "source_sha256": "5b5aad3d4b99033df94d0e5bad36044457155129f57efdf4d1080b90065ff130",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "0987fce3ed746770cb2582b1ef4bec74a77ca05de5d9e712a178342c1fce9de7"
+      },
+      "notes": "One-page email-format Teams invitation. Native From/To labels lack colons so parser enumerates no occurrence despite visible source header; participants/connection fields are redacted and remain unavailable. Source Date metadata is not independently a meeting start/end or proof of attendance. No separate calendar attachment contents acquired from unnamed reference. No joining, dialing, PIN resetting or embedded-link/instruction execution. Primary date unreviewed; no extra acquisition OCR indicated.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    }
+  ]
+}
