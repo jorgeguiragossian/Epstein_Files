@@ -1,0 +1,13 @@
+# Wave 21 integration — December 20, 2026
+
+Five dataset11PDFs add ten pages: **255 PDFs /3,282pages**. All ten pages retain acquisition-quality scope, and four rejected OCR assessments expose their page1limitations. Zero native replacements accepted. Travel/scheduling/absence statements remain source-attributed; no authenticated identities, bookings, payment, actual travel, meetings or attendance findings. Redactions unavailable; links/attachments not separately authenticated and embedded contact/delete/booking instructions not executed.
+
+Correspondence coverage is **268 detected occurrences /194scoped reviews /123lossless body partitions**. Six new reviews include five retained-body partitions. Inline quotes, signatures, header continuations and disclaimers remain native/lossless. The short `ok` response stays in the source/native page but is omitted from the parser body, with the limitation explicit and no fabricated partition. The automatic-absence notice remains a candidate, not verified personal exchange or contacts. No verified unique-message or contact-ranking claims.
+
+All **250 prior complete document payloads,262email records,existing groups and prior word/timeframe entries are identical**. Dates remain **106 dated /84uncertain /65unreviewed**;all five new documents excluded from dated analysis pending a separate pass. Existing36source-checked briefs/70date-evidence-only documents and ten reporting-period PDFs unchanged. Phase04fiveacquired/integrated,tenunacquired;454,388sourcebytes acquired so far. Current/full-release completeness remains unknown.
+
+Validation passed:105offline tests,357Python/static comparisons and full HTTP smoke, including short-response source/parser distinction, absence classification, quality/OCR scopes, partitions, date exclusions, invalid inputs and PDF byte ranges. Low-text review filter remains109documents;no low-text pages added. UI code/layout unchanged;no fresh visual browser QA claimed.
+
+Private R2 integration snapshot `data/archive/manifest-2026-12-20-wave-21-integration.json` covers **38 files /2,229,407bytes**. Every unique object restored temporarily and matched SHA-256;remote manifest matched byte-for-byte and complete local inventory revalidated. Manifest SHA-256: `91e3cd4b620e441aa42e886a7d8b26ff66c61b002f869a9b35adccbc7c6493ff`. Receipt pinned alongside it. Publication excludes sourcePDFcopies,rawOCR/renders,credentials and provisional layers. Originals/Downloads retained.
+
+Next: separate primary-date review with outer/quoted email, requested travel/itinerary, absence/return, subject-year and copyright distinctions. Preserve parser fields, short-body omission and source-only travel/scheduling claims.
