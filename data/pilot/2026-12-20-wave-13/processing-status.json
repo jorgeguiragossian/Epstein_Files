@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "status": "native_search_with_indexed_ocr_quality",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "native_extracted_files": 5,
+  "pdf_pages": 17,
+  "public_search_integration": true,
+  "reviewed_candidates": 0,
+  "lossless_body_partitions": 0,
+  "document_date_status": "unreviewed",
+  "remaining_review_items": [
+    "Primary dates and reporting periods await separate review",
+    "Court application/order assessment has bounded content scope",
+    "Cheque/tax-form handwriting remains unreliable",
+    "Statement columns and financial digits are not verified",
+    "No corrected native text or independently verified transactions"
+  ]
+}
