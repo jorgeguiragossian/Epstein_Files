@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "native_search_with_scoped_correspondence_and_acquisition_quality",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "native_extracted_files": 5,
+  "pdf_pages": 202,
+  "public_search_integration": true,
+  "reviewed_candidates": 11,
+  "lossless_body_partitions": 11,
+  "document_date_status": "unreviewed",
+  "remaining_review_items": [
+    "Primary dates unreviewed; index path/folder dates, outer/quoted emails, report entry/drafted/interview and narrated-event dates distinct",
+    "Index acquisition scope eight of194pages; only three representative index OCR pages; not complete inventory/content review",
+    "Five local OCR attempts; zero accepted readings or native replacements",
+    "Referenced paths/links/files not followed or acquired; directory labels do not authenticate underlying contents or media",
+    "Source email/interview allegations remain attributed; no verified identities, contacts, criminal conduct, legal outcomes or completed meetings",
+    "Printed page-number furniture retained losslessly within noted broad authored-text-candidate spans"
+  ]
+}

@@ -334,6 +334,24 @@
         "table-date-role-reviews.json": "9c0b4495be992cef185be28c4681923f5c0b48a2f8cf4caa1189cf3939c60332"
       },
       "date_role_mode": "table_date_roles_v1"
+    },
+    {
+      "path": "data/pilot/2026-12-20-wave-20",
+      "documents": 5,
+      "review_mode": "native_correspondence_v1",
+      "quality_mode": "indexed_ocr_quality_v1",
+      "evidence_sha256": {
+        "selection.json": "dbf4d9751fe35652a79149b15b221a7454767bfd0c87597fdbaa35540f023d00",
+        "downloads.json": "ea8d48acf7c3dc9c48c64dac7cde40faa408becdd02f623a06b7cb00f9e65bfd",
+        "metrics.json": "ac7a7cba98013b8b5e8cb7ef9fecdb30f11a9512bac8dbdc9da5f7ce8eb46c15",
+        "quality-review.json": "ad2ca26bd067f0716af758f0153e31fd93d16bc44e82e4233b025b575d88912a",
+        "correspondence-reviews.json": "f2f155d225164b2a0a9be9961de59572b0e7f1af656595af1c0518d2d73cbe1a",
+        "processing-status.json": "6f427b56f62158ef16b8518185f64d32c8026c2489a34c441670917614fdc1e3",
+        "ocr-review-index.json": "64b7bcd6a0e133c9d6a7e27dbe22f3abb98d07d47b010fcf2fa98efdcebed430",
+        "ocr-review-EFTA02730274.json": "78821632a50cd0f09ce39e2c23740a1e8488b5fdfd56c628077a116e3c0ff059",
+        "ocr-review-EFTA02731632.json": "ba183e8a70ac7f6fd817c80c664764ca596be355a891887a377b0b6206c8268e",
+        "ocr-review-EFTA02731732.json": "c2c33415c40ee9268fe9c1acddf3261a0d187b388776d2258cd946bf65fddd22"
+      }
     }
   ]
 }
