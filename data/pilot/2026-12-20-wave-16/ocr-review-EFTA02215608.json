@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02215608",
+  "dataset": 11,
+  "source_sha256": "1502a33740a2210134c31dead5a6fac022707770c290da683afa3457171f10cf",
+  "native_extraction_sha256": "db158923e689d4e4800edc70f6bf79239f0e8e2b198951f5ec97af4e9c8b8d46",
+  "method": "Local Windows.Media.Ocr en-US on PDFium scale-3 full-page render; source/native comparison. No external OCR service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02215608-page-1.png",
+      "image_sha256": "8c6c31a9620db42114b55476c64fcdfd02dca2a0cb569d6493620d01c9fa794d",
+      "result_path": "extractions/ocr-review/EFTA02215608-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "e0330e691193c3435fa7fdd6bcfa68045583297223ea3a1ff5023da6dfb93ff3",
+      "recognized_lines": 37,
+      "recognized_characters": 925,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "97a2ba3a9cfd433b71494bda2842ab579151e08cd3463a284ba141d3c164ef75",
+      "finding": "Local OCR partially recovers outer recipient but corrupts the forwarded Date time, Reply-To address and subject while changing reading order. Native notification/table text remains unchanged; no timestamp/address/table repair, verified delivery or literal transcription accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02215608-editorial-readings.json",
+    "sha256": "f10d3dd8288aa8551e4e1b2fe31708ef770b14c948763195620550000eb663bf"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Native/OCR header damage and omitted fields",
+    "Incomplete nested-message enumeration; unavailable redacted identities",
+    "Outer/quoted/shipment/proposed-event dates require separate adjudication",
+    "Attachment references are not independently acquired content"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private; findings and source hashes only."
+}

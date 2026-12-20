@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02212889",
+  "dataset": 11,
+  "source_sha256": "78ce27becbb9c05f4e20eef842759d9015dd892756d1ef46f50cb202c26cb61b",
+  "native_extraction_sha256": "3fc172b616abe6b7f47f85ebf3457790e5f4cffebd3ee57f121bc21816691627",
+  "method": "Local Windows.Media.Ocr en-US on PDFium scale-3 full-page render; source/native comparison. No external OCR service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02212889-page-1.png",
+      "image_sha256": "b670314028c77f25af9eaac5c25cafe7158253f46dab875951ea76d64b7c0240",
+      "result_path": "extractions/ocr-review/EFTA02212889-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "54baf340c904b31b9571e1a58ece3433eb96536fc8ea44c7a5023f99baf5f056",
+      "recognized_lines": 13,
+      "recognized_characters": 355,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "ffe12275ae82d30351390884caad844dce61aae08e2b376f5bf24a2811eb09ba",
+      "finding": "Local OCR partially recovers visible To/Cc fragments but still damages names/addresses, punctuation and label associations. Native parser starts at From, excluding preceding recipient fields. No field repair, identity normalization, literal transcription or native replacement accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02212889-editorial-readings.json",
+    "sha256": "7a81f7dd5237e314b5bdc1518e3e65f170af350094500574de44c05e323ea744"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Native/OCR header damage and omitted fields",
+    "Incomplete nested-message enumeration; unavailable redacted identities",
+    "Outer/quoted/shipment/proposed-event dates require separate adjudication",
+    "Attachment references are not independently acquired content"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private; findings and source hashes only."
+}

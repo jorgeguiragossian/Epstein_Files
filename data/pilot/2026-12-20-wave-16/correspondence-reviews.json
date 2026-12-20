@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "method": "Same-assistant editorial source/native comparison using all nine acquisition source-page renders, detailed native line ranges and four local header OCR attempts. Not independent authentication.",
+  "scope": "Seven detected occurrences and complete detected bodies reviewed; seven lossless partitions. Missing preceding fields and incomplete nested enumeration retained; no identity/contact/unique-message/primary-date promotion.",
+  "reviews": [
+    {
+      "file_id": "EFTA02212889",
+      "source_sha256": "78ce27becbb9c05f4e20eef842759d9015dd892756d1ef46f50cb202c26cb61b",
+      "source_page": 1,
+      "source_line": 4,
+      "visible_fingerprint": "ed718a1d3b63a71359b24977002a1512a933d3b49a9fb1eee0452bcd60509c20",
+      "record_id": "e733e852c687178dfa03",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages with acquisition source renders and local OCR; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Parser starts at page-1 From line 4 and omits preceding To/Cc fields. Source/native recipient text is damaged; local OCR remains errorful. Preserve parser fields without repair or identity normalization. Proposed meeting and departure times do not prove attendance or establish a relationship. Only detected body is partitioned; missing pre-header fields remain an explicit limitation.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "7f98b7fe1b7bec1d48bab29b4c671d479305391bce918b514dfdf98ed9cd4790",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "ffe12275ae82d30351390884caad844dce61aae08e2b376f5bf24a2811eb09ba"
+        }
+      ],
+      "spans": [
+        {
+          "id": "e733e852c687178dfa03-span-1",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 9,
+          "kind": "authored_text_candidate",
+          "text_sha256": "7f98b7fe1b7bec1d48bab29b4c671d479305391bce918b514dfdf98ed9cd4790"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02214100",
+      "source_sha256": "15de08895f876c9058ec2fa0efadd1479218998c459045941d435bc98b339d73",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "c972006a407254b5d20b3e07fe616b64f1779d5368e6e419ab3ef2aa6269ebed",
+      "record_id": "7c1123d5a9128842b893",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages with acquisition source renders and local OCR; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Visible outer recipient is absent from native To; local OCR partly recovers it but does not replace native text. Inline quote, quoted signature and attachment filenames remain within quoted material and are not separately enumerated. Attachment images are not present beyond filename references; quoted travel/project statements do not independently establish travel or activity.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "6df35c2c70d38df6eefbbc47cd68a662ce4d882246a6eb7df8d5f9a82c3689f9",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "aedd6a74e7f55a5c93df4fe19a40ec959baa931be218d65e6f38614fd97dd9b4"
+        }
+      ],
+      "spans": [
+        {
+          "id": "7c1123d5a9128842b893-span-1",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 8,
+          "kind": "authored_text_candidate",
+          "text_sha256": "ce50711b7eabd718068effcbd1836578e24897c578581e87eaf154dcb2658a66"
+        },
+        {
+          "id": "7c1123d5a9128842b893-span-2",
+          "page": 1,
+          "line_start": 9,
+          "line_end": 29,
+          "kind": "inline_quote",
+          "text_sha256": "63f4cd199335cdab91fb19ccc4335eb260e97dfa874675522621bea928936560"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02215608",
+      "source_sha256": "1502a33740a2210134c31dead5a6fac022707770c290da683afa3457171f10cf",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "60a025515565c084bcce01a8460c633ff80f1d2854377ee70941ed8c60695051",
+      "record_id": "50dc0963c71979a497f8",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages with acquisition source renders and local OCR; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer recipient and forwarded subject recognition are damaged. Inline quote is not separately enumerated. Forwarded notification spans all three pages with flattened labels/values and boilerplate; no native table correction. Ship, delivery, generated, transit and quoted notification dates are distinct roles and not primary-date adjudications. Shipment/delivery/contents/recipient claims remain unverified source statements; links/instructions not followed.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "047562ed8c9ba145b4409d63512bd3e80ee7ec58c56b78ef65a14de7da899831",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "97a2ba3a9cfd433b71494bda2842ab579151e08cd3463a284ba141d3c164ef75"
+        }
+      ],
+      "spans": [
+        {
+          "id": "50dc0963c71979a497f8-span-1",
+          "page": 1,
+          "line_start": 5,
+          "line_end": 6,
+          "kind": "authored_text_candidate",
+          "text_sha256": "7442e18dd79a356f08730df4e9dd58d74ce2f8e346253c11759d2190808d89ab"
+        },
+        {
+          "id": "50dc0963c71979a497f8-span-2",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 7,
+          "kind": "signature",
+          "text_sha256": "5740eef812dd396c9ed1b6c5851fc8f25f16a810ac4c8311d4ec9c5015701bbe"
+        },
+        {
+          "id": "50dc0963c71979a497f8-span-3",
+          "page": 1,
+          "line_start": 8,
+          "line_end": 14,
+          "kind": "inline_quote",
+          "text_sha256": "2b66f848262b80156243beb126b558b4fc45a50fe8490b1e825fc3faa906cc72"
+        }
+      ],
+      "following_quoted_candidate_id": "123798e2937055973863"
+    },
+    {
+      "file_id": "EFTA02215608",
+      "source_sha256": "1502a33740a2210134c31dead5a6fac022707770c290da683afa3457171f10cf",
+      "source_page": 1,
+      "source_line": 16,
+      "visible_fingerprint": "999da927548641a7048c65b22c191be515c774e10f441083d755f2d3c71ecb49",
+      "record_id": "123798e2937055973863",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages with acquisition source renders and local OCR; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer recipient and forwarded subject recognition are damaged. Inline quote is not separately enumerated. Forwarded notification spans all three pages with flattened labels/values and boilerplate; no native table correction. Ship, delivery, generated, transit and quoted notification dates are distinct roles and not primary-date adjudications. Shipment/delivery/contents/recipient claims remain unverified source statements; links/instructions not followed.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "699eb26178394deff95ca71a5e5655a0a1257b24081236c892519ef64a029aba",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "97a2ba3a9cfd433b71494bda2842ab579151e08cd3463a284ba141d3c164ef75"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "9bd59cb7a08b95beb69ff8fcb811440dffe31362c55bf22ac31f944fe7bdee3f"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "6d2af5b71225e19cd5e58c0288669903770c61efe7dd46bb84297d78efd8eba1"
+        }
+      ],
+      "spans": [
+        {
+          "id": "123798e2937055973863-span-1",
+          "page": 1,
+          "line_start": 19,
+          "line_end": 20,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "017c77d62eeacc08b2fb2776ad0e85fa4ced27dc672f6b65b1947ff8d7ce4334"
+        },
+        {
+          "id": "123798e2937055973863-span-2",
+          "page": 1,
+          "line_start": 21,
+          "line_end": 29,
+          "kind": "forwarded_quote",
+          "text_sha256": "35a43c6172f9bc9751449297842cf6c0782ad1790ec4119aaf3db4a376d415b4"
+        },
+        {
+          "id": "123798e2937055973863-span-3",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 16,
+          "kind": "forwarded_quote",
+          "text_sha256": "a271dc74ba9bc59bc128f48724956b3b489645f3ec97a2438d99efdcc40f236c"
+        },
+        {
+          "id": "123798e2937055973863-span-4",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 35,
+          "kind": "disclaimer",
+          "text_sha256": "4b2ff94df980e0b31c2a2adf74ebdd839e0789027c391ff815b0bd46daffb69e"
+        },
+        {
+          "id": "123798e2937055973863-span-5",
+          "page": 2,
+          "line_start": 36,
+          "line_end": 37,
+          "kind": "disclaimer",
+          "text_sha256": "f658a31263a204060604675de9552bb989814ac56f6ee2f37976edb631b3bc75"
+        },
+        {
+          "id": "123798e2937055973863-span-6",
+          "page": 3,
+          "line_start": 1,
+          "line_end": 2,
+          "kind": "disclaimer",
+          "text_sha256": "ff1808fd8341606e986309f8ba7ccbb85c550e3d4fe1ca1a820dc5c6a73f2812"
+        },
+        {
+          "id": "123798e2937055973863-span-7",
+          "page": 3,
+          "line_start": 3,
+          "line_end": 3,
+          "kind": "forwarded_quote",
+          "text_sha256": "5d0b7283c2e827f7f2330a12a353dec30d76a5224a6de49c9e2dce3ca5334bd3"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02217059",
+      "source_sha256": "d050cafb86c8e691104ecac0043d9ee977980ff18d8ba8124f2a015ad730aa6b",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "177398dcd79a813e55ced0285b8b24c0e4bd1170bffeb406b14fc72df0d1a3c4",
+      "record_id": "ac81982d098c2a05e894",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages with acquisition source renders and local OCR; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Native From label is damaged; recipients redacted. Deep inline quotes continue across pages 1\u20132 and additional visible forwarded header on page 2 is not separately enumerated. The wrapper isolates that header without inventing a parser record. Proposed house-use/travel dates do not establish attendance, use or completed travel. Redactions, native artifacts and enumeration limitations remain.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "0f1f92531dc11223bb4448b8b3ed70a99f8d4b5bbf0bf4e2ac7d43d28baf4e42",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "ba6d795112609fafb1258b7bb13808dbb3d8d57383d155bf7f31bd62b0a53c56"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "039785cce7a6cb7aadc2924416f07fc45b19470c3e29c74d4e0b10ac01c2fbe3"
+        }
+      ],
+      "spans": [
+        {
+          "id": "ac81982d098c2a05e894-span-1",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 7,
+          "kind": "authored_text_candidate",
+          "text_sha256": "a031c3e89a3798c5fc26c8daa8cdc11ea93080b2e35db8625b603e3d1310a4bb"
+        },
+        {
+          "id": "ac81982d098c2a05e894-span-2",
+          "page": 1,
+          "line_start": 8,
+          "line_end": 30,
+          "kind": "inline_quote",
+          "text_sha256": "6d907e2a24fd4ca8fb61f10f4d7dbdb6d550e5d1ef1a1fa2f8c8cace6c8f0bd3"
+        },
+        {
+          "id": "ac81982d098c2a05e894-span-3",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 2,
+          "kind": "inline_quote",
+          "text_sha256": "e136e8e5a510b364a1006164033d6f540ab6049833b9c9f79f391e58d8fc9c54"
+        },
+        {
+          "id": "ac81982d098c2a05e894-span-4",
+          "page": 2,
+          "line_start": 3,
+          "line_end": 7,
+          "kind": "forwarding_wrapper",
+          "text_sha256": "68b4c8b34ce9c8412fc253bfecba6eb5666083a3783af29e11617dc5bdb92af9"
+        },
+        {
+          "id": "ac81982d098c2a05e894-span-5",
+          "page": 2,
+          "line_start": 8,
+          "line_end": 14,
+          "kind": "forwarded_quote",
+          "text_sha256": "913f9adde653434548ec1affb5e4b9e65f59cbe919453a5e2880309545fee972"
+        },
+        {
+          "id": "ac81982d098c2a05e894-span-6",
+          "page": 2,
+          "line_start": 15,
+          "line_end": 27,
+          "kind": "disclaimer",
+          "text_sha256": "1ee1aff819efc8a5a15820b5515cc6ecf5d537091310e15227ff2bc4e18e5484"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02218277",
+      "source_sha256": "0c379741ac092cd4ed6b3fc440ab31f158fc0f0b52508ac7d1ec8d5ecbae64f7",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "a09b6f96a4a6e82e785511eafc0a470086bf0bba992423505c06ff926b90e974",
+      "record_id": "0f73ecfe39812e3c4003",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages with acquisition source renders and local OCR; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Detected forwarded body includes two unenumerated inline quotes; the last quoted body continues on page 2. Signature and image placeholders preserved, without reconstructing attachments, device serials, identity, ownership or usage. Following quote annotation is source containment only, not a verified reply/contact relationship.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "d82f5d175bee6fcd649cb21d99929d9787b133ecaf1b55f55ddec8312348bd45",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "fd92ffb2595efe2a0a5426a3094d797995517508b39d958ad5bbd93126809af7"
+        }
+      ],
+      "spans": [
+        {
+          "id": "0f73ecfe39812e3c4003-span-1",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 8,
+          "kind": "authored_text_candidate",
+          "text_sha256": "1c7eb250c79479473275ec6012d084959ba1429d4d0a60a7581e2ae699a20ec0"
+        },
+        {
+          "id": "0f73ecfe39812e3c4003-span-2",
+          "page": 1,
+          "line_start": 9,
+          "line_end": 9,
+          "kind": "signature",
+          "text_sha256": "604a8e5aa2b19d2cb8a6a6d0f434684ee27451ed7210a3d3df884ffbcf973aef"
+        }
+      ],
+      "following_quoted_candidate_id": "df6006c2e8916ae7fb37"
+    },
+    {
+      "file_id": "EFTA02218277",
+      "source_sha256": "0c379741ac092cd4ed6b3fc440ab31f158fc0f0b52508ac7d1ec8d5ecbae64f7",
+      "source_page": 1,
+      "source_line": 11,
+      "visible_fingerprint": "c1637ac914bf06aba3ea28b0e97f4b5b19c6d5cdb38f088cae54655e7f830656",
+      "record_id": "df6006c2e8916ae7fb37",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages with acquisition source renders and local OCR; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Detected forwarded body includes two unenumerated inline quotes; the last quoted body continues on page 2. Signature and image placeholders preserved, without reconstructing attachments, device serials, identity, ownership or usage. Following quote annotation is source containment only, not a verified reply/contact relationship.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "d960c39d0e9fd353606ea0d6f78d1aa49fb6e5092d44e46c1b7da419dea3a2b1",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "fd92ffb2595efe2a0a5426a3094d797995517508b39d958ad5bbd93126809af7"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "163f5b3269d4c433101c499fe3f75c53a11b66ef49ef054493f848235879228f"
+        }
+      ],
+      "spans": [
+        {
+          "id": "df6006c2e8916ae7fb37-span-1",
+          "page": 1,
+          "line_start": 15,
+          "line_end": 15,
+          "kind": "forwarded_quote",
+          "text_sha256": "49f33db1d3827dbbc248386ddb235ba3adf9003e92a1790f85283aa18dae7b12"
+        },
+        {
+          "id": "df6006c2e8916ae7fb37-span-2",
+          "page": 1,
+          "line_start": 16,
+          "line_end": 16,
+          "kind": "signature",
+          "text_sha256": "2e1ae0b4ea06e9309bc4d7cec1261930a304674ac3ba0d438b213e89eab2f1a4"
+        },
+        {
+          "id": "df6006c2e8916ae7fb37-span-3",
+          "page": 1,
+          "line_start": 17,
+          "line_end": 24,
+          "kind": "inline_quote",
+          "text_sha256": "9bb10cac78b82e24b1914c1c1aa6ed14e8331d1caa900b5d5937253f86e1c310"
+        },
+        {
+          "id": "df6006c2e8916ae7fb37-span-4",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 5,
+          "kind": "inline_quote",
+          "text_sha256": "b1cfd2dc826b626c539d98f2220fd79b654c51fc1807b4a28dbb15af49f874cf"
+        },
+        {
+          "id": "df6006c2e8916ae7fb37-span-5",
+          "page": 2,
+          "line_start": 6,
+          "line_end": 6,
+          "kind": "signature",
+          "text_sha256": "2e1ae0b4ea06e9309bc4d7cec1261930a304674ac3ba0d438b213e89eab2f1a4"
+        }
+      ]
+    }
+  ]
+}
