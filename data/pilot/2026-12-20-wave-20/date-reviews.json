@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Four primary days:three outer emails and one report entry day. Directory/index primary day uncertain; sampled index scope retained. Native text/parser catalog unchanged, no new briefs.",
+  "reviews": [
+    {
+      "file_id": "EFTA02730274",
+      "dataset": 12,
+      "source_sha256": "049417dd878f5e0c680f12f5962635c42007474d89ff005df29fb8df22c19ed6",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "3.12.2025 - 7am",
+      "notes": "Directory paths contain date/time-like labels, but these do not establish a single issue, creation or assembly day for the194-page index. Referenced records/media and other path/filename dates have separate roles; no primary date inferred. Eight-page acquisition scope remains unchanged; no complete inventory, content, identity, relationship or media authentication.",
+      "review_method": "Codex visual source/native UTF-8 date-role comparison; same-assistant editorial adjudication, not independent authentication, complete index review or verification of allegations.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "3.12.2025 - 7am",
+          "native_text_sha256": "e5519739e17508821e31820f03555112d7fc6a0c1f826b2560c7c23017ccf924"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731486",
+      "dataset": 12,
+      "source_sha256": "efdae1f25ac075e041e7e33d94f5be4ddd32c4285a06859076680a2363bcf7e3",
+      "status": "dated",
+      "primary_date": "2023-05-30",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Tuesday. May 30. 2023 10:20 AM",
+      "notes": "Visible outer Sent row is May30,2023; quoted same-day timestamps and proposed meeting/list/calendar actions are separate. No completed meeting, production, participant identity, criminal conduct or legal outcome verified. Allegations and investigative assessments remain source-attributed; native text and parser dates unchanged.",
+      "review_method": "Codex visual source/native UTF-8 date-role comparison; same-assistant editorial adjudication, not independent authentication, complete index review or verification of allegations.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Tuesday. May 30. 2023 10:20 AM",
+          "native_text_sha256": "20935369acc6d0645079e4d55a9e175c21a296c6cb97bf22988310f81914186d"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731632",
+      "dataset": 12,
+      "source_sha256": "1f3aa7ef13e2ef3e9372c2d3c291432ff6234e86cb0932f4791ebd7a4dc4f47c",
+      "status": "dated",
+      "primary_date": "2023-08-02",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Wednesda Au ust 2 2023 10:10 AM",
+      "notes": "Source outer Sent row clearly displays Wednesday,August2,2023 despite damaged native weekday/month text. Quoted August1 request and proposed chat timing are distinct. Use displayed calendar day without repairing native text or parser fields. Redacted identities unavailable; no meeting/contact/legal-status verification.",
+      "review_method": "Codex visual source/native UTF-8 date-role comparison; same-assistant editorial adjudication, not independent authentication, complete index review or verification of allegations.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Wednesda Au ust 2 2023 10:10 AM",
+          "native_text_sha256": "942ad1b7d68b6ea2c45d8e882aafa8a04a874f622376069fe7b7c3405f601ac2"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731732",
+      "dataset": 12,
+      "source_sha256": "58a071829f892f659f4bb21450924b1dee0d3b8439249628e3082d71f5becaea",
+      "status": "dated",
+      "primary_date": "2024-03-06",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "W nes ay. March 6.2024 12:21 PM",
+      "notes": "Source outer Sent row clearly displays Wednesday,March6,2024 despite native weekday damage. Other March6 timestamps, quoted March5 email and referenced external document dates have separate roles. No links followed or linked content authenticated; no completed meeting, identities, contact or wrongdoing inference.",
+      "review_method": "Codex visual source/native UTF-8 date-role comparison; same-assistant editorial adjudication, not independent authentication, complete index review or verification of allegations.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "W nes ay. March 6.2024 12:21 PM",
+          "native_text_sha256": "f663b8816cbf5bda3329463dbc6061830beaf6e02fb2be530d2f73e4349eb648"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02858491",
+      "dataset": 12,
+      "source_sha256": "586e6e1399ea814963c466c1e50d3dc2549b1f43bb92ad16a6105c2dad39361f",
+      "status": "dated",
+      "primary_date": "2019-08-30",
+      "date_type": "report",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Date of onuy  08/30/2019",
+      "notes": "Visible Date of entry is August30,2019, used as report entry day for exploration. Investigation/interview August20 and Date drafted August21 are distinct metadata, not entry day or narrated-event dates. Report date does not verify alleged events, statements, identities or criminal conduct; interview accounts remain attributed and redactions unavailable. Native label damage retained; no report/signature authentication.",
+      "review_method": "Codex visual source/native UTF-8 date-role comparison; same-assistant editorial adjudication, not independent authentication, complete index review or verification of allegations.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date of onuy  08/30/2019",
+          "native_text_sha256": "c64127b91ea6069ef7c9c21523c8b5c08914bee6fb0f89c0134f3a8dbbe49b32"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "08/20/2019",
+          "native_text_sha256": "c64127b91ea6069ef7c9c21523c8b5c08914bee6fb0f89c0134f3a8dbbe49b32"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "DmeMafled 08/21/2019",
+          "native_text_sha256": "c64127b91ea6069ef7c9c21523c8b5c08914bee6fb0f89c0134f3a8dbbe49b32"
+        }
+      ]
+    }
+  ]
+}
