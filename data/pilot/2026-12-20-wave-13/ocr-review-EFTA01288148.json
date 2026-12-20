@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA01288148",
+  "dataset": 10,
+  "source_sha256": "110792ae852560cc4465a743f9cef3b9e9ebabbe58aed4b6d2c95c98ee1cf36a",
+  "native_extraction_sha256": "9e1cad66a1f8017a850ce7ad4e9cd947c716b8af67f0a8c0b332943bf1e841f0",
+  "method": "Bounded local Windows.Media.Ocr en-US on PDFium scale-3 renders; rotations/crops recorded per attempt. Same-assistant source/native/OCR comparison, not independent authentication. No external service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01288148-page-1-full.png",
+      "image_sha256": "b0e5bb20972a36198ae198106a6b50e5fd5feb92a63fe5cea8186eba9f49e5f5",
+      "result_path": "extractions/ocr-review/EFTA01288148-page-1-full.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "bf4320aae664b4ad7dc6eb3f9f7ba661dddcf254fbfd05d58a59f3d2f3b42bdd",
+      "recognized_lines": 57,
+      "recognized_characters": 1063,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "57254c790156658453f4f9b3ae2969d1c658ef55c2080db67b47d6ca090a4c6f",
+      "finding": "OCR mangles numeric balances and reporting-period text and detaches debit/credit/balance columns. Native beginning-balance recognition also differs from source digits. Displayed reporting period and balance/transaction dates remain distinct. No corrected balances, verified transaction, identity or primary date accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA01288148-editorial-readings.json",
+    "sha256": "a61237f4734917f0c150a8bf96b36e2e386502595d94e18c2c1a03cd3fe47315"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Handwriting, dates and financial digits remain incompletely/errorfully recognized",
+    "No native replacement or primary-date promotion; date roles need separate adjudication",
+    "No authentication of identities, signatures, balances or completed transactions"
+  ],
+  "publication": "Raw OCR, images and editorial layers remain ignored/private; only scoped findings and evidence fingerprints are review metadata."
+}

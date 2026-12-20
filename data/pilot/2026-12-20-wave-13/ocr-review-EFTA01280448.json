@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA01280448",
+  "dataset": 10,
+  "source_sha256": "f291024db09f3b0e64752032dd69ba13c4fcea4f70f87d727af7d784761ea638",
+  "native_extraction_sha256": "e45f20544c91a4134af041e028dbf075673ad371bf96c8ad4488e6c881785284",
+  "method": "Bounded local Windows.Media.Ocr en-US on PDFium scale-3 renders; rotations/crops recorded per attempt. Same-assistant source/native/OCR comparison, not independent authentication. No external service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01280448-page-1-full.png",
+      "image_sha256": "4fb5bd393e66f702a16e6bab550ac10e4a43076a8d22c3be24abb82c490ca020",
+      "result_path": "extractions/ocr-review/EFTA01280448-page-1-full.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "5a86a3f46649e103da8b460e833f534ca929c00e859ade963402cd04420a10f8",
+      "recognized_lines": 12,
+      "recognized_characters": 141,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 2,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01280448-page-2-full.png",
+      "image_sha256": "21694ce062295ad255f40936ccca64366fcf33484756f8f19316d75f188727d9",
+      "result_path": "extractions/ocr-review/EFTA01280448-page-2-full.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "367055b66339ed58f31bed766fd04a1c6931a6399a2acbb73c25d4f07b19156f",
+      "recognized_lines": 4,
+      "recognized_characters": 56,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 2,
+      "clockwise_rotation_degrees": 270,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01280448-page-2-rotated.png",
+      "image_sha256": "85f4a6409b04757e86852bfc0cd7d65cc67cf0056e8a58d7f394cb931c4a9e98",
+      "result_path": "extractions/ocr-review/EFTA01280448-page-2-rotated.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "4d0b6d2289f86e38434dfb21619beebf3c7ffe5a81576061bc3df33c67ac72fc",
+      "recognized_lines": 1,
+      "recognized_characters": 9,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "c52393a1622f360f0a5f79c624025293e4a7958c884af43b423336b62065de02",
+      "finding": "Local OCR captures parts of the printed cheque header but misses or mangles handwritten payee, date, amount and signature fields. Native extraction is also noisy. No corrected fields, identity, transaction completion or primary date verified."
+    },
+    {
+      "pdf_page": 2,
+      "native_text_sha256": "dd4fdfdbd7d63d94f69726f8c76696c18d29589ba662420301c58fc53585a343",
+      "finding": "Unrotated OCR recognizes footer/stamp material but misses the handwritten reverse endorsement. A 270-degree clockwise source rotation makes the handwriting horizontal for visual comparison, but OCR returns meaningless fragments. No endorsement transcription or settlement inference accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA01280448-editorial-readings.json",
+    "sha256": "e4d5f49018e8877ee66dfe4ebe86270f3e36f447e03183c8a3a576d0d9475354"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Handwriting, dates and financial digits remain incompletely/errorfully recognized",
+    "No native replacement or primary-date promotion; date roles need separate adjudication",
+    "No authentication of identities, signatures, balances or completed transactions"
+  ],
+  "publication": "Raw OCR, images and editorial layers remain ignored/private; only scoped findings and evidence fingerprints are review metadata."
+}

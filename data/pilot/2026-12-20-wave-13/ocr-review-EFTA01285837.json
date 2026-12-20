@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA01285837",
+  "dataset": 10,
+  "source_sha256": "2de0b5473e24e1a4856d923f33c75f437fd4258eeca2e1d6b14abc387a597e67",
+  "native_extraction_sha256": "273e2b30d4e65f139f276a4458e45a7139083596d1c8ed1472056c858bec63b4",
+  "method": "Bounded local Windows.Media.Ocr en-US on PDFium scale-3 renders; rotations/crops recorded per attempt. Same-assistant source/native/OCR comparison, not independent authentication. No external service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01285837-page-1-full.png",
+      "image_sha256": "9b21117b181d6d4fd2eb2cbb31ef851f4c44f9fef6390bdf19caee91d5c9f2b6",
+      "result_path": "extractions/ocr-review/EFTA01285837-page-1-full.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "e82cffc841c2de595b99954d551b5a9274215501a0d2764424d64204fb760ea5",
+      "recognized_lines": 51,
+      "recognized_characters": 830,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 2,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01285837-page-2-full.png",
+      "image_sha256": "353eeb6f21858dd9d4649ebe680cf742aa4f8f218afd9dec3137d6a58ab31e96",
+      "result_path": "extractions/ocr-review/EFTA01285837-page-2-full.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "cf2180a2344c08ddade5daf827aeb898625c20d538e19449c576029be7a7b196",
+      "recognized_lines": 78,
+      "recognized_characters": 963,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "805eb5f0736396e8dc61d93163d415f28423b3bf507c708f55065b382319c040",
+      "finding": "OCR retains fragments of the reporting period but loses/misreads balances, debit digits and decimal punctuation. Column reading order is detached from row structure. Native text also has recognition errors. Reporting interval, as-of dates and transaction dates are separate; no corrected amounts or verified transactions accepted."
+    },
+    {
+      "pdf_page": 2,
+      "native_text_sha256": "945c8f0d137d1314de5b6ae7698f839915e3856bcae7d4f90d1d2bda924d953a",
+      "finding": "Local OCR separates date, debit, credit and balance columns into disconnected runs and corrupts visible digits, punctuation and row count. Redacted descriptions remain unavailable. No lossless reconstructed transaction table, native replacement or verified financial values accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA01285837-editorial-readings.json",
+    "sha256": "dad61a536ca20759cb6e98d4ed3d658e5ddfd589e65e6e06bd3050df3d2c55dc"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Handwriting, dates and financial digits remain incompletely/errorfully recognized",
+    "No native replacement or primary-date promotion; date roles need separate adjudication",
+    "No authentication of identities, signatures, balances or completed transactions"
+  ],
+  "publication": "Raw OCR, images and editorial layers remain ignored/private; only scoped findings and evidence fingerprints are review metadata."
+}

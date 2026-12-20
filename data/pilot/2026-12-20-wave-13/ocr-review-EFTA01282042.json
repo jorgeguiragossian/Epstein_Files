@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA01282042",
+  "dataset": 10,
+  "source_sha256": "502a92a1e8f062ce965820ed8c293e2112822462652b07215f51d1703cf7fa73",
+  "native_extraction_sha256": "4e08a6b6be8ea0a8d6cc2ec587c05a3b9028b3f09ef6a2911eb77da04c8c8602",
+  "method": "Bounded local Windows.Media.Ocr en-US on PDFium scale-3 renders; rotations/crops recorded per attempt. Same-assistant source/native/OCR comparison, not independent authentication. No external service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01282042-page-1-full.png",
+      "image_sha256": "a52a569ff1e92f46c505a75db74a032fe8e17da2f7e914b837e754d1e0d59507",
+      "result_path": "extractions/ocr-review/EFTA01282042-page-1-full.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "16a0e26f575ae883c77281d0fdbf6b04b80c47fc87bbd63b49295ac3d7c719f0",
+      "recognized_lines": 89,
+      "recognized_characters": 3131,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01282042-page-1-signing-area.png",
+      "image_sha256": "1902d6fc4e0a845ce441ea3bc9c589a2988ffc44471f26e838160324e3d3020d",
+      "result_path": "extractions/ocr-review/EFTA01282042-page-1-signing-area.json",
+      "crop_pixels_on_rotated_full_render": [
+        128,
+        1555,
+        1725,
+        1919
+      ],
+      "result_sha256": "823a34759ec6b2e4b867a8e515bdf0d343fc4f32d1b2b07bbb52918b6f3194d9",
+      "recognized_lines": 23,
+      "recognized_characters": 834,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01282042-page-1-signature-row.png",
+      "image_sha256": "90ae99ad7b4ed181926052657c0f574364df256c4481ce07c2e7be17b60603e9",
+      "result_path": "extractions/ocr-review/EFTA01282042-page-1-signature-row.json",
+      "crop_pixels_on_rotated_full_render": [
+        183,
+        1287,
+        1725,
+        1555
+      ],
+      "result_sha256": "ccf7761417021fcd594a8605278fa3f27b358cb1006a58ba3c5888638ffa7a6c",
+      "recognized_lines": 13,
+      "recognized_characters": 517,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "b38b99f331b582a86559829f569d8b83dd69f3092db328277bd90df6f6bae528",
+      "finding": "Full-page and corrected signature-row OCR omit the visible handwritten date and signature while corrupting printed certification text. An initial crop fell below the signing row and is retained as a limited attempt. Printed form revision must not substitute for signing day. No inferred identifier, authenticated signature, native replacement or primary date accepted."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA01282042-editorial-readings.json",
+    "sha256": "925a45fedce495c6038a8914f33ec0a19cee6c5900c92eb5b457e192ce1b8a2c"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Handwriting, dates and financial digits remain incompletely/errorfully recognized",
+    "No native replacement or primary-date promotion; date roles need separate adjudication",
+    "No authentication of identities, signatures, balances or completed transactions"
+  ],
+  "publication": "Raw OCR, images and editorial layers remain ignored/private; only scoped findings and evidence fingerprints are review metadata."
+}

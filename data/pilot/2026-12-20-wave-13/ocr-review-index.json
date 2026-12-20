@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Five files, seven source pages, twelve local attempts including initial limited crops and two refinements. No accepted native replacement or provisional literal transcription.",
+  "reviews": [
+    {
+      "file_id": "EFTA01262791",
+      "review_file": "ocr-review-EFTA01262791.json",
+      "review_sha256": "1c08fd9cf953c8e74e04062962394a4f7a79532d0c1a6cc4301cf46717c8293b"
+    },
+    {
+      "file_id": "EFTA01280448",
+      "review_file": "ocr-review-EFTA01280448.json",
+      "review_sha256": "945cda0b57289526d95a89c4fd795396e37769643bed9716618b4184fbc05747"
+    },
+    {
+      "file_id": "EFTA01282042",
+      "review_file": "ocr-review-EFTA01282042.json",
+      "review_sha256": "905b07fe8c227caffbe0dc8fa6596f830598ac16a0b20c12bc37484b38ac4f7b"
+    },
+    {
+      "file_id": "EFTA01285837",
+      "review_file": "ocr-review-EFTA01285837.json",
+      "review_sha256": "851389f596e894f5ee60abdfcccab3c07d78ae9c1359e7ba3dc1d1ea9d92d7c9"
+    },
+    {
+      "file_id": "EFTA01288148",
+      "review_file": "ocr-review-EFTA01288148.json",
+      "review_sha256": "4bbec826e768201416b79aaa26055c131da4bffff8fbd201536795b943f74996"
+    }
+  ]
+}

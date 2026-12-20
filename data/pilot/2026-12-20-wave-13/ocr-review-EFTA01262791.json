@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA01262791",
+  "dataset": 10,
+  "source_sha256": "aa3a884ddcfa9f3852bf1bf2cdb199647dd366685b6f1866a392be4cbfad18ba",
+  "native_extraction_sha256": "2b92ab34f3b4c6dcb736a6b2dab2c81ea7372c6add964ccda32ba47f60827e0c",
+  "method": "Bounded local Windows.Media.Ocr en-US on PDFium scale-3 renders; rotations/crops recorded per attempt. Same-assistant source/native/OCR comparison, not independent authentication. No external service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 7,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01262791-page-7-full.png",
+      "image_sha256": "d2daa3321ddb80916e8579532d8e24958edfb4e0df68d78d8123bbc6feafa1c7",
+      "result_path": "extractions/ocr-review/EFTA01262791-page-7-full.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "71a820336ad35e7d3d89838d99becb9cb0cd67f88b1e79e2b0c5cb68b60544f5",
+      "recognized_lines": 12,
+      "recognized_characters": 299,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 7,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01262791-page-7-date-area.png",
+      "image_sha256": "d485c786f269b7a4d385d826c4d725e981a78e1a1790f5e04e45b61806e976d8",
+      "result_path": "extractions/ocr-review/EFTA01262791-page-7-date-area.json",
+      "crop_pixels_on_rotated_full_render": [
+        183,
+        534,
+        1652,
+        1166
+      ],
+      "result_sha256": "a0f9fd467146b9f22cfbdcdf9f5c6c50110ca03fc20907376c1d8aaa28959087",
+      "recognized_lines": 3,
+      "recognized_characters": 70,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 7,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01262791-page-7-date-field.png",
+      "image_sha256": "76c5911a54aa14f799d2fad6619073b212a2e9063ecaabc27bf92653f1bd88d7",
+      "result_path": "extractions/ocr-review/EFTA01262791-page-7-date-field.json",
+      "crop_pixels_on_rotated_full_render": [
+        183,
+        315,
+        1652,
+        704
+      ],
+      "result_sha256": "b21546425cd02362397e8c48796a06af1a3442905505f2c7b90eef0b8f9346bc",
+      "recognized_lines": 6,
+      "recognized_characters": 144,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 7,
+      "native_text_sha256": "08af9fb4436a7c03f1451bcc8817782fb9bffb14bb03a5861a74d3a57d9e5c73",
+      "finding": "Full-page and focused OCR misread or omit the month in the visible stamped date and fail to preserve the crossed-out date distinction; the printed form-version marker is also misread. The initial lower crop clipped the date line; a corrected source-checked crop still fails. Application signature, order stamp/signature and template revision remain separate date roles. No replacement or primary date assigned."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA01262791-editorial-readings.json",
+    "sha256": "ddbb807525284ac7d5c67f42ea52ac345d96ae12f2949adced084cd56b296c72"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Handwriting, dates and financial digits remain incompletely/errorfully recognized",
+    "No native replacement or primary-date promotion; date roles need separate adjudication",
+    "No authentication of identities, signatures, balances or completed transactions"
+  ],
+  "publication": "Raw OCR, images and editorial layers remain ignored/private; only scoped findings and evidence fingerprints are review metadata."
+}
