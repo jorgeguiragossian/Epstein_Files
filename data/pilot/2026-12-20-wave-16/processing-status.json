@@ -8,12 +8,12 @@
   "public_search_integration": true,
   "reviewed_candidates": 7,
   "lossless_body_partitions": 7,
-  "document_date_status": "unreviewed",
+  "document_date_status": "five_dated",
   "remaining_review_items": [
-    "Primary dates unreviewed; outer/quoted/shipment/proposed-event/attachment-filename dates distinct",
     "Missing preceding recipient fields and incomplete nested enumeration retained",
     "No unique-message/contact/identity verification",
     "Damaged native/OCR headers unchanged; no replacements",
-    "Referenced attachments/images not independently acquired or verified"
+    "Referenced attachments/images not independently acquired or verified",
+    "Primary days date outer emails, not quoted messages, shipment events or proposed activities"
   ]
 }
