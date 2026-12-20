@@ -1,0 +1,13 @@
+# Wave 14 integration — December 20, 2026
+
+Five dataset 11 PDFs add eleven pages to the public pilot: **220 PDFs / 2,981 pages**. Native text is unchanged. The combined correspondence/indexed-OCR quality path validates pinned review metadata and source/page/image/result hashes. Four damaged-header files display OCR assessment notices; no correction was accepted. EFTA02218279 retains its explicit non-correspondence schedule-alert warning and has no authored-email partition.
+
+Email totals are **220 detected occurrences / 146 scoped reviews / 76 lossless body partitions**. These are not verified unique-message or contact counts; nested enumeration remains incomplete. Two new containment annotations identify following quoted candidates, without inferring reply relationships. Redactions remain intact and travel/training/appointment statements do not establish completed activity.
+
+All **215 prior complete document payloads, 212 email records, existing groups and old word/timeframe entries are identical** to the previous published bundle. Primary-date totals are **79 dated / 76 uncertain / 65 unreviewed**. All five new documents await date adjudication and remain excluded from dated analysis. Existing eight reporting-period documents and 36 source-checked briefs / 43 date-evidence-only documents are unchanged.
+
+Validation passed: 105 offline tests, 203 Python/static API comparisons, complete HTTP smoke including all five new files, OCR scopes, schedule-alert classification and date exclusion, existing search/person/date/word/timeframe functions, input errors and PDF byte ranges. Smoke expectations now reflect the additional low-text alert, five undated additions and seven partitions. No fresh visual browser QA is claimed; UI code/layout is unchanged.
+
+Private R2 integration snapshot `data/archive/manifest-2026-12-20-wave-14-integration.json` covers **40 files / 4,221,573 bytes**, including final processing status and all private source/native/OCR evidence. Every object restored and matched SHA-256; the remote manifest matched byte-for-byte and local inventory was revalidated. Manifest SHA-256: `2380e8f3684fc50a5179f5a8c27788aea3c505ecb222b80af9747c1bee28cce2`. Verification receipt is pinned alongside it. No source PDFs, raw OCR/renders, credentials or provisional transcription layers are included in the Pages bundle. Originals remain intact.
+
+Phase 02 now has twenty acquired/integrated documents and five unacquired dataset 12 selections. Historical catalog coverage remains incomplete. Next: separate primary-date review for the five wave 14 documents, distinguishing outer Sent dates, nested/quoted dates, planned travel/appointment dates and the schedule alert's event time.

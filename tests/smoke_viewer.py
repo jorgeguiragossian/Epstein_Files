@@ -15,7 +15,17 @@ def get(path):
 
 def main():
     overview = get('/api/overview')
-    assert overview['documents'] == 215 and overview['pages'] == 2970
+    assert overview['documents'] == 220 and overview['pages'] == 2981
+    for fid,scope in [('EFTA02212885',[1]),('EFTA02214101',[1]),('EFTA02215611',[1]),('EFTA02217061',[1,2])]:
+        doc=get('/api/documents/'+fid)
+        assert doc['date_review']['status']=='unreviewed'
+        assert doc['source_quality_review']['ocr_assessment']['inspected_pdf_pages']==scope
+        assert doc['source_quality_review']['ocr_assessment']['native_replacement_accepted'] is False
+    assert get('/api/documents/EFTA02218279')['date_review']['status']=='unreviewed'
+    alert=get('/api/emails?document=EFTA02218279')['results'][0]['representative']
+    assert alert['source_review']['boundary_status']=='calendar_alert_not_correspondence'
+    assert not alert.get('body_partition') and not alert['source_review']['contact_count_eligible']
+    assert get('/api/search?q=EFTA02218279&date_from=2017-08-14&date_to=2017-08-14')['total_documents']==0
     order=get('/api/documents/EFTA01262791?page=7')
     assert order['date_review']['status']=='uncertain'
     assert get('/api/documents/EFTA01280448')['date_review']['status']=='uncertain'
@@ -87,13 +97,13 @@ def main():
     assert matches['total_documents'] == 11 and matches['total_matching_pages'] == 97
     page = get('/api/documents/EFTA00008529?page=2')
     assert page['page']['number'] == 2 and page['page']['text']
-    assert get('/api/search?quality=review')['total_documents'] == 104
+    assert get('/api/search?quality=review')['total_documents'] == 105
     assert get('/api/search?q=zzznomatchpilot')['total_documents'] == 0
-    assert overview['date_status_counts']=={'dated':79,'uncertain':76,'unreviewed':60}
+    assert overview['date_status_counts']=={'dated':79,'uncertain':76,'unreviewed':65}
     words=get('/api/words')
-    assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(79,136)
+    assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(79,141)
     reporting=get('/api/words?date_basis=reporting_period')
-    assert (reporting['eligible_reporting_period_documents'],reporting['excluded_without_reviewed_period'],reporting['selected_documents'])==(8,207,8)
+    assert (reporting['eligible_reporting_period_documents'],reporting['excluded_without_reviewed_period'],reporting['selected_documents'])==(8,212,8)
     selected=get('/api/words?date_basis=reporting_period&date_from=2015-11-30&date_to=2015-11-30')
     assert (selected['selected_documents'],selected['selected_pages'])==(2,6)
     assert {s['file_id'] for term in selected['terms'] for s in term['sources']}=={'EFTA01280951','EFTA01285837'}
@@ -113,7 +123,7 @@ def main():
     assert dated['total_documents']==1 and dated['results'][0]['id']=='EFTA00008529'
     assert get('/api/search?date_status=uncertain')['total_documents']==76
     assert get('/api/search?date_status=undated')['total_documents']==0
-    assert get('/api/search?date_status=unreviewed')['total_documents']==60
+    assert get('/api/search?date_status=unreviewed')['total_documents']==65
     assert get('/api/search?date_from=2014-01-01&date_to=2014-01-01&q=EFTA02730265')['total_documents']==0
     assert get('/api/documents/EFTA00039806')['date_review']['evidence_page']==2
     people=get('/api/people')['people']
@@ -138,8 +148,8 @@ def main():
     assert get('/api/search?person=ken-starr')['total_documents']==4
     email_metadata=json.loads((Path(__file__).resolve().parents[1]/'data/pilot/2026-11-01/email-summary.json').read_text(encoding='utf-8'))
     email_review=get('/api/emails')
-    assert email_review['summary']['candidate_occurrences']==212
-    assert email_review['summary']['source_review']['reviewed_candidates']==138
+    assert email_review['summary']['candidate_occurrences']==220
+    assert email_review['summary']['source_review']['reviewed_candidates']==146
     assert email_review['summary']['unique_messages'] is None
     assert get('/api/emails?filter=repeats')['total_groups']==2
     inline=get('/api/emails?document=EFTA02212905')
@@ -175,7 +185,7 @@ def main():
     wave=get('/api/emails?document=EFTA00073640')['results']
     assert any(r['representative']['source_review']['header_status']=='source_order_mismatch' for r in wave)
     assert get('/api/documents/EFTA00064578?page=6')['date_review']['primary_date']=='2022-03-10'
-    assert get('/api/emails')['summary']['body_partitions']['annotated_candidates']==69
+    assert get('/api/emails')['summary']['body_partitions']['annotated_candidates']==76
     mismatch=get('/api/emails?document=EFTA02215291&filter=boundary')['results'][0]['representative']
     assert mismatch['source_review']['boundary_status']=='source_order_mismatch' and not mismatch.get('body_partition')
     assert get('/api/emails?document=EFTA02216544')['results'][0]['representative']['source_review']['boundary_status']=='calendar_alert_not_correspondence'
