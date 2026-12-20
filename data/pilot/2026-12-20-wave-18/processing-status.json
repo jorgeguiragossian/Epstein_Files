@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "status": "native_search_with_scoped_correspondence_and_acquisition_quality",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "native_extracted_files": 5,
+  "pdf_pages": 27,
+  "public_search_integration": true,
+  "reviewed_candidates": 8,
+  "lossless_body_partitions": 8,
+  "document_date_status": "unreviewed",
+  "remaining_review_items": [
+    "Primary dates unreviewed; cover intervals, row times, assembly, outer/quoted email and attachment dates distinct",
+    "Log acquisition review sampled five pages of each packet; not full transcription or clinical review",
+    "Eight local OCR attempts: zero accepted readings or native replacements",
+    "No verified observations, compliance, clinical findings, identities, contacts or unique messages",
+    "Referenced attachments not independently acquired; Teams invitation not enumerated by parser"
+  ]
+}
