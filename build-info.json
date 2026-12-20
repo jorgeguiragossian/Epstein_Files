@@ -1,10 +1,10 @@
 {
-  "source_revision": "96a954d9458dd77de049b6a47374343e3baa89eb",
+  "source_revision": "a28b69d2288e735f5de86289c172f0062424d30c",
   "base_path": "/Epstein_Files/",
-  "documents": 235,
-  "pages": 3027,
+  "documents": 240,
+  "pages": 3054,
   "name_phrases": 22,
-  "email_candidates": 243,
-  "data_bytes": 7041315,
+  "email_candidates": 251,
+  "data_bytes": 7143787,
   "publication": "public full pilot; no source PDF copies or credentials"
 }
