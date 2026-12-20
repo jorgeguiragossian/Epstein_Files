@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Four outer-email Sent days; one uncertain schedule-alert document date. Five source pages; no native correction, new briefs or correspondence changes.",
+  "reviews": [
+    {
+      "file_id": "EFTA02212885",
+      "dataset": 11,
+      "source_sha256": "9610164d3599861f8496e2689eab7cda6afbc2b28300c14d559920186acc0064",
+      "status": "dated",
+      "primary_date": "2017-04-24",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Mon 4/24/2017 4: :56 PM",
+      "notes": "Outer Sent row visually confirms April 24, 2017. Native time digits are damaged and remain unchanged; day 24 makes numeric ordering unambiguous. Inline/forwarded dates and April 27 itinerary travel date are separate roles. This dates the outer email, not PDF assembly or completed travel.",
+      "review_method": "Codex visual comparison of source PDF page 1 and exact native UTF-8 evidence, with existing bounded OCR findings; same-assistant editorial adjudication, not independent authentication.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Mon 4/24/2017 4: :56 PM",
+          "native_text_sha256": "c4ff53eaf69f8ecdd6511528fecf37832f14d7382ba48ad60abe949d781d0466"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02214101",
+      "dataset": 11,
+      "source_sha256": "51d851a97a4a0c9bd3117eb7b71730ba9c2761188e75ef398a04a8a4e421a6c6",
+      "status": "dated",
+      "primary_date": "2017-05-22",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Sent Mon 5/22/2017 3:08:07 PM",
+      "notes": "Outer Sent row visually confirms May 22, 2017; day 22 makes numeric ordering unambiguous. May 21 forwarded timestamp and May 22 inline quote remain separate occurrences. No identity, completed phone contact or unique-message authentication is inferred.",
+      "review_method": "Codex visual comparison of source PDF page 1 and exact native UTF-8 evidence, with existing bounded OCR findings; same-assistant editorial adjudication, not independent authentication.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Sent Mon 5/22/2017 3:08:07 PM",
+          "native_text_sha256": "41a0b9c6805b530626b71e67343606bfc563c4e5e58b33049909904f030faa0a"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02215611",
+      "dataset": 11,
+      "source_sha256": "f2c2a42678ed812b9d5b53c71b65a09035746f59c8dd2b93940d76e79fc90e41",
+      "status": "dated",
+      "primary_date": "2017-06-21",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Sent Wed 6/21/2017 3:07:00 PM",
+      "notes": "Outer Sent row visually confirms June 21, 2017; day 21 makes numeric ordering unambiguous. The original-message date and same-day appointment reference are different roles. No appointment attendance, medical fact or redacted identity is independently established.",
+      "review_method": "Codex visual comparison of source PDF page 1 and exact native UTF-8 evidence, with existing bounded OCR findings; same-assistant editorial adjudication, not independent authentication.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Sent Wed 6/21/2017 3:07:00 PM",
+          "native_text_sha256": "7a555778bbb02223a10059fdd844c48af4fd6676bfeb6532a08f02507604bc9c"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02217061",
+      "dataset": 11,
+      "source_sha256": "255a524d6e06e3a3090bf9ac7e4b8894c53dd16958aafd2dd2cb8f992196614c",
+      "status": "dated",
+      "primary_date": "2017-06-16",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Sent Fri 6/16/2017 5:09:47 PM",
+      "notes": "Outer Sent row visually confirms June 16, 2017; day 16 makes numeric ordering unambiguous. Inline June 16, page-2 forwarded June 16/June 15 dates, and planned June 20/July 4 travel are separate roles. No completed travel or training participation is established.",
+      "review_method": "Codex visual comparison of source PDF page 1 and exact native UTF-8 evidence, with existing bounded OCR findings; same-assistant editorial adjudication, not independent authentication.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Sent Fri 6/16/2017 5:09:47 PM",
+          "native_text_sha256": "7ec10a5ee4dbacef80f002c469261f8c30883adf1ed036c7cee04958f7e99ef3"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02218279",
+      "dataset": 11,
+      "source_sha256": "3f91ab74b8fa52adf6eacaddcda837d83b9d96c19f3154502a547fb14d444398",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "August 14, 2017 3:00 PM : Email G schedule",
+      "notes": "Sparse schedule alert has no Sent or separately established issue/creation day. August 14, 2017 3:00 PM describes the scheduled event, not an email Sent timestamp or proven attendance. Primary document date remains uncertain; existing non-correspondence classification and redactions are retained.",
+      "review_method": "Codex visual comparison of source PDF page 1 and exact native UTF-8 evidence, with existing bounded OCR findings; same-assistant editorial adjudication, not independent authentication.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "August 14, 2017 3:00 PM : Email G schedule",
+          "native_text_sha256": "457e0e71a56d3632f6a8a499b0f79d7b13c5061759ae9eebf9863e0000593519"
+        }
+      ]
+    }
+  ]
+}

@@ -8,11 +8,11 @@
   "public_search_integration": true,
   "reviewed_candidates": 8,
   "lossless_body_partitions": 7,
-  "document_date_status": "unreviewed",
+  "document_date_status": "four_dated_one_uncertain",
   "remaining_review_items": [
-    "Primary dates unreviewed; schedule alert event time is not a Sent date",
     "Nested message enumeration incomplete; no unique-message/contact verification",
     "Damaged native/OCR headers preserved; no replacements",
-    "Travel/training/appointment text does not independently establish completed activity"
+    "Travel/training/appointment text does not independently establish completed activity",
+    "Schedule alert primary date uncertain; scheduled-event time is not Sent metadata"
   ]
 }
