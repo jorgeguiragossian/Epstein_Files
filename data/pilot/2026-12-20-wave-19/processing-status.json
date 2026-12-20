@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "status": "native_search_with_scoped_correspondence_and_acquisition_quality",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "native_extracted_files": 5,
+  "pdf_pages": 16,
+  "public_search_integration": true,
+  "reviewed_candidates": 0,
+  "lossless_body_partitions": 0,
+  "document_date_status": "unreviewed",
+  "remaining_review_items": [
+    "Primary dates unreviewed; application/order/stamp/form revision, report generation, statement intervals and posting dates distinct",
+    "All16pages acquisition-compared; eleven bounded OCR attempts on nine pages, zero accepted readings or native replacements",
+    "No verified account ownership, identities, signatures, completed transactions, payment purposes, balances or reconciliation",
+    "No verified current legal status, service, installation or collection; redacted fields unavailable",
+    "No detected correspondence; no fabricated messages, contacts or partitions"
+  ]
+}
