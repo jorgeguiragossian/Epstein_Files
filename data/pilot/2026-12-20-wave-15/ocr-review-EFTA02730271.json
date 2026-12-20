@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02730271",
+  "dataset": 12,
+  "source_sha256": "05c005b6bbb6f2549c908ba2433a4b15a51e60556dac7c533f34439cf5cdda00",
+  "native_extraction_sha256": "292a6cd42f5dbf4c63cfdb6ba57c5384276e862bdd5729c4bf68e5d9ef568aa1",
+  "method": "Local Windows.Media.Ocr en-US on PDFium scale-3 full-page render; visual source/native comparison. No external service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02730271-page-1.png",
+      "image_sha256": "64a4ba81f9a4d325cbc3bdfed68d67d24fd12ab4ad9ae2490cc5a94449946b02",
+      "result_path": "extractions/ocr-review/EFTA02730271-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "c285c8ed3751e9a0c62df6f320c1f12bd5c09e264c482a041b25676b0cdc36b3",
+      "recognized_lines": 44,
+      "recognized_characters": 2104,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "733ce30ea418e007ba6d0ba31c9966961b8356acc2a09b767f7d9768e8b158c7",
+      "finding": "Local OCR recognizes the printed report day more clearly than native extraction, but still damages title, unit/reference digits and template marker text. Source report date and template/collection/as-of dates are distinct. No literal transcription or native replacement accepted; date adjudication remains separate."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02730271-editorial-readings.json",
+    "sha256": "625b80c944ded0e0357c24337ef93f58207ea54d79aff02b6ecd0047f93c6bd4"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Redacted identities unavailable",
+    "Native/OCR header recognition errors retained",
+    "Document, memo/call, quoted and source collection dates require separate adjudication",
+    "Allegations remain attributed source statements"
+  ],
+  "publication": "Raw OCR/images and editorial layers remain ignored/private; findings and source hashes only."
+}

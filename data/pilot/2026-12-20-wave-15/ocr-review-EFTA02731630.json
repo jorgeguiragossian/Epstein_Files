@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02731630",
+  "dataset": 12,
+  "source_sha256": "4d14bd281f701b50bdfeb7d70c82451f6d46870a1a293babc8c2ebae731dddf6",
+  "native_extraction_sha256": "cc45ea7784139a85c1a6efbedf7f018e7f67a4a7469eea7b9a4d7e569ef63487",
+  "method": "Local Windows.Media.Ocr en-US on PDFium scale-3 full-page render; visual source/native comparison. No external service.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02731630-page-1.png",
+      "image_sha256": "04bb543c85c63a8f63118b8c4c9dc75f54d9d35cdd6d724815ea29ee6ad13270",
+      "result_path": "extractions/ocr-review/EFTA02731630-page-1.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "19984007c342f9bcee81b42601ec94daf88966969dc3b0f534ad615cd3387433",
+      "recognized_lines": 35,
+      "recognized_characters": 807,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "e61965c895248fbdedabf23ffc39ac794a8205c87db14c26c83a308731f7271a",
+      "finding": "Local full-page OCR still omits most outer Sent date/time digits and damages subject text; some quoted timestamps also lose digits. Source header remains directly readable, but no automatic repair or native replacement accepted. Redacted participants/dial-in data remain unavailable."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02731630-editorial-readings.json",
+    "sha256": "262b14d5a0ebf1df68919f0a8bbf3974452bd0c433f95ab01f91d24af636cea8"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Redacted identities unavailable",
+    "Native/OCR header recognition errors retained",
+    "Document, memo/call, quoted and source collection dates require separate adjudication",
+    "Allegations remain attributed source statements"
+  ],
+  "publication": "Raw OCR/images and editorial layers remain ignored/private; findings and source hashes only."
+}

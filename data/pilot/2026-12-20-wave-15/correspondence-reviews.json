@@ -1,0 +1,607 @@
+{
+  "schema_version": 1,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "method": "Same-assistant visual source/native comparison of all six correspondence PDF pages, with bounded local OCR of damaged outer headers. Not independent authentication.",
+  "scope": "All twelve detected occurrences and complete detected bodies reviewed; twelve lossless partitions. Nested enumeration incomplete; no unique-message, contact, identity or primary-date promotion. Pagination artifacts preserved explicitly.",
+  "reviews": [
+    {
+      "file_id": "EFTA02731484",
+      "source_sha256": "f062839a9b335e40381ed5dcbde65aff0b1bb0dd4a1832349c5d04c0b5138765",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "c5ed3e77a9221794e1518319c53012600b76534a1d3f1a8870664af4640df882",
+      "record_id": "c01befffe9fd6d7dd2d0",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer labels/values are detached but retained. Forwarded statements, payment/assault allegations and linked reporting are attributed source material, not independent verification. Signature and disclaimer are separate; embedded links/instructions were not followed. Redacted participants remain unidentified.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "f0ba8428a6c0c2d9fd394b97b027a5d91aa245480693ee582d63af7c645e561c",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "75d44af58f800e388c14264d0614c756716e8e2c3767be07adafe6f37217f3e9"
+        }
+      ],
+      "spans": [
+        {
+          "id": "c01befffe9fd6d7dd2d0-span-1",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 9,
+          "kind": "authored_text_candidate",
+          "text_sha256": "f0ba8428a6c0c2d9fd394b97b027a5d91aa245480693ee582d63af7c645e561c"
+        }
+      ],
+      "following_quoted_candidate_id": "9fb99b9a1fa21b23cb10"
+    },
+    {
+      "file_id": "EFTA02731484",
+      "source_sha256": "f062839a9b335e40381ed5dcbde65aff0b1bb0dd4a1832349c5d04c0b5138765",
+      "source_page": 1,
+      "source_line": 10,
+      "visible_fingerprint": "1cdc462bf12bcc5296e96b5a89fd32817e927f21d14962d87564dec3c7b5e56c",
+      "record_id": "9fb99b9a1fa21b23cb10",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer labels/values are detached but retained. Forwarded statements, payment/assault allegations and linked reporting are attributed source material, not independent verification. Signature and disclaimer are separate; embedded links/instructions were not followed. Redacted participants remain unidentified.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "afd71241bcb79e9b3b7c577c9044c9f2173ee2c5e0f67f9c63f43f0482e7af3a",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "75d44af58f800e388c14264d0614c756716e8e2c3767be07adafe6f37217f3e9"
+        }
+      ],
+      "spans": [
+        {
+          "id": "9fb99b9a1fa21b23cb10-span-1",
+          "page": 1,
+          "line_start": 14,
+          "line_end": 20,
+          "kind": "forwarded_quote",
+          "text_sha256": "533d1503b60ddd615bef0f3eca71b8ff3ffaf9da553b106aadc046200f09afd7"
+        },
+        {
+          "id": "9fb99b9a1fa21b23cb10-span-2",
+          "page": 1,
+          "line_start": 21,
+          "line_end": 26,
+          "kind": "signature",
+          "text_sha256": "9b39f848ff343f38d1317b5eeb578a90abc1502597aacfc105af2f98a8b06be7"
+        },
+        {
+          "id": "9fb99b9a1fa21b23cb10-span-3",
+          "page": 1,
+          "line_start": 27,
+          "line_end": 31,
+          "kind": "disclaimer",
+          "text_sha256": "22357c71126a73187b09c584adabf530ac2fa40b0a989935bc9149710f681279"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731630",
+      "source_sha256": "4d14bd281f701b50bdfeb7d70c82451f6d46870a1a293babc8c2ebae731dddf6",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "e4a13cc503e44fb848f6fc52f3ddf434b21277d24caf79160d39b0d040d4f3b7",
+      "record_id": "2263cb81c09d60f4d081",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer date/time recognition is damaged. Candidate at page 1 line 30 continues at the top of page 2 before the next header. Page-2 line 9 is displaced/damaged Cc material, not authored prose. Signature/logo recognition is imperfect. Pagination retained in the body is isolated as forwarding_wrapper, a source-layout artifact rather than prose. Attachment/exhibit references do not verify or acquire their contents; no inferred identities or completed contacts.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "310d3573af090350c5a2d302348da334c6c8fa46d6c7b95f52bf1c6bce43e346",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "e61965c895248fbdedabf23ffc39ac794a8205c87db14c26c83a308731f7271a"
+        }
+      ],
+      "spans": [
+        {
+          "id": "2263cb81c09d60f4d081-span-1",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 6,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "87aa093841196e85c6118095c88512f0112718535862cb79bd6a396c423c77f0"
+        },
+        {
+          "id": "2263cb81c09d60f4d081-span-2",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 9,
+          "kind": "authored_text_candidate",
+          "text_sha256": "517b527e81108f7b2e52bb3cee00a7e1b647cfe6e3d8d48c3019e2f74e1809c4"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731630",
+      "source_sha256": "4d14bd281f701b50bdfeb7d70c82451f6d46870a1a293babc8c2ebae731dddf6",
+      "source_page": 1,
+      "source_line": 10,
+      "visible_fingerprint": "4002bb854d846031db936cce695d0c2c59c488e5479c681c6141b56b88a430b7",
+      "record_id": "730dd1ed56bfdf424dbe",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer date/time recognition is damaged. Candidate at page 1 line 30 continues at the top of page 2 before the next header. Page-2 line 9 is displaced/damaged Cc material, not authored prose. Signature/logo recognition is imperfect. Pagination retained in the body is isolated as forwarding_wrapper, a source-layout artifact rather than prose. Attachment/exhibit references do not verify or acquire their contents; no inferred identities or completed contacts.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "bacc609d58355b53e0f68e388a35bf0d85b83c1b156467c1bf38d74cffbe1e91",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "e61965c895248fbdedabf23ffc39ac794a8205c87db14c26c83a308731f7271a"
+        }
+      ],
+      "spans": [
+        {
+          "id": "730dd1ed56bfdf424dbe-span-1",
+          "page": 1,
+          "line_start": 14,
+          "line_end": 14,
+          "kind": "authored_text_candidate",
+          "text_sha256": "8f410ef9f39d6b24a3d29ffcfbf85f1ca9669fc022c0e8a6a0f435cb9a9397cd"
+        },
+        {
+          "id": "730dd1ed56bfdf424dbe-span-2",
+          "page": 1,
+          "line_start": 15,
+          "line_end": 16,
+          "kind": "signature",
+          "text_sha256": "2f99886539c63e77d0aa40d2c19a494b7f477f4c6007ff7f9d6b8d0173cbee7b"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731630",
+      "source_sha256": "4d14bd281f701b50bdfeb7d70c82451f6d46870a1a293babc8c2ebae731dddf6",
+      "source_page": 1,
+      "source_line": 17,
+      "visible_fingerprint": "89f2d969305043db2c9b66e4973193c2baae519634b11ea3fe364f4a5b479a10",
+      "record_id": "49257b91cb998a6e6f1e",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer date/time recognition is damaged. Candidate at page 1 line 30 continues at the top of page 2 before the next header. Page-2 line 9 is displaced/damaged Cc material, not authored prose. Signature/logo recognition is imperfect. Pagination retained in the body is isolated as forwarding_wrapper, a source-layout artifact rather than prose. Attachment/exhibit references do not verify or acquire their contents; no inferred identities or completed contacts.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "5ee0c4a857d7b8f37eeee17777f91972bfde894cfd25c87ee6319535009fdb63",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "e61965c895248fbdedabf23ffc39ac794a8205c87db14c26c83a308731f7271a"
+        }
+      ],
+      "spans": [
+        {
+          "id": "49257b91cb998a6e6f1e-span-1",
+          "page": 1,
+          "line_start": 21,
+          "line_end": 21,
+          "kind": "authored_text_candidate",
+          "text_sha256": "5ee0c4a857d7b8f37eeee17777f91972bfde894cfd25c87ee6319535009fdb63"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731630",
+      "source_sha256": "4d14bd281f701b50bdfeb7d70c82451f6d46870a1a293babc8c2ebae731dddf6",
+      "source_page": 1,
+      "source_line": 22,
+      "visible_fingerprint": "4e8974c5de6be2b95fe3f5a0dde5337d44c8e970a7dc14596d19b2341d3f9208",
+      "record_id": "5dabfa5acc44caec1a57",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer date/time recognition is damaged. Candidate at page 1 line 30 continues at the top of page 2 before the next header. Page-2 line 9 is displaced/damaged Cc material, not authored prose. Signature/logo recognition is imperfect. Pagination retained in the body is isolated as forwarding_wrapper, a source-layout artifact rather than prose. Attachment/exhibit references do not verify or acquire their contents; no inferred identities or completed contacts.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "a707b84f75ccc8a070a6f38437c907dbd045f1ebc04f49501ada567c2e60e959",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "e61965c895248fbdedabf23ffc39ac794a8205c87db14c26c83a308731f7271a"
+        }
+      ],
+      "spans": [
+        {
+          "id": "5dabfa5acc44caec1a57-span-1",
+          "page": 1,
+          "line_start": 26,
+          "line_end": 27,
+          "kind": "authored_text_candidate",
+          "text_sha256": "5ef348bf32b30ddd509c62c7ce3959c465ce38a045245b69f4926651da183e13"
+        },
+        {
+          "id": "5dabfa5acc44caec1a57-span-2",
+          "page": 1,
+          "line_start": 28,
+          "line_end": 29,
+          "kind": "signature",
+          "text_sha256": "2f99886539c63e77d0aa40d2c19a494b7f477f4c6007ff7f9d6b8d0173cbee7b"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731630",
+      "source_sha256": "4d14bd281f701b50bdfeb7d70c82451f6d46870a1a293babc8c2ebae731dddf6",
+      "source_page": 1,
+      "source_line": 30,
+      "visible_fingerprint": "4a2045e48458899066be6d1384336731732952fa15fa69bcab73db0720dd60f1",
+      "record_id": "b5f9f8929a04aae3b36d",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer date/time recognition is damaged. Candidate at page 1 line 30 continues at the top of page 2 before the next header. Page-2 line 9 is displaced/damaged Cc material, not authored prose. Signature/logo recognition is imperfect. Pagination retained in the body is isolated as forwarding_wrapper, a source-layout artifact rather than prose. Attachment/exhibit references do not verify or acquire their contents; no inferred identities or completed contacts.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "7a5386d755e1c07bf949fc3c8f08d34e2f17dbd2fef996171b108d40143a822c",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "e61965c895248fbdedabf23ffc39ac794a8205c87db14c26c83a308731f7271a"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "59db9a6ee513a9bfb6174a3f9abf6f8f061d34d483e3607f014990dcda9a6754"
+        }
+      ],
+      "spans": [
+        {
+          "id": "b5f9f8929a04aae3b36d-span-1",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 3,
+          "kind": "authored_text_candidate",
+          "text_sha256": "7a5386d755e1c07bf949fc3c8f08d34e2f17dbd2fef996171b108d40143a822c"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731630",
+      "source_sha256": "4d14bd281f701b50bdfeb7d70c82451f6d46870a1a293babc8c2ebae731dddf6",
+      "source_page": 2,
+      "source_line": 4,
+      "visible_fingerprint": "7336db65e35764a7afd17c2209180bbefcaf7eb912d79950aff3aa5df900494f",
+      "record_id": "51bec93d58c526c523e7",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer date/time recognition is damaged. Candidate at page 1 line 30 continues at the top of page 2 before the next header. Page-2 line 9 is displaced/damaged Cc material, not authored prose. Signature/logo recognition is imperfect. Pagination retained in the body is isolated as forwarding_wrapper, a source-layout artifact rather than prose. Attachment/exhibit references do not verify or acquire their contents; no inferred identities or completed contacts.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "d06cf7314496665c7bd167e2f3c7d33dea4b9a5c2ee62eacd6bfc5556049e7d7",
+      "page_evidence": [
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "59db9a6ee513a9bfb6174a3f9abf6f8f061d34d483e3607f014990dcda9a6754"
+        }
+      ],
+      "spans": [
+        {
+          "id": "51bec93d58c526c523e7-span-1",
+          "page": 2,
+          "line_start": 9,
+          "line_end": 9,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "dd869645ca79009e149d6249e7ec67b53b0ce3536754525e8fc23545817556a8"
+        },
+        {
+          "id": "51bec93d58c526c523e7-span-2",
+          "page": 2,
+          "line_start": 10,
+          "line_end": 13,
+          "kind": "authored_text_candidate",
+          "text_sha256": "bdd7871b0058fceb4acf3fa151724bf033f8455bdee66017d5937994f93b411f"
+        },
+        {
+          "id": "51bec93d58c526c523e7-span-3",
+          "page": 2,
+          "line_start": 14,
+          "line_end": 19,
+          "kind": "signature",
+          "text_sha256": "4ba675337b286c6d523f84d5b4d29911342d175296c3daef32f3d54981070c3d"
+        },
+        {
+          "id": "51bec93d58c526c523e7-span-4",
+          "page": 2,
+          "line_start": 20,
+          "line_end": 24,
+          "kind": "disclaimer",
+          "text_sha256": "d54bf162c8dd14a8dcad3b3aa195eb251bcf01ba6c8e8b9e1ddf92783876d390"
+        },
+        {
+          "id": "51bec93d58c526c523e7-span-5",
+          "page": 2,
+          "line_start": 25,
+          "line_end": 25,
+          "kind": "forwarding_wrapper",
+          "text_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731729",
+      "source_sha256": "3d8cc6cbd77c768be4a6c3d87b75b3a432d6ed8df487ab5ed396dd31825bbf16",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "b5f76f61fa77878311f61c09e3be72e1937e049eb0560b6cdd4eec2c51478ff2",
+      "record_id": "f879dad38991e73b00fe",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer memo-to-file date/subject remain displaced in native body and are separated as uncertain header continuation. Memo/proffer and quoted allegations are source statements, not verified findings. First quoted header spans pages 1\u20132; later body continues across pages 2\u20133, including an inline quote not separately enumerated. Pagination retained in the body is isolated as forwarding_wrapper, a source-layout artifact. Signatures/disclaimers and quoted material do not establish unique messages, identities or reply relationships.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "432bea594428f92cff7f2e50b704dc57c7241987fa0115b46c3517a1d8b9ccea",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "fe3570780b07fd62908f4ce2abe5d08becc002646c31f5405786e0f32d5deb43"
+        }
+      ],
+      "spans": [
+        {
+          "id": "f879dad38991e73b00fe-span-1",
+          "page": 1,
+          "line_start": 5,
+          "line_end": 6,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "b85f539483262915df1e32dadf738818f4b212bd0742fbf3b278c9f52f8975aa"
+        },
+        {
+          "id": "f879dad38991e73b00fe-span-2",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 40,
+          "kind": "authored_text_candidate",
+          "text_sha256": "6c64a8d834cf92b4e4378564005003aac045361742f5ad90bd2017deb6edb548"
+        }
+      ],
+      "following_quoted_candidate_id": "3218af2e3d558cb56257"
+    },
+    {
+      "file_id": "EFTA02731729",
+      "source_sha256": "3d8cc6cbd77c768be4a6c3d87b75b3a432d6ed8df487ab5ed396dd31825bbf16",
+      "source_page": 1,
+      "source_line": 41,
+      "visible_fingerprint": "94eaa34d19fa23414d0897f78589da91ceec9de646fca4b81913c281ab4bdfcc",
+      "record_id": "3218af2e3d558cb56257",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer memo-to-file date/subject remain displaced in native body and are separated as uncertain header continuation. Memo/proffer and quoted allegations are source statements, not verified findings. First quoted header spans pages 1\u20132; later body continues across pages 2\u20133, including an inline quote not separately enumerated. Pagination retained in the body is isolated as forwarding_wrapper, a source-layout artifact. Signatures/disclaimers and quoted material do not establish unique messages, identities or reply relationships.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "71a2f1489f598085f4b05c688c9b989f6cfae33b33752126ef725eeeff26b136",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "fe3570780b07fd62908f4ce2abe5d08becc002646c31f5405786e0f32d5deb43"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "aa9b1997c0789d2e76ff2e22f1e1391ba0f451e49e69e8f7322be45c1daadb3a"
+        }
+      ],
+      "spans": [
+        {
+          "id": "3218af2e3d558cb56257-span-1",
+          "page": 2,
+          "line_start": 3,
+          "line_end": 4,
+          "kind": "authored_text_candidate",
+          "text_sha256": "048a7134154e738f3d1ac9ccf8dd2fc634264109b27b3428fe528ab8036354e7"
+        },
+        {
+          "id": "3218af2e3d558cb56257-span-2",
+          "page": 2,
+          "line_start": 5,
+          "line_end": 9,
+          "kind": "signature",
+          "text_sha256": "ffe0580fdae45885cae954247da2b9837f4280d4f76e1155bb9c51642ae61e6b"
+        },
+        {
+          "id": "3218af2e3d558cb56257-span-3",
+          "page": 2,
+          "line_start": 10,
+          "line_end": 14,
+          "kind": "disclaimer",
+          "text_sha256": "8aa7d9ca9a12250b445704813bfa0a3210bfb0bbecfa5f0d3df900c955b23fcd"
+        },
+        {
+          "id": "3218af2e3d558cb56257-span-4",
+          "page": 2,
+          "line_start": 15,
+          "line_end": 18,
+          "kind": "inline_quote",
+          "text_sha256": "dff61ae86578b86c64cc93140dce413487f26b170df8cd04e7381db218d336eb"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731729",
+      "source_sha256": "3d8cc6cbd77c768be4a6c3d87b75b3a432d6ed8df487ab5ed396dd31825bbf16",
+      "source_page": 2,
+      "source_line": 19,
+      "visible_fingerprint": "4f6d9fb5e91957132eae38e77300fed37be272d2568f75dcd494375f47c62d1d",
+      "record_id": "92d4115989c5cbff4b38",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer memo-to-file date/subject remain displaced in native body and are separated as uncertain header continuation. Memo/proffer and quoted allegations are source statements, not verified findings. First quoted header spans pages 1\u20132; later body continues across pages 2\u20133, including an inline quote not separately enumerated. Pagination retained in the body is isolated as forwarding_wrapper, a source-layout artifact. Signatures/disclaimers and quoted material do not establish unique messages, identities or reply relationships.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "c9e381c03dc4fc002ef4d76e43c41c14eb4fedc788c4b51d50b0d6ac10bf1329",
+      "page_evidence": [
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "aa9b1997c0789d2e76ff2e22f1e1391ba0f451e49e69e8f7322be45c1daadb3a"
+        }
+      ],
+      "spans": [
+        {
+          "id": "92d4115989c5cbff4b38-span-1",
+          "page": 2,
+          "line_start": 23,
+          "line_end": 26,
+          "kind": "authored_text_candidate",
+          "text_sha256": "7865eac3eefecc840c3f32221e8087ce35d8972f6b1464f1c933a7495a8f0d75"
+        },
+        {
+          "id": "92d4115989c5cbff4b38-span-2",
+          "page": 2,
+          "line_start": 27,
+          "line_end": 27,
+          "kind": "signature",
+          "text_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731729",
+      "source_sha256": "3d8cc6cbd77c768be4a6c3d87b75b3a432d6ed8df487ab5ed396dd31825bbf16",
+      "source_page": 2,
+      "source_line": 28,
+      "visible_fingerprint": "5e8ba1354c57a361633974d17f1a6657bd7204888ef39c73d6f4ceb0d1f3dc7c",
+      "record_id": "638384e369ad27256fcf",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "Source comparison of detected header/body pages; native text preserved",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Outer memo-to-file date/subject remain displaced in native body and are separated as uncertain header continuation. Memo/proffer and quoted allegations are source statements, not verified findings. First quoted header spans pages 1\u20132; later body continues across pages 2\u20133, including an inline quote not separately enumerated. Pagination retained in the body is isolated as forwarding_wrapper, a source-layout artifact. Signatures/disclaimers and quoted material do not establish unique messages, identities or reply relationships.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "bff408bbc4d3347f20f4dafcae84aff765d395debe2c18ede66bbf4fd1a23680",
+      "page_evidence": [
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "aa9b1997c0789d2e76ff2e22f1e1391ba0f451e49e69e8f7322be45c1daadb3a"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "91978b7af18a49c13bb094af743032a62bb4dd6b3894bdfc0bc79e7a51ae44ac"
+        }
+      ],
+      "spans": [
+        {
+          "id": "638384e369ad27256fcf-span-1",
+          "page": 2,
+          "line_start": 32,
+          "line_end": 32,
+          "kind": "forwarding_wrapper",
+          "text_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+        },
+        {
+          "id": "638384e369ad27256fcf-span-2",
+          "page": 3,
+          "line_start": 1,
+          "line_end": 3,
+          "kind": "authored_text_candidate",
+          "text_sha256": "984f06dc1a777873a4813fc8e828c670059030b77f541f2ccc7b88beccb5f1d1"
+        },
+        {
+          "id": "638384e369ad27256fcf-span-3",
+          "page": 3,
+          "line_start": 4,
+          "line_end": 21,
+          "kind": "inline_quote",
+          "text_sha256": "e13ab44f95876c8eed56814ffc96da59f64ffcf27bdf92f47293d9d76b9b179d"
+        },
+        {
+          "id": "638384e369ad27256fcf-span-4",
+          "page": 3,
+          "line_start": 22,
+          "line_end": 26,
+          "kind": "signature",
+          "text_sha256": "ffe0580fdae45885cae954247da2b9837f4280d4f76e1155bb9c51642ae61e6b"
+        },
+        {
+          "id": "638384e369ad27256fcf-span-5",
+          "page": 3,
+          "line_start": 27,
+          "line_end": 33,
+          "kind": "disclaimer",
+          "text_sha256": "65f515e71e7a7948aeb6f05d7919292f6ed96836b24be71db2afcfee9163bb5b"
+        },
+        {
+          "id": "638384e369ad27256fcf-span-6",
+          "page": 3,
+          "line_start": 34,
+          "line_end": 34,
+          "kind": "forwarding_wrapper",
+          "text_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+        }
+      ]
+    }
+  ]
+}

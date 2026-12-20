@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Three acquisition-flagged PDFs; three source first pages and three local OCR attempts; zero native replacements/literal transcriptions.",
+  "reviews": [
+    {
+      "file_id": "EFTA02730271",
+      "review_file": "ocr-review-EFTA02730271.json",
+      "review_sha256": "d39fb7529143093abc2a0373b67b7ab9db8409aa85e922a5d8907c16d02eac46"
+    },
+    {
+      "file_id": "EFTA02731630",
+      "review_file": "ocr-review-EFTA02731630.json",
+      "review_sha256": "41165de474396d73f3c2ae85d9b12d8b31a84e887a5de59a796b4265b49f65c2"
+    },
+    {
+      "file_id": "EFTA02731729",
+      "review_file": "ocr-review-EFTA02731729.json",
+      "review_sha256": "5cab88985b1aa73d467a2593ba9501b3f9dd61fa80d5475d3f9f603b4ab36e19"
+    }
+  ]
+}
