@@ -8,12 +8,12 @@
   "public_search_integration": true,
   "reviewed_candidates": 7,
   "lossless_body_partitions": 7,
-  "document_date_status": "unreviewed",
+  "document_date_status": "three_dated_two_uncertain",
   "remaining_review_items": [
-    "Primary dates unreviewed",
     "No unique-message or contact verification",
     "Indictment/transcript content review bounded",
     "Handwriting OCR inadequate; native text preserved",
-    "Calendar event and observation interval are distinct date roles"
+    "Calendar event and observation interval are distinct date roles",
+    "Observation note and calendar export primary dates remain uncertain"
   ]
 }
