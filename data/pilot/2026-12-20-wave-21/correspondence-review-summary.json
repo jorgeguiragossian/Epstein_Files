@@ -1,0 +1,20 @@
+{
+  "candidate_occurrences": 6,
+  "reviewed_candidates": 6,
+  "unreviewed_candidates": 0,
+  "body_partitions": 5,
+  "header_status_counts": {
+    "redacted_or_native_layout_errors": 6
+  },
+  "boundary_status_counts": {
+    "short_reply_body_omitted_by_parser": 1,
+    "scoped_lossless_partition": 4,
+    "automatic_absence_notice_candidate": 1
+  },
+  "unique_messages": null,
+  "contact_rankings_ready": false,
+  "public_site_integration": false,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "scope": "Six occurrences reviewed;five retained bodies losslessly partitioned. Short ok body omitted by parser documented without mutation;one automatic-absence candidate. Inline quotes/disclaimers/signatures preserved;no unique/contact/identity/travel/primary-date verification."
+}

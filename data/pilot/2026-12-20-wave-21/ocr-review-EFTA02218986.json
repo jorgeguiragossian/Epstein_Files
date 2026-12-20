@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02218986",
+  "dataset": 11,
+  "source_sha256": "53f31fc8c8131897496c0b629fd527cb52d2312f6f55cb13ee47fd620eb3f50c",
+  "native_extraction_sha256": "7f8348aa47a4160772d67f5fab3369bf2e5aff47de5f9ccc8b5efee228cbecf4",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison,no external service or complete transcript repair.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02218986-page-1-r0.png",
+      "image_sha256": "34fcd2f20371f719dfdc323dd54805cddba6efe6867f4a0a44fda9f7774cf6cb",
+      "result_path": "extractions/ocr-review/EFTA02218986-page-1-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "0402d6d440f7bfeab013b5c92261dd0d99a8e58dfc711d9325b2f94b6788d3ff",
+      "recognized_lines": 13,
+      "recognized_characters": 376,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "c8446e22fbf82737a0d8541885d5608e8b9f4522f29ed20dd8529106dd292d94",
+      "finding": "Local OCR improves return-date words but corrupts absence-interval text, drops redacted contact fields and reorders body fragments. No literal reading or native replacement accepted; absence/return and header dates need separate source-role review, not attendance or identity proof."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02218986-editorial-readings.json",
+    "sha256": "69abb872aa011985edb5c56078a8690d12aea42b5fd29a09e607921af57a7aa7"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Outer Sent omissions,recipient/signature/body displacement and redactions retained",
+    "No authenticated identities,contacts,bookings,payments,travel,meetings or absence/attendance",
+    "Primary/quoted/requested travel/absence/return/copyright dates require separate adjudication",
+    "Inline quotes remain within parser bodies;short two-character reply omitted by parser"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private;findings and source hashes only."
+}

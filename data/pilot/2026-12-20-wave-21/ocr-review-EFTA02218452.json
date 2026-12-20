@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA02218452",
+  "dataset": 11,
+  "source_sha256": "42c0cac275547174e564c236908cd7295d758fbf00f6a20559efa95709bf6ae0",
+  "native_extraction_sha256": "8186dd80c8aa12e24bde791683f131cb0755af32cc7bcd99b6ab2e70e116c195",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison,no external service or complete transcript repair.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA02218452-page-1-r0.png",
+      "image_sha256": "9dcee9092575a0a07ea2486ff3624b93253dc35529fbd6a428438011c8b1eb58",
+      "result_path": "extractions/ocr-review/EFTA02218452-page-1-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "de279991f2d6027ee9af06345b74fa9eaee058a0a121680426ef8b587752c9bc",
+      "recognized_lines": 27,
+      "recognized_characters": 667,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "ba13d88eb7873a220ae4ea46c2d2c1837e1b8459c3fb6974e3954312ff86758c",
+      "finding": "Local OCR splits/corrupts outer Sent date into fragments and damages Subject/quote-header text. Printed prose/signatures sometimes clearer but no complete authoritative header replacement or literal transcription accepted. Native requested/itinerary date differences retained; no booking/payment/travel verification."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA02218452-editorial-readings.json",
+    "sha256": "f4cfeb0b7d09aa58433f7aa70efe09ac8a84fb4c424fe900ea55ce761e92dd88"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Outer Sent omissions,recipient/signature/body displacement and redactions retained",
+    "No authenticated identities,contacts,bookings,payments,travel,meetings or absence/attendance",
+    "Primary/quoted/requested travel/absence/return/copyright dates require separate adjudication",
+    "Inline quotes remain within parser bodies;short two-character reply omitted by parser"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private;findings and source hashes only."
+}

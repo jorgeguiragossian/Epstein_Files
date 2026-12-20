@@ -1,0 +1,684 @@
+{
+  "schema_version": 1,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "method": "Same-assistant source/native review of all ten email PDF pages and complete detected bodies; four local OCR assessments. Not independent authentication.",
+  "scope": "Six occurrences reviewed;five retained bodies losslessly partitioned. Short ok body omitted by parser documented without mutation;one automatic-absence candidate. Inline quotes/disclaimers/signatures preserved;no unique/contact/identity/travel/primary-date verification.",
+  "reviews": [
+    {
+      "file_id": "EFTA02218281",
+      "source_sha256": "a9a9d832c3d4f4d5b28c1cf27fa6688d6b55857aae2a815cb91a0f592736afeb",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "d29784349deb2163e67264399e1cceb3ac0491fa071e4442ef15d125b15077e1",
+      "record_id": "098625dd7756a79ff701",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and acquisition source renders; bounded local OCR supports four first-page layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "short_reply_body_omitted_by_parser",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Visible source/native line5 contains the short reply ok, but current parser drops that two-character body; no parsed-body text is fabricated or restored. Source page remains available. Quoted message/mobile signature/disclaimer are retained separately. Redacted participants remain unavailable; no identity/contact/travel verification. Disclaimer contact/delete instructions not executed.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "aab11757cc8f1e83f0a0312e2b2c57ffe391279bbda5ded507bcc75f43293638"
+        }
+      ],
+      "spans": []
+    },
+    {
+      "file_id": "EFTA02218281",
+      "source_sha256": "a9a9d832c3d4f4d5b28c1cf27fa6688d6b55857aae2a815cb91a0f592736afeb",
+      "source_page": 1,
+      "source_line": 6,
+      "visible_fingerprint": "f9855cdf8560247bc933ea9e93bfe5d6104d2ef0b2c92e3545e4d59864ee9c32",
+      "record_id": "2f6fb15bff41891a6614",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and acquisition source renders; bounded local OCR supports four first-page layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Visible source/native line5 contains the short reply ok, but current parser drops that two-character body; no parsed-body text is fabricated or restored. Source page remains available. Quoted message/mobile signature/disclaimer are retained separately. Redacted participants remain unavailable; no identity/contact/travel verification. Disclaimer contact/delete instructions not executed.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "d11a87741cefd6630021fbfedd486d27a68ae3abe3cda7106b79212e3657414f",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "aab11757cc8f1e83f0a0312e2b2c57ffe391279bbda5ded507bcc75f43293638"
+        }
+      ],
+      "spans": [
+        {
+          "id": "2f6fb15bff41891a6614-span-1",
+          "page": 1,
+          "line_start": 10,
+          "line_end": 11,
+          "kind": "authored_text_candidate",
+          "text_sha256": "fd515b4a40d82f4fc249a6119b04d9c844710fb9cadf88dc4244477dac84e0a6"
+        },
+        {
+          "id": "2f6fb15bff41891a6614-span-2",
+          "page": 1,
+          "line_start": 12,
+          "line_end": 12,
+          "kind": "signature",
+          "text_sha256": "5740eef812dd396c9ed1b6c5851fc8f25f16a810ac4c8311d4ec9c5015701bbe"
+        },
+        {
+          "id": "2f6fb15bff41891a6614-span-3",
+          "page": 1,
+          "line_start": 13,
+          "line_end": 27,
+          "kind": "disclaimer",
+          "text_sha256": "ea7e2fa4206bff4781b30a35e802a2f078101798e8cd5a6c5dd279f98d6d35dc"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02218452",
+      "source_sha256": "42c0cac275547174e564c236908cd7295d758fbf00f6a20559efa95709bf6ae0",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "e4a29709f421fbeec50ea35a70eb88928a84e28f00ba3492c17f9fc7a46fbd40",
+      "record_id": "b2019e4dcad610118e67",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and acquisition source renders; bounded local OCR supports four first-page layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Inline quote/header fragments, repeated signatures, itinerary/pricing text and disclaimer separated without inventing extra parser occurrences or repairing native dates. Detached rote/wrote fragments and signature continuation preserve reading-order uncertainty. Requested SaturdayAugust12 versus source13AUG itinerary remains literal. Fare, booking and on-its-way statements do not verify tickets, payment, travel or passenger identity; no redaction reconstruction or instructions executed.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "2030cbf783026e94c21902e5e2677c128075371a07e7a93dc01b82ed410a9223",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "ba13d88eb7873a220ae4ea46c2d2c1837e1b8459c3fb6974e3954312ff86758c"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "0f928dfd68b9a9cbf16338816e56accbee8b9b7114490364af82000255a67122"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "5436f09e1a1df8a1cdfd46c61b8af25de7629938e56873f7778a6c44ad622de2"
+        }
+      ],
+      "spans": [
+        {
+          "id": "b2019e4dcad610118e67-span-1",
+          "page": 1,
+          "line_start": 5,
+          "line_end": 5,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "9a3d2afa661da62d6f3de544b8f5d17361a9870cd6315a0f8e51753fffd94e7f"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-2",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 6,
+          "kind": "authored_text_candidate",
+          "text_sha256": "fc253f93c28530bb105ab91a46f9c26a7e5ca1e596f29a213665cce9c63f313e"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-3",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 10,
+          "kind": "signature",
+          "text_sha256": "93536aa8ab49fc7888dcbae7d65dbb8d18104d0c40168edd7b439b95500cb7dd"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-4",
+          "page": 1,
+          "line_start": 11,
+          "line_end": 11,
+          "kind": "inline_quote",
+          "text_sha256": "f852dcbb631f2ae0379acaecff43be608d898ede6fca1a709f2b50fba6feb138"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-5",
+          "page": 1,
+          "line_start": 12,
+          "line_end": 12,
+          "kind": "signature",
+          "text_sha256": "5740eef812dd396c9ed1b6c5851fc8f25f16a810ac4c8311d4ec9c5015701bbe"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-6",
+          "page": 1,
+          "line_start": 13,
+          "line_end": 13,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "daa20d1bf9c39f5e9a4280b51a540f78ccc0995a455f8b325635353d657db46c"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-7",
+          "page": 1,
+          "line_start": 14,
+          "line_end": 14,
+          "kind": "inline_quote",
+          "text_sha256": "28cdb7128a65fc607a707cd14311cb9a01e51dd107241c7786314563fbe9f565"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-8",
+          "page": 1,
+          "line_start": 15,
+          "line_end": 18,
+          "kind": "signature",
+          "text_sha256": "a9e5a0b1e42bd0da0cf0e27275d1353a52ecbf7c19e5bc0dbab787d181fa6b21"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-9",
+          "page": 1,
+          "line_start": 19,
+          "line_end": 19,
+          "kind": "inline_quote",
+          "text_sha256": "135172d0f814ea06a027ec6ef9ed94af66384207461cfbdbcbadcd74331f3665"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-10",
+          "page": 1,
+          "line_start": 20,
+          "line_end": 22,
+          "kind": "signature",
+          "text_sha256": "4df7572c21f5620ca43e30db8777ffd6508932e1710afa2829ecd26e7e94fca4"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-11",
+          "page": 1,
+          "line_start": 23,
+          "line_end": 23,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "d1213548120f5b8f8843b3a5d1199114802ab0fe71791c3bccc657d419054c21"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-12",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 1,
+          "kind": "signature",
+          "text_sha256": "90d5b44368dc512d4618579ce02f4329c5ac73dc98bfebd2ed73ba4441e47ccf"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-13",
+          "page": 2,
+          "line_start": 2,
+          "line_end": 4,
+          "kind": "inline_quote",
+          "text_sha256": "59ddc585aa40c27f3da40506de9da7ffb410a163baaf8498eed70ac34e0dbf27"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-14",
+          "page": 2,
+          "line_start": 5,
+          "line_end": 8,
+          "kind": "signature",
+          "text_sha256": "3c45a4f338940862c1e9264efde83758e402fb6cbcc933fb13b37d2780e8a413"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-15",
+          "page": 2,
+          "line_start": 9,
+          "line_end": 9,
+          "kind": "inline_quote",
+          "text_sha256": "01fc8696901883278ea643dcb6f36179aa3838bd6bb91dd918129c80092a9432"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-16",
+          "page": 2,
+          "line_start": 10,
+          "line_end": 10,
+          "kind": "signature",
+          "text_sha256": "5740eef812dd396c9ed1b6c5851fc8f25f16a810ac4c8311d4ec9c5015701bbe"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-17",
+          "page": 2,
+          "line_start": 11,
+          "line_end": 11,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "0374b8407cf07e63e710255138b56fc64d705a7a8d61f3965b8c55cccb805008"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-18",
+          "page": 2,
+          "line_start": 12,
+          "line_end": 12,
+          "kind": "inline_quote",
+          "text_sha256": "70aa715ca913ea129760c0f3b002ecd199ef44478842de68a39147b37b55cd10"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-19",
+          "page": 2,
+          "line_start": 13,
+          "line_end": 16,
+          "kind": "signature",
+          "text_sha256": "93536aa8ab49fc7888dcbae7d65dbb8d18104d0c40168edd7b439b95500cb7dd"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-20",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 17,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "222bb6226c7833a8a3369100e015eae23cd31db21a649d638107e87c430489c8"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-21",
+          "page": 2,
+          "line_start": 18,
+          "line_end": 21,
+          "kind": "inline_quote",
+          "text_sha256": "5342d027888d263db245e7d6f9a5e24ce074c9edfc835b1ef273c34fb1f08ede"
+        },
+        {
+          "id": "b2019e4dcad610118e67-span-22",
+          "page": 3,
+          "line_start": 1,
+          "line_end": 7,
+          "kind": "disclaimer",
+          "text_sha256": "d7a8899c17e91173f0728bc9695d40151faf5223db3d80b3640696c84beedbfe"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02218620",
+      "source_sha256": "c7aa9af51364985b67ee737f542064371df249bc3937643b4d704a943415e7c5",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "7f458dc824e59576b2e77c4211a5bc9b33433b59e3f75c0246a5107f7cf2675d",
+      "record_id": "86831016d19f03813102",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and acquisition source renders; bounded local OCR supports four first-page layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Inline On-date quote headers/prose, signatures and disclaimer retain their native page order, including a header ending page2 and body continuing page3. Outer Sent date/time remains omitted in native text. Done/issue/one-way/round-trip/fare language does not independently verify booking, payment, travel or identities. Quoted dates and requested SundayJuly9 are separate roles; no replacement, links/contacts or instructions acted upon.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "f2e0e5afc14dfc5bd0bb8bc05b7d05fee9a22c7fa3fd78a56a1a0053a4872fae",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "e1ef21aa3eea809aca380e7130f5bcf95da002b90a9ae6bc58746ac357c6de3a"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "b7d88e06db77d5fd4d91894829da8799fbf043200a248451319ded46b9241856"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "44c0a85faa552dddaffbf6efab724b5c83c37afb56d5ee88f177bee3b7c779b4"
+        }
+      ],
+      "spans": [
+        {
+          "id": "86831016d19f03813102-span-1",
+          "page": 1,
+          "line_start": 5,
+          "line_end": 5,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "9a3d2afa661da62d6f3de544b8f5d17361a9870cd6315a0f8e51753fffd94e7f"
+        },
+        {
+          "id": "86831016d19f03813102-span-2",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 6,
+          "kind": "authored_text_candidate",
+          "text_sha256": "ed251864987c367e9641fbdc89c1d83e9bf0fa2e3eecef8f301c79f619bfac81"
+        },
+        {
+          "id": "86831016d19f03813102-span-3",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 10,
+          "kind": "signature",
+          "text_sha256": "93536aa8ab49fc7888dcbae7d65dbb8d18104d0c40168edd7b439b95500cb7dd"
+        },
+        {
+          "id": "86831016d19f03813102-span-4",
+          "page": 1,
+          "line_start": 11,
+          "line_end": 11,
+          "kind": "inline_quote",
+          "text_sha256": "31ea08717c086431662e6c948c9cd512c8f17cd87dc572de9b2d10eaf46e4511"
+        },
+        {
+          "id": "86831016d19f03813102-span-5",
+          "page": 1,
+          "line_start": 12,
+          "line_end": 12,
+          "kind": "signature",
+          "text_sha256": "5740eef812dd396c9ed1b6c5851fc8f25f16a810ac4c8311d4ec9c5015701bbe"
+        },
+        {
+          "id": "86831016d19f03813102-span-6",
+          "page": 1,
+          "line_start": 13,
+          "line_end": 13,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "619f865d143a280e7bf8b1a8b4eac62eb50cc92096f93e9540947961014b9ca0"
+        },
+        {
+          "id": "86831016d19f03813102-span-7",
+          "page": 1,
+          "line_start": 14,
+          "line_end": 14,
+          "kind": "inline_quote",
+          "text_sha256": "bc8838a2887357dad131d0bdf667ce1b7ea31e41de948482fd59e84ae721f3f1"
+        },
+        {
+          "id": "86831016d19f03813102-span-8",
+          "page": 1,
+          "line_start": 15,
+          "line_end": 15,
+          "kind": "signature",
+          "text_sha256": "5740eef812dd396c9ed1b6c5851fc8f25f16a810ac4c8311d4ec9c5015701bbe"
+        },
+        {
+          "id": "86831016d19f03813102-span-9",
+          "page": 1,
+          "line_start": 16,
+          "line_end": 16,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "4c21eacf08c92368b5c08e572a9ea3f39c76b7da541e661ca1ecb6bb673b57df"
+        },
+        {
+          "id": "86831016d19f03813102-span-10",
+          "page": 1,
+          "line_start": 17,
+          "line_end": 17,
+          "kind": "inline_quote",
+          "text_sha256": "5ba569581fd417ed1330fd842fb8b1c9245e7240ee77e37a4a059c6c54924764"
+        },
+        {
+          "id": "86831016d19f03813102-span-11",
+          "page": 1,
+          "line_start": 18,
+          "line_end": 21,
+          "kind": "signature",
+          "text_sha256": "93536aa8ab49fc7888dcbae7d65dbb8d18104d0c40168edd7b439b95500cb7dd"
+        },
+        {
+          "id": "86831016d19f03813102-span-12",
+          "page": 1,
+          "line_start": 22,
+          "line_end": 22,
+          "kind": "inline_quote",
+          "text_sha256": "eff0ccce8751e4011c9b3bbce84eff39f7effd65bca01d4a727ebef19b93144b"
+        },
+        {
+          "id": "86831016d19f03813102-span-13",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 1,
+          "kind": "signature",
+          "text_sha256": "5740eef812dd396c9ed1b6c5851fc8f25f16a810ac4c8311d4ec9c5015701bbe"
+        },
+        {
+          "id": "86831016d19f03813102-span-14",
+          "page": 2,
+          "line_start": 2,
+          "line_end": 2,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "369d568295590b298f6b09209b9a81cd139b04da41db9e9504256e1a7c7d17ca"
+        },
+        {
+          "id": "86831016d19f03813102-span-15",
+          "page": 2,
+          "line_start": 3,
+          "line_end": 3,
+          "kind": "inline_quote",
+          "text_sha256": "dc51c84501a40552f882bd48bf9862e7041c4dc5bef515008dfb777cd4d6ce90"
+        },
+        {
+          "id": "86831016d19f03813102-span-16",
+          "page": 2,
+          "line_start": 4,
+          "line_end": 7,
+          "kind": "signature",
+          "text_sha256": "93536aa8ab49fc7888dcbae7d65dbb8d18104d0c40168edd7b439b95500cb7dd"
+        },
+        {
+          "id": "86831016d19f03813102-span-17",
+          "page": 2,
+          "line_start": 8,
+          "line_end": 8,
+          "kind": "inline_quote",
+          "text_sha256": "a69c0a7d9d694cd48fa433871fd9fb5e89ff7952e6caa135f277ae7d9f5d4afd"
+        },
+        {
+          "id": "86831016d19f03813102-span-18",
+          "page": 2,
+          "line_start": 9,
+          "line_end": 10,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "9da5f9ebdf1d66c7c7f1d6c91fd67ecf6c93dce7fcfac4a46438bb0a240c52ab"
+        },
+        {
+          "id": "86831016d19f03813102-span-19",
+          "page": 2,
+          "line_start": 11,
+          "line_end": 11,
+          "kind": "inline_quote",
+          "text_sha256": "b09efa09d65e10f5066ad7ec75ffcbb57a833339fca5bfded2f509555116f465"
+        },
+        {
+          "id": "86831016d19f03813102-span-20",
+          "page": 2,
+          "line_start": 12,
+          "line_end": 15,
+          "kind": "signature",
+          "text_sha256": "93536aa8ab49fc7888dcbae7d65dbb8d18104d0c40168edd7b439b95500cb7dd"
+        },
+        {
+          "id": "86831016d19f03813102-span-21",
+          "page": 2,
+          "line_start": 16,
+          "line_end": 16,
+          "kind": "inline_quote",
+          "text_sha256": "b1fc5239edf7f0c07a98583759fb37333de190cba324a5f1c157c5fc944b3135"
+        },
+        {
+          "id": "86831016d19f03813102-span-22",
+          "page": 2,
+          "line_start": 17,
+          "line_end": 18,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "f5116277a9cf52ea4e81ff39efe1a1dd75236c5e8042f3453df373c411425dd6"
+        },
+        {
+          "id": "86831016d19f03813102-span-23",
+          "page": 3,
+          "line_start": 1,
+          "line_end": 1,
+          "kind": "inline_quote",
+          "text_sha256": "00da70e07e79f356859aa547bf5310a881d1a11ed08520f496518dc522fd70d7"
+        },
+        {
+          "id": "86831016d19f03813102-span-24",
+          "page": 3,
+          "line_start": 2,
+          "line_end": 5,
+          "kind": "signature",
+          "text_sha256": "93536aa8ab49fc7888dcbae7d65dbb8d18104d0c40168edd7b439b95500cb7dd"
+        },
+        {
+          "id": "86831016d19f03813102-span-25",
+          "page": 3,
+          "line_start": 6,
+          "line_end": 8,
+          "kind": "inline_quote",
+          "text_sha256": "2c298243b57d43f60e4c91fe60370083685ca530eff23be8c5e5cc9031ce40c4"
+        },
+        {
+          "id": "86831016d19f03813102-span-26",
+          "page": 3,
+          "line_start": 9,
+          "line_end": 16,
+          "kind": "disclaimer",
+          "text_sha256": "fd4679ec114c5cb4129e82e1cbca2b7f75c424261abb70ef79639275694e3af1"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02218785",
+      "source_sha256": "39069d5bb48caf709a4519c4bdc9f4bded98d8b69c8686c207797448a704087a",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "4adb57a4840c971d6afd2f367f1aac58ba62e94ecb4f7b94277d93a71c185fe4",
+      "record_id": "68d89ae4777d9b774d07",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and acquisition source renders; bounded local OCR supports four first-page layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Current text, signature, inline quoted header/body, displaced nborough fragment and page-spanning disclaimer separated without recipient/signature repair. Proposed scheduling, on-the-line and meeting explanations remain source statements, not verified calls/meetings, relationships or contact counts. Redacted identities unavailable; disclaimer delete/contact instructions not executed.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "562b15b996a863ce52c4ed12578cd234279869a2ca604401ab129ec20d273cda",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "eff487f5dc5a8cf427f89fa61d5e03ff384c2e69698948237367deba20329566"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "ce902cb41a40f982726447cad824aa8d96f4ca020fac94a45750ce07ec306d82"
+        }
+      ],
+      "spans": [
+        {
+          "id": "68d89ae4777d9b774d07-span-1",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 10,
+          "kind": "authored_text_candidate",
+          "text_sha256": "f0f1f093721f54d5abacf4c25c70f3634dc953b5bebac33ae69c277d67c584df"
+        },
+        {
+          "id": "68d89ae4777d9b774d07-span-2",
+          "page": 1,
+          "line_start": 11,
+          "line_end": 11,
+          "kind": "signature",
+          "text_sha256": "6b6ccab5de41e23f79ed6406aa32e0bc39904311c7dd636c60e266c61edc098c"
+        },
+        {
+          "id": "68d89ae4777d9b774d07-span-3",
+          "page": 1,
+          "line_start": 12,
+          "line_end": 14,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "17ac82bc2f522ca2e139615540fe7739445b27ed8dbba24bdd6c2d5b56062efb"
+        },
+        {
+          "id": "68d89ae4777d9b774d07-span-4",
+          "page": 1,
+          "line_start": 15,
+          "line_end": 16,
+          "kind": "inline_quote",
+          "text_sha256": "c1e52a897ba0eaf85bdd3bc8f29528d15728e938a66972021bdf4c384b8a3e52"
+        },
+        {
+          "id": "68d89ae4777d9b774d07-span-5",
+          "page": 1,
+          "line_start": 17,
+          "line_end": 17,
+          "kind": "signature",
+          "text_sha256": "056bcd57c1311611a3ef6049308ed96617e05b86bd0f10ad06fe68ad765daa8d"
+        },
+        {
+          "id": "68d89ae4777d9b774d07-span-6",
+          "page": 1,
+          "line_start": 18,
+          "line_end": 21,
+          "kind": "disclaimer",
+          "text_sha256": "587b5f0f68e3583285c8f94b4917b3bc34316e01f37b018486936860c306b1c7"
+        },
+        {
+          "id": "68d89ae4777d9b774d07-span-7",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 4,
+          "kind": "disclaimer",
+          "text_sha256": "99847b9159447bd214eb3fe3a49cd549e6a25d82a35280c3de10d5e3488fea3d"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02218986",
+      "source_sha256": "53f31fc8c8131897496c0b629fd527cb52d2312f6f55cb13ee47fd620eb3f50c",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "c82f0d8d7619a2e6b6e544614b6a950101c8515d96a7f0eeff58b05d3355a1f2",
+      "record_id": "f8428912815112b06da3",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and acquisition source renders; bounded local OCR supports four first-page layout limitations",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "automatic_absence_notice_candidate",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Out-of-office/automatic-absence notice candidate; not verified personal exchange, actual absence, return/attendance or contacts. Subject continuation separated from damaged italic body and closing. Header day, stated absence interval, return day and subject year are different roles. No contact reconstruction or absence instructions acted upon.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "b6f05ede5ba7fda956f9b8b472a46fa803fb0beddc534a598717a34dd073a103",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "c8446e22fbf82737a0d8541885d5608e8b9f4522f29ed20dd8529106dd292d94"
+        }
+      ],
+      "spans": [
+        {
+          "id": "f8428912815112b06da3-span-1",
+          "page": 1,
+          "line_start": 5,
+          "line_end": 5,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "d3bbf1a7cbfd7e771b526fcbaf737a02b7b3888390a53f47c045b1459faed279"
+        },
+        {
+          "id": "f8428912815112b06da3-span-2",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 8,
+          "kind": "authored_text_candidate",
+          "text_sha256": "4e542c0fcb6d1859daccb802f5b0ed80e8c58ccf2ba12d0a8b761cc1aab9c17a"
+        },
+        {
+          "id": "f8428912815112b06da3-span-3",
+          "page": 1,
+          "line_start": 9,
+          "line_end": 9,
+          "kind": "signature",
+          "text_sha256": "64c156068fc120e7ba7317b4195b7d5e4a7788df4004fee3ca6cb4038cdc01a4"
+        }
+      ]
+    }
+  ]
+}
