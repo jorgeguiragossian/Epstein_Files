@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "PDFium source-render/native UTF-8 acquisition comparison covering all sixteen pages. Same-assistant quality triage, not independent authentication, full financial reconciliation, legal-status or transaction verification.",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "bytes": 1205563,
+  "pages": 16,
+  "low_text_pages": 1,
+  "visually_inspected_pages": 16,
+  "native_header_candidates": 0,
+  "parsed_email_occurrences": 0,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "unique_messages": null,
+  "ocr_performed": false,
+  "public_site_integrated": false,
+  "files": [
+    {
+      "file_id": "EFTA01262798",
+      "source_sha256": "06a91aba34305e4901f859a81bdf7c4c4d46d176ded434eb9fab6e2672c930dc",
+      "pages": 7,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "inspected_page_text_sha256": {
+        "1": "610df3f21cc8edabad8b5ae20d99ba9a9f8ff7c5c9aa1806e347ab30e8ae6d20",
+        "2": "db9b7e101d636ef50a199a90dfb892d449a8dfb7fa8df9fd5fd83bccd9354b91",
+        "3": "1afaf0b3bc7795ab2ecf9bdbd3e983d7f9eeb3f3129820eb1c140adfdd9b3f47",
+        "4": "128aa5b2880cc1e5caf025e5a607c1a7ebfb2d50f089c0bf45dae8bb9dde72c1",
+        "5": "77bf09dfa6a09da5ac1fd9bbaa2e91696c96f918fcf96b038a87e33e49de90be",
+        "6": "779c5216d872b603e73513bacbfdc8e5330db58349e6718907d52137bf61ec35",
+        "7": "17f9802a035f61376f7831f723c1ee78cc13cc1e25dee4d569387362bdeab51e"
+      },
+      "notes": "Seven-page application/order packet; all pages inspected for acquisition quality. Main printed text largely retained, but case/date stamps and signature-area names/reading order are omitted or corrupted. Focused OCR/layout assessment needed on application/order date/stamp pages, especially 4 and 7; no native correction accepted. Application day, order date/stamp, case label, form revision and requested authorization duration are different roles; all primary dates unreviewed. Source legal assertions and requested/printed authorizations do not verify current legal status, installation, collection, service or actual surveillance. Redacted telephone unavailable; no identities/signatures authenticated.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01280446",
+      "source_sha256": "b264fd9af440487a9cca5915764d615c2cf44f20f7e4c0202f89899988180964",
+      "pages": 2,
+      "low_text_pdf_pages": [
+        2
+      ],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "inspected_page_text_sha256": {
+        "1": "d717ca0ef4de4be02626390c1668a0e39eeac4de5eee4f215e6fd94099c6c157",
+        "2": "e3fbf552c2c00626195b3a3246f104a3bc269d2b1f8e3b541973ae41e86bd129"
+      },
+      "notes": "Two-page check front/reverse; all pages inspected. Handwritten date, payee and amount have severe native corruption; reverse is sideways, faint and low-text, not certified blank. Focused source-assisted OCR/orientation assessment needed on both pages; no date, amount, payee, signature, endorsement, deposit, settlement or completed transaction accepted. Printed check number is not a date. Redactions unavailable; no reconstruction or financial/account ownership inference.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01282041",
+      "source_sha256": "f176042bd7d63fb0448ed2c4a296589b20f21252ed7c269c0d04b90cac61d74a",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "373ff7a1d9a53d7f643898c7a2659a893083ea137013ca7c26484bb306e7d5e8"
+      },
+      "notes": "One-page Butterfly Trust Transactions table; all pages inspected. Native text corrupts report header/date, amounts, names and column/row relationships despite substantial character count. Focused OCR/layout assessment needed before date/table use. Report generation timestamp, effective dates, case/account identifiers and status labels have different roles. Verified is a source table label, not independent verification of payments, recipients, legal purpose, identities or completed transactions. No numeric aggregation or redaction inference.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01285834",
+      "source_sha256": "46b05416c401480708a5cfbc8933db38778b784765dbeb502a6f282e3c9723a6",
+      "pages": 3,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "inspected_page_text_sha256": {
+        "1": "a148d875761422d1cf3138bec8fd6ce85fdde30e4d6d9213e425d45b3ad927e1",
+        "2": "624bdd0ea5776093fde2ab7b0bd7d27ba81b506454c04c22f95460156a4d213d",
+        "3": "4df53da0f9fbfafc1a7b572973952de397bf82fbb0206e7c027187fca80e127d"
+      },
+      "notes": "Three-page bank statement; all pages inspected. Native reporting-period text, names, digits, amounts and column relationships are corrupted or flattened. Focused OCR/layout assessment needed on header/representative table pages. Statement interval, posting rows, balances, account labels, form/reference numbers and issue/assembly date are distinct; no primary day or reporting-period overlay accepted yet. No authenticated account ownership, identity, completed transfer or reconciliation. Printed contact/instruction text not acted upon; redacted fields unavailable.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01288145",
+      "source_sha256": "ec932ec94ef08381ea3858d161ab219371cc8ac371d9d59802912f4e12e0f453",
+      "pages": 3,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "inspected_page_text_sha256": {
+        "1": "68da1aaebf2269c976b760c20b85e0ce71ab94f96c00251018a40672db55fddf",
+        "2": "34dea7cb003fe4106b881ee55f09885ef91b217e8f8a281bbfaf6217cd227a8f",
+        "3": "3c49bdce2414256742d84c2eed09f28fc0d593fd9f11b79520a75e88aea0e19f"
+      },
+      "notes": "Three-page bank statement; all pages inspected. Native amounts, dates, names and debit/credit relationships are corrupted or flattened. Focused OCR/layout assessment needed on header/representative transaction pages. Statement interval, posting dates, balances, interest calculations and issue/assembly date are distinct; no primary day or reporting-period overlay accepted yet. No authenticated account ownership, identity, completed transfer, payment purpose or reconciliation. Printed contact/instruction text not acted upon; redacted fields unavailable.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    }
+  ]
+}
