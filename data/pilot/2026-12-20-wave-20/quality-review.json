@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "Bounded PDFium source-render/native UTF-8 acquisition comparison: sixteen of202pages, eight sampled pages of194-page directory/index plus all eight pages of other four PDFs. Same-assistant quality triage, not independent authentication, complete directory/content review, identity/relationship resolution or verification of allegations.",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "bytes": 5279793,
+  "pages": 202,
+  "low_text_pages": 7,
+  "visually_inspected_pages": 16,
+  "native_header_candidates": 11,
+  "parsed_email_occurrences": 11,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "unique_messages": null,
+  "ocr_performed": false,
+  "public_site_integrated": false,
+  "files": [
+    {
+      "file_id": "EFTA02730274",
+      "source_sha256": "049417dd878f5e0c680f12f5962635c42007474d89ff005df29fb8df22c19ed6",
+      "pages": 194,
+      "low_text_pdf_pages": [
+        96,
+        99,
+        103,
+        107,
+        111,
+        179,
+        182
+      ],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        48,
+        96,
+        97,
+        99,
+        145,
+        193,
+        194
+      ],
+      "inspected_page_text_sha256": {
+        "1": "e5519739e17508821e31820f03555112d7fc6a0c1f826b2560c7c23017ccf924",
+        "48": "fc17304dc107ea7895b01eb8719c6d3ed0fd3fe2836b196ab50452bfd934393d",
+        "96": "30d1338d347ea16b4512c7e34b3d50a0e1e3cacb3aa765bb44ec13ab568f7fe0",
+        "97": "a37dbf1dce5c36898eb585569b1ba2ca32ce836247ad80c71c4552c65557e3bd",
+        "99": "7cec5b5ffa18e7ac1d5c896bd3fb4b3872a2e249f0bae49b09634b01f5ef1b79",
+        "145": "639fc0fb6498e44d7e35ca4d4decac41d2e7c981c0a185595aa9cdebe2b55aa9",
+        "193": "c65e3bd89544b5f37b0775efb860d56b19b02684da6031a0a66f2d73500dcb49",
+        "194": "d2621804965fbb092ec97af69012bed415ceda6fe1a8d52a8d47ed9e227dd59d"
+      },
+      "notes": "194-page directory/index packet; only pages1,48,96,97,99,145,193,194 visually compared for acquisition quality. Native paths/names/identifiers and table associations have OCR-like damage; final columns are on separate pages. Seven low-text numeric-count pages; inspected96/99 contain sparse table values, not blank pages, while103/107/111/179/182 remain uninspected. Focused source-assisted table/header/layout OCR assessment needed on representative pages. Folder/path dates, case identifiers, count columns and packet issue/assembly date have different roles. Directory labels do not establish contents, media authenticity, identities, relationships, criminal conduct, complete inventories or reconciled totals. No referenced local/network path followed or external file acquired; redactions unavailable. Not all-page/cell-by-cell content review.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02731486",
+      "source_sha256": "efdae1f25ac075e041e7e33d94f5be4ddd32c4285a06859076680a2363bcf7e3",
+      "pages": 2,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 5,
+      "parsed_email_occurrences": 5,
+      "visually_inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "inspected_page_text_sha256": {
+        "1": "20935369acc6d0645079e4d55a9e175c21a296c6cb97bf22988310f81914186d",
+        "2": "7aeb8955d8993da3442f46eceb9a07cf0b80ff9557f7a9183ff0ca5d0d4fd09b"
+      },
+      "notes": "Two-page redacted email chain, both pages compared for acquisition quality; five detected occurrences. Native header values displace below labels and a quoted body continues onto page2; substantive prose largely retained. Correspondence/body boundaries and primary dates unreviewed. Allegations, investigative assessments and proposed scheduling remain attributed source statements, not established victim/participant identities, criminal conduct, legal outcomes, representation or completed meetings. No redaction reconstruction, contact proof or extra acquisition OCR indicated.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02731632",
+      "source_sha256": "1f3aa7ef13e2ef3e9372c2d3c291432ff6234e86cb0932f4791ebd7a4dc4f47c",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 2,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "942ad1b7d68b6ea2c45d8e882aafa8a04a874f622376069fe7b7c3405f601ac2"
+      },
+      "notes": "One-page redacted email chain; two detected occurrences. Outer weekday/month/date text and header alignment are damaged in native extraction despite substantial character count; organizational signature remains in body. Focused source-assisted header/date/layout OCR assessment needed. Outer/quoted dates and proposed chat timing differ. Redacted participants unavailable; no identity, completed meeting, legal-status or allegation finding. Correspondence boundaries and primary date unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02731732",
+      "source_sha256": "58a071829f892f659f4bb21450924b1dee0d3b8439249628e3082d71f5becaea",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 4,
+      "parsed_email_occurrences": 4,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "f663b8816cbf5bda3329463dbc6061830beaf6e02fb2be530d2f73e4349eb648"
+      },
+      "notes": "One-page redacted email chain; four detected occurrences. Native outer and quoted header dates have missing/damaged text; URL spelling and header/body reading order are imperfect. Focused source-assisted header/date/layout OCR assessment needed. Outer/quoted email days and linked document dates differ. Embedded Senate/SEC references were not followed or separately acquired/authenticated; no adopted third-party conclusions, completed meeting, identities or contact verification. Primary date and body boundaries unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02858491",
+      "source_sha256": "586e6e1399ea814963c466c1e50d3dc2549b1f43bb92ad16a6105c2dad39361f",
+      "pages": 4,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "inspected_page_text_sha256": {
+        "1": "c64127b91ea6069ef7c9c21523c8b5c08914bee6fb0f89c0134f3a8dbbe49b32",
+        "2": "69525f6b818fe97dc5df685051c287cd9fdc535ed6bd85c93e58d2e8b92336f2",
+        "3": "ee117926874458bf89400e049c7fbe622f49805185ce223e5ddf770595a58ad2",
+        "4": "dc3d32bedce33cb9ab48d8ecdce43d220fb7e678942d0d75561a43b069832358"
+      },
+      "notes": "Four-page FD-302 interview report, all pages compared for acquisition quality. Native text retains most prose/dates but misreads labels, punctuation and redaction placeholders. Entry, drafted, interview/investigation and narrated-event dates are separate; no primary date assigned. Statements about alleged abuse, threats and named people are attributed interview/source accounts, not independently verified events, accusations established as fact, identities or findings of criminal conduct. Redacted source/locations unavailable; no reconstruction. No extra acquisition OCR indicated for inspected substantive/date scope; no signature or report authenticity independently verified.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    }
+  ]
+}
