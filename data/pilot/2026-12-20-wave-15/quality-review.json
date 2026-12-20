@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "PDFium source-render/native UTF-8 comparison of all eleven source pages for acquisition quality and candidate triage. Same-assistant editorial scope, not independent authentication, complete message enumeration or verification of allegations.",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "bytes": 1133530,
+  "pages": 11,
+  "low_text_pages": 0,
+  "visually_inspected_pages": 11,
+  "native_header_candidates": 11,
+  "parsed_email_occurrences": 12,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "unique_messages": null,
+  "ocr_performed": false,
+  "public_site_integrated": false,
+  "files": [
+    {
+      "file_id": "EFTA02730271",
+      "source_sha256": "05c005b6bbb6f2549c908ba2433a4b15a51e60556dac7c533f34439cf5cdda00",
+      "pages": 3,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "inspected_page_text_sha256": {
+        "1": "733ce30ea418e007ba6d0ba31c9966961b8356acc2a09b767f7d9768e8b158c7",
+        "2": "188c85974d944dd45a66b220dd045aa1aa62672bf1ca6bed94aef4a2486d3b25",
+        "3": "7a66b8904d5dce3a8d9a5a063a0afd0798ebb9fd13fdb1abe2799819f6b9acc5"
+      },
+      "notes": "Three-page tactical intelligence report, all pages compared for acquisition quality. Native title/header/date recognition is damaged despite substantial text; focused header OCR assessment needed on page 1. Printed report date, template effective/approval dates, source collection/current-as-of dates and cited interview dates are distinct. Redacted identities, DOB, identifiers, addresses and contact fields remain unavailable. Statements and cited-source assessments are attributed report content, not independently verified findings or associations. Document handling markings are source content; no embedded instructions followed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02731484",
+      "source_sha256": "f062839a9b335e40381ed5dcbde65aff0b1bb0dd4a1832349c5d04c0b5138765",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 2,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "75d44af58f800e388c14264d0614c756716e8e2c3767be07adafe6f37217f3e9"
+      },
+      "notes": "One-page forwarded email with two detected occurrences; detached outer labels/values and minor native recognition errors, but visible date/subject text substantially retained. Separate current authored-text candidate, forwarded allegations, signature and disclaimer before analysis. Source statements and linked reporting do not independently establish wrongdoing, payments or completed contact. Links and embedded confidentiality instructions were not followed. Redacted participants remain unidentified; no primary date or uniqueness adjudicated.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02731630",
+      "source_sha256": "4d14bd281f701b50bdfeb7d70c82451f6d46870a1a293babc8c2ebae731dddf6",
+      "pages": 2,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 6,
+      "parsed_email_occurrences": 6,
+      "visually_inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "inspected_page_text_sha256": {
+        "1": "e61965c895248fbdedabf23ffc39ac794a8205c87db14c26c83a308731f7271a",
+        "2": "59db9a6ee513a9bfb6174a3f9abf6f8f061d34d483e3607f014990dcda9a6754"
+      },
+      "notes": "Two-page email chain, six detected occurrences. Outer date/time line is severely damaged; focused source-assisted header OCR assessment needed on page 1. A header at the end of page 1 has body continuation on page 2; signature/quoted-header boundaries require review. Referenced correspondence/exhibit is not separately acquired or verified by its mention. Dial-in and participant redactions remain unavailable. No unique-message, contact or primary-date promotion.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02731729",
+      "source_sha256": "3d8cc6cbd77c768be4a6c3d87b75b3a432d6ed8df487ab5ed396dd31825bbf16",
+      "pages": 3,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 3,
+      "parsed_email_occurrences": 4,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "inspected_page_text_sha256": {
+        "1": "fe3570780b07fd62908f4ce2abe5d08becc002646c31f5405786e0f32d5deb43",
+        "2": "aa9b1997c0789d2e76ff2e22f1e1391ba0f451e49e69e8f7322be45c1daadb3a",
+        "3": "91978b7af18a49c13bb094af743032a62bb4dd6b3894bdfc0bc79e7a51ae44ac"
+      },
+      "notes": "Three-page memo-to-file email and quoted chain, four parser occurrences versus three native header candidates. Outer Sent date/time is damaged; focused header OCR assessment needed on page 1. First quoted header crosses pages 1\u20132; last detected body continues on page 3 with an inline quote not separately enumerated. Allegations/proffer/call notes are attributed source statements, not verified findings. Preserve redacted victims/participants and uncertainty; no identity inference, uniqueness or primary-date adjudication.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02858495",
+      "source_sha256": "f2c4aac48f842b3c47a69468bd6c8fa011054892dc89c13cd207bd8c0ce52cb2",
+      "pages": 2,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "inspected_page_text_sha256": {
+        "1": "a52c11dd58eeb9341563dea21aeaa60564da15e1b5ccfc83a799f4024aff93aa",
+        "2": "5100303ee5eda8f81c0e16bed8cac426000b6d231e19dd42280469a77a6768ba"
+      },
+      "notes": "Two-page FD-302 interview report, all pages compared for acquisition quality. Native form labels, redacted placeholders and punctuation are imperfect but substantive text is present. Entry, drafted, interview and form-revision dates are separate roles; source historical titles are not current-office assertions. Interview allegations are attributed statements, not established facts or independent corroboration. Redacted source/agent/contact/identity fields remain unavailable; no primary date assigned. Source handling markings are retained as document content.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    }
+  ]
+}
