@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "observed_on": "2026-12-20",
+  "dataset": 10,
+  "scope": "Read-only normal-browser listing observations on zero-based pages61\u201370, following DOM Next links. No file GET/HEAD/download or ingestion; file availability/current total unverified. Frozen November catalog and prior dataset9pass preserved.",
+  "pages": [
+    {
+      "dataset": 10,
+      "page": 61,
+      "observed_at": "2026-12-20T23:23:26.554Z",
+      "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=61",
+      "snapshot": "data/catalog/2026-12-20-dataset-10-pages-61-70/browser-snapshots/dataset-10-page-61.dom.json",
+      "snapshot_sha256": "57beaad3cba455450bc1c2838ed839066f20dd84cd8352e22eb981d04074713a",
+      "file_count": 50,
+      "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=62",
+      "representation": "browser_link_dom_projection"
+    },
+    {
+      "dataset": 10,
+      "page": 62,
+      "observed_at": "2026-12-20T23:23:27.148Z",
+      "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=62",
+      "snapshot": "data/catalog/2026-12-20-dataset-10-pages-61-70/browser-snapshots/dataset-10-page-62.dom.json",
+      "snapshot_sha256": "b4cee0fef3e451330b52733c5609772099498c7488aa492f7f4ac0094829b216",
+      "file_count": 50,
+      "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=63",
+      "representation": "browser_link_dom_projection"
+    },
+    {
+      "dataset": 10,
+      "page": 63,
+      "observed_at": "2026-12-20T23:23:27.372Z",
+      "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=63",
+      "snapshot": "data/catalog/2026-12-20-dataset-10-pages-61-70/browser-snapshots/dataset-10-page-63.dom.json",
+      "snapshot_sha256": "7328f9d1f80aa49f4300f0327c12a067c63a368b3c0997a7c33cc73ce9d7b3ca",
+      "file_count": 50,
+      "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=64",
+      "representation": "browser_link_dom_projection"
+    },
+    {
+      "dataset": 10,
+      "page": 64,
+      "observed_at": "2026-12-20T23:23:27.611Z",
+      "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=64",
+      "snapshot": "data/catalog/2026-12-20-dataset-10-pages-61-70/browser-snapshots/dataset-10-page-64.dom.json",
+      "snapshot_sha256": "eaf31db1a46ca252b283ed5b9c99e42983ce9c68095c27f753be1baa8f1397d8",
+      "file_count": 50,
+      "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=65",
+      "representation": "browser_link_dom_projection"
+    },
+    {
+      "dataset": 10,
+      "page": 65,
+      "observed_at": "2026-12-20T23:23:27.883Z",
+      "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=65",
+      "snapshot": "data/catalog/2026-12-20-dataset-10-pages-61-70/browser-snapshots/dataset-10-page-65.dom.json",
+      "snapshot_sha256": "cd42eb5a48cf8a916ffd3dba0979067b06da9cf6936769842fd0a69809d126a0",
+      "file_count": 50,
+      "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=66",
+      "representation": "browser_link_dom_projection"
+    },
+    {
+      "dataset": 10,
+      "page": 66,
+      "observed_at": "2026-12-20T23:23:28.187Z",
+      "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=66",
+      "snapshot": "data/catalog/2026-12-20-dataset-10-pages-61-70/browser-snapshots/dataset-10-page-66.dom.json",
+      "snapshot_sha256": "ce114e209c5a401c18ce18e9bf3d2bd64531974e0eecacb7f6b6a0bc197f0029",
+      "file_count": 50,
+      "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=67",
+      "representation": "browser_link_dom_projection"
+    },
+    {
+      "dataset": 10,
+      "page": 67,
+      "observed_at": "2026-12-20T23:23:28.420Z",
+      "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=67",
+      "snapshot": "data/catalog/2026-12-20-dataset-10-pages-61-70/browser-snapshots/dataset-10-page-67.dom.json",
+      "snapshot_sha256": "ba28b1ec64976ca9e4c0f4e946aa4b82fb5fd99663d52f8b4248b5e0cc42ff20",
+      "file_count": 50,
+      "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=68",
+      "representation": "browser_link_dom_projection"
+    },
+    {
+      "dataset": 10,
+      "page": 68,
+      "observed_at": "2026-12-20T23:23:28.616Z",
+      "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=68",
+      "snapshot": "data/catalog/2026-12-20-dataset-10-pages-61-70/browser-snapshots/dataset-10-page-68.dom.json",
+      "snapshot_sha256": "717e96bd3e1cfe8f975c6df0113f9bdb55e9ecb5d77d5103a69aa414c0005c90",
+      "file_count": 50,
+      "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=69",
+      "representation": "browser_link_dom_projection"
+    },
+    {
+      "dataset": 10,
+      "page": 69,
+      "observed_at": "2026-12-20T23:23:28.889Z",
+      "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=69",
+      "snapshot": "data/catalog/2026-12-20-dataset-10-pages-61-70/browser-snapshots/dataset-10-page-69.dom.json",
+      "snapshot_sha256": "6520cdf10a71518c90becbdc6eb2cf4861a758d591362b0891d66908c723eaa0",
+      "file_count": 50,
+      "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=70",
+      "representation": "browser_link_dom_projection"
+    },
+    {
+      "dataset": 10,
+      "page": 70,
+      "observed_at": "2026-12-20T23:23:29.174Z",
+      "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=70",
+      "snapshot": "data/catalog/2026-12-20-dataset-10-pages-61-70/browser-snapshots/dataset-10-page-70.dom.json",
+      "snapshot_sha256": "d74ad5e7eb5001e7f26db6aba05965a18c52885802b7eaae6986c7a7013985ec",
+      "file_count": 50,
+      "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=71",
+      "representation": "browser_link_dom_projection"
+    }
+  ],
+  "observed_pages": 10,
+  "observed_url_pairs": 500,
+  "extensions": {
+    ".pdf": 500
+  },
+  "new_vs_historical_url_pairs": 500,
+  "already_historical_url_pairs": 0,
+  "already_published_url_pairs": 0,
+  "next_unobserved_listing_page": 71,
+  "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=71",
+  "historical_catalog_sha256": "d87502768f24036dc00053b0d1653720117fe39661308f26f7c180cc44940042",
+  "historical_provenance_sha256": "00890ac29b383ea569a13f4c84cd0f641c121b6f7fefe43158e45949b606be7d",
+  "files_csv_sha256": "10d231f8d3c709bc1e7dd6e982ff972da03a62722732bc82bc6fdbcea6995f52",
+  "public_bundle_sha256": "e2dbfb974482fbde5d53aeceae0d2640e3de6fd347f524a6cae1d62d4604444e",
+  "prior_passes": [
+    {
+      "path": "data/catalog/2026-12-20-dataset-9-pages-61-70/catalog-pass.json",
+      "sha256": "5789abb959c1188f006ceba01e7e7c41560ee13d13a5de42dc0be356d50f4194",
+      "files_csv_sha256": "96924e7df99f785223ac7ea42b95d5a4508bc396ced3e25d097f15602b8ea7fc"
+    }
+  ],
+  "current_release_total": null,
+  "union_with_historical_and_prior_passes": {
+    "observed_url_pairs": 25447,
+    "observed_pdf_url_pairs": 24979,
+    "other_format_url_pairs": 468,
+    "remaining_pdf_url_pairs": 24729
+  },
+  "limits": "Ten-page cap reached; page71 link observed but not visited. Historical0\u201360 observations not refreshed. Dataset9next71;dataset11next61. Not current full-release or unique-content coverage."
+}

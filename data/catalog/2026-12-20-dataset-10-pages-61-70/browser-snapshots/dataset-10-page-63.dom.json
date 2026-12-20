@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "dataset": 10,
+  "listing_page": 63,
+  "source_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=63",
+  "title": "Department of Justice | Data Set 10 Files | United States Department of Justice",
+  "observed_at": "2026-12-20T23:23:27.372Z",
+  "representation": "browser_link_dom_projection",
+  "method": "Read-only browser DOM projection of file-link href/label pairs and visible Next-page href; not raw HTML or HTTP response. Exact serialized names/hrefs checked against retained browser observations for all ten pages.",
+  "file_links": [
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01289887.pdf",
+      "label": "EFTA01289887.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290001.pdf",
+      "label": "EFTA01290001.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290105.pdf",
+      "label": "EFTA01290105.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290128.pdf",
+      "label": "EFTA01290128.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290231.pdf",
+      "label": "EFTA01290231.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290318.pdf",
+      "label": "EFTA01290318.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290414.pdf",
+      "label": "EFTA01290414.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290514.pdf",
+      "label": "EFTA01290514.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290526.pdf",
+      "label": "EFTA01290526.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290563.pdf",
+      "label": "EFTA01290563.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290724.pdf",
+      "label": "EFTA01290724.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290854.pdf",
+      "label": "EFTA01290854.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290974.pdf",
+      "label": "EFTA01290974.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01290990.pdf",
+      "label": "EFTA01290990.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291029.pdf",
+      "label": "EFTA01291029.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291114.pdf",
+      "label": "EFTA01291114.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291178.pdf",
+      "label": "EFTA01291178.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291276.pdf",
+      "label": "EFTA01291276.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291367.pdf",
+      "label": "EFTA01291367.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291383.pdf",
+      "label": "EFTA01291383.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291389.pdf",
+      "label": "EFTA01291389.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291467.pdf",
+      "label": "EFTA01291467.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291543.pdf",
+      "label": "EFTA01291543.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291620.pdf",
+      "label": "EFTA01291620.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291697.pdf",
+      "label": "EFTA01291697.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291791.pdf",
+      "label": "EFTA01291791.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291885.pdf",
+      "label": "EFTA01291885.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291899.pdf",
+      "label": "EFTA01291899.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291918.pdf",
+      "label": "EFTA01291918.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291931.pdf",
+      "label": "EFTA01291931.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291936.pdf",
+      "label": "EFTA01291936.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291941.pdf",
+      "label": "EFTA01291941.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291946.pdf",
+      "label": "EFTA01291946.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291952.pdf",
+      "label": "EFTA01291952.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291958.pdf",
+      "label": "EFTA01291958.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291963.pdf",
+      "label": "EFTA01291963.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291968.pdf",
+      "label": "EFTA01291968.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291973.pdf",
+      "label": "EFTA01291973.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291978.pdf",
+      "label": "EFTA01291978.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292038.pdf",
+      "label": "EFTA01292038.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292098.pdf",
+      "label": "EFTA01292098.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292100.pdf",
+      "label": "EFTA01292100.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292160.pdf",
+      "label": "EFTA01292160.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292220.pdf",
+      "label": "EFTA01292220.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292282.pdf",
+      "label": "EFTA01292282.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292352.pdf",
+      "label": "EFTA01292352.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292412.pdf",
+      "label": "EFTA01292412.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292472.pdf",
+      "label": "EFTA01292472.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292532.pdf",
+      "label": "EFTA01292532.pdf"
+    },
+    {
+      "href": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01292598.pdf",
+      "label": "EFTA01292598.pdf"
+    }
+  ],
+  "next_page_url": "https://www.justice.gov/epstein/doj-disclosures/data-set-10-files?page=64",
+  "http_status": null
+}
