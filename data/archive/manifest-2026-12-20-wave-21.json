@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "bucket": "epstein-files-archive",
+  "batch": "2026-12-20-wave-21",
+  "source_revision": "0088f0c5ebcbe3635ef9582dae1f7037c6e6b358",
+  "scope": "Every current file in the selected batch (or all data/pilot if no batch), including PDFs, native/OCR evidence and metadata. Excludes Downloads, temporary QA sheets, software dependencies, credentials and Git internals.",
+  "files": [
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/cache/ds11-EFTA02218281.pdf",
+      "bytes": 72963,
+      "sha256": "a9a9d832c3d4f4d5b28c1cf27fa6688d6b55857aae2a815cb91a0f592736afeb",
+      "object_key": "evidence/sha256/a9a9d832c3d4f4d5b28c1cf27fa6688d6b55857aae2a815cb91a0f592736afeb"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/cache/ds11-EFTA02218452.pdf",
+      "bytes": 133538,
+      "sha256": "42c0cac275547174e564c236908cd7295d758fbf00f6a20559efa95709bf6ae0",
+      "object_key": "evidence/sha256/42c0cac275547174e564c236908cd7295d758fbf00f6a20559efa95709bf6ae0"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/cache/ds11-EFTA02218620.pdf",
+      "bytes": 148668,
+      "sha256": "c7aa9af51364985b67ee737f542064371df249bc3937643b4d704a943415e7c5",
+      "object_key": "evidence/sha256/c7aa9af51364985b67ee737f542064371df249bc3937643b4d704a943415e7c5"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/cache/ds11-EFTA02218785.pdf",
+      "bytes": 70866,
+      "sha256": "39069d5bb48caf709a4519c4bdc9f4bded98d8b69c8686c207797448a704087a",
+      "object_key": "evidence/sha256/39069d5bb48caf709a4519c4bdc9f4bded98d8b69c8686c207797448a704087a"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/cache/ds11-EFTA02218986.pdf",
+      "bytes": 28353,
+      "sha256": "53f31fc8c8131897496c0b629fd527cb52d2312f6f55cb13ee47fd620eb3f50c",
+      "object_key": "evidence/sha256/53f31fc8c8131897496c0b629fd527cb52d2312f6f55cb13ee47fd620eb3f50c"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/downloads.json",
+      "bytes": 8240,
+      "sha256": "aff5f8b481d644112a54da1b1cacc55a3df6bf45baf651d068f3612fd8672ec1",
+      "object_key": "evidence/sha256/aff5f8b481d644112a54da1b1cacc55a3df6bf45baf651d068f3612fd8672ec1"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/extractions/ds11-EFTA02218281.json",
+      "bytes": 6372,
+      "sha256": "eccb2437fc4b7ce9a9ea208b5dd6f7a551a000b4c5c0edff526b40d390ff00c5",
+      "object_key": "evidence/sha256/eccb2437fc4b7ce9a9ea208b5dd6f7a551a000b4c5c0edff526b40d390ff00c5"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/extractions/ds11-EFTA02218452.json",
+      "bytes": 7557,
+      "sha256": "8186dd80c8aa12e24bde791683f131cb0755af32cc7bcd99b6ab2e70e116c195",
+      "object_key": "evidence/sha256/8186dd80c8aa12e24bde791683f131cb0755af32cc7bcd99b6ab2e70e116c195"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/extractions/ds11-EFTA02218620.json",
+      "bytes": 8969,
+      "sha256": "5c0dad6ab9995aff84cf83ac2c330c000db3e941ea27afcff7fb8764291502fa",
+      "object_key": "evidence/sha256/5c0dad6ab9995aff84cf83ac2c330c000db3e941ea27afcff7fb8764291502fa"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/extractions/ds11-EFTA02218785.json",
+      "bytes": 5713,
+      "sha256": "f60661f1c66b7e9d2180ed1843993833df980a1d93702ab787c896a70a8bbee6",
+      "object_key": "evidence/sha256/f60661f1c66b7e9d2180ed1843993833df980a1d93702ab787c896a70a8bbee6"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/extractions/ds11-EFTA02218986.json",
+      "bytes": 2692,
+      "sha256": "7f8348aa47a4160772d67f5fab3369bf2e5aff47de5f9ccc8b5efee228cbecf4",
+      "object_key": "evidence/sha256/7f8348aa47a4160772d67f5fab3369bf2e5aff47de5f9ccc8b5efee228cbecf4"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/extractions/native-email-candidates.json",
+      "bytes": 17588,
+      "sha256": "7efae31baec2534810cb322e577e59a7e71539769a908e46e511d1016b0cc346",
+      "object_key": "evidence/sha256/7efae31baec2534810cb322e577e59a7e71539769a908e46e511d1016b0cc346"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/metrics.csv",
+      "bytes": 1322,
+      "sha256": "2ff9fc0424757c6b28739fcf373d08d0dcfe4fa99331773d39acd5fa5823fd44",
+      "object_key": "evidence/sha256/2ff9fc0424757c6b28739fcf373d08d0dcfe4fa99331773d39acd5fa5823fd44"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/metrics.json",
+      "bytes": 9712,
+      "sha256": "f235bdaaf9b2434c6d1ab2326f3cf10671b55f71c684973ec0df389d5bf2f344",
+      "object_key": "evidence/sha256/f235bdaaf9b2434c6d1ab2326f3cf10671b55f71c684973ec0df389d5bf2f344"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/quality-review.json",
+      "bytes": 7301,
+      "sha256": "78e27e16b327be66f043bc48997bd38e7e4de3d646c793e508b233cf294cf7d1",
+      "object_key": "evidence/sha256/78e27e16b327be66f043bc48997bd38e7e4de3d646c793e508b233cf294cf7d1"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-wave-21/selection.json",
+      "bytes": 12470,
+      "sha256": "f9be1e19a2712b34bc7c1ac2f57dc7129e7c50bfc10fb3d2091cd6d2a18dc5ef",
+      "object_key": "evidence/sha256/f9be1e19a2712b34bc7c1ac2f57dc7129e7c50bfc10fb3d2091cd6d2a18dc5ef"
+    }
+  ],
+  "file_count": 16,
+  "total_bytes": 542324
+}

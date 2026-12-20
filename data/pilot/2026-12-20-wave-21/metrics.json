@@ -1,0 +1,315 @@
+{
+  "updated_at_utc": "2026-12-20T23:40:01.791909+00:00",
+  "method": "pypdf native text only; low-text threshold <80 substantive alphanumeric characters/page, excluding EFTA stamps. Dates and email blocks are unverified candidates, never established document dates or unique messages.",
+  "files": [
+    {
+      "dataset": 11,
+      "file_id": "EFTA02218281",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02218281.pdf",
+      "sha256": "a9a9d832c3d4f4d5b28c1cf27fa6688d6b55857aae2a815cb91a0f592736afeb",
+      "bytes": 72963,
+      "status": "extracted",
+      "pypdf_version": "6.21.4",
+      "page_count": 1,
+      "pages_processed": 1,
+      "characters": 1512,
+      "low_text_pages": 0,
+      "zero_text_pages": 0,
+      "pages_with_image_xobjects": 1,
+      "date_candidate_count": 2,
+      "date_candidates": [
+        {
+          "page": 1,
+          "line": 3,
+          "raw": "8/4/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 1,
+          "line": 7,
+          "raw": "August 04, 2017",
+          "role": "unclassified_mention",
+          "validated": false
+        }
+      ],
+      "email_header_candidate_count": 1,
+      "candidate_document_type": "email_headers_detected",
+      "document_date": null,
+      "document_date_status": "requires_context_review",
+      "ocr_performed": false,
+      "ocr_review_needed": false,
+      "unique_words": 116,
+      "word_tokens": 177,
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 1512,
+          "alphanumeric_characters": 1184,
+          "substantive_alphanumeric_characters": 1172,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        }
+      ],
+      "extraction_path": "extractions/ds11-EFTA02218281.json"
+    },
+    {
+      "dataset": 11,
+      "file_id": "EFTA02218452",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02218452.pdf",
+      "sha256": "42c0cac275547174e564c236908cd7295d758fbf00f6a20559efa95709bf6ae0",
+      "bytes": 133538,
+      "status": "extracted",
+      "pypdf_version": "6.21.4",
+      "page_count": 3,
+      "pages_processed": 3,
+      "characters": 2165,
+      "low_text_pages": 0,
+      "zero_text_pages": 0,
+      "pages_with_image_xobjects": 3,
+      "date_candidate_count": 2,
+      "date_candidates": [
+        {
+          "page": 1,
+          "line": 13,
+          "raw": "Aug 11, 2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 2,
+          "line": 11,
+          "raw": "Aug 11, 2017",
+          "role": "unclassified_mention",
+          "validated": false
+        }
+      ],
+      "email_header_candidate_count": 0,
+      "candidate_document_type": "unclassified",
+      "document_date": null,
+      "document_date_status": "requires_context_review",
+      "ocr_performed": false,
+      "ocr_review_needed": false,
+      "unique_words": 128,
+      "word_tokens": 248,
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 689,
+          "alphanumeric_characters": 525,
+          "substantive_alphanumeric_characters": 513,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 2,
+          "characters": 710,
+          "alphanumeric_characters": 533,
+          "substantive_alphanumeric_characters": 521,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 3,
+          "characters": 766,
+          "alphanumeric_characters": 629,
+          "substantive_alphanumeric_characters": 617,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        }
+      ],
+      "extraction_path": "extractions/ds11-EFTA02218452.json"
+    },
+    {
+      "dataset": 11,
+      "file_id": "EFTA02218620",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02218620.pdf",
+      "sha256": "c7aa9af51364985b67ee737f542064371df249bc3937643b4d704a943415e7c5",
+      "bytes": 148668,
+      "status": "extracted",
+      "pypdf_version": "6.21.4",
+      "page_count": 3,
+      "pages_processed": 3,
+      "characters": 2410,
+      "low_text_pages": 0,
+      "zero_text_pages": 0,
+      "pages_with_image_xobjects": 3,
+      "date_candidate_count": 5,
+      "date_candidates": [
+        {
+          "page": 1,
+          "line": 13,
+          "raw": "Jul 6, 2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 1,
+          "line": 16,
+          "raw": "Jul 6, 2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 2,
+          "line": 2,
+          "raw": "Jul 6, 2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 2,
+          "line": 9,
+          "raw": "Jul 6, 2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 2,
+          "line": 17,
+          "raw": "Jul 6, 2017",
+          "role": "unclassified_mention",
+          "validated": false
+        }
+      ],
+      "email_header_candidate_count": 0,
+      "candidate_document_type": "unclassified",
+      "document_date": null,
+      "document_date_status": "requires_context_review",
+      "ocr_performed": false,
+      "ocr_review_needed": false,
+      "unique_words": 138,
+      "word_tokens": 275,
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 716,
+          "alphanumeric_characters": 535,
+          "substantive_alphanumeric_characters": 523,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 2,
+          "characters": 573,
+          "alphanumeric_characters": 424,
+          "substantive_alphanumeric_characters": 412,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 3,
+          "characters": 1121,
+          "alphanumeric_characters": 897,
+          "substantive_alphanumeric_characters": 885,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        }
+      ],
+      "extraction_path": "extractions/ds11-EFTA02218620.json"
+    },
+    {
+      "dataset": 11,
+      "file_id": "EFTA02218785",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02218785.pdf",
+      "sha256": "39069d5bb48caf709a4519c4bdc9f4bded98d8b69c8686c207797448a704087a",
+      "bytes": 70866,
+      "status": "extracted",
+      "pypdf_version": "6.21.4",
+      "page_count": 2,
+      "pages_processed": 2,
+      "characters": 1229,
+      "low_text_pages": 0,
+      "zero_text_pages": 0,
+      "pages_with_image_xobjects": 2,
+      "date_candidate_count": 2,
+      "date_candidates": [
+        {
+          "page": 1,
+          "line": 4,
+          "raw": "8/17/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 1,
+          "line": 12,
+          "raw": "Aug 17, 2017",
+          "role": "unclassified_mention",
+          "validated": false
+        }
+      ],
+      "email_header_candidate_count": 0,
+      "candidate_document_type": "unclassified",
+      "document_date": null,
+      "document_date_status": "requires_context_review",
+      "ocr_performed": false,
+      "ocr_review_needed": false,
+      "unique_words": 104,
+      "word_tokens": 144,
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 911,
+          "alphanumeric_characters": 711,
+          "substantive_alphanumeric_characters": 699,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 2,
+          "characters": 318,
+          "alphanumeric_characters": 260,
+          "substantive_alphanumeric_characters": 248,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        }
+      ],
+      "extraction_path": "extractions/ds11-EFTA02218785.json"
+    },
+    {
+      "dataset": 11,
+      "file_id": "EFTA02218986",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02218986.pdf",
+      "sha256": "53f31fc8c8131897496c0b629fd527cb52d2312f6f55cb13ee47fd620eb3f50c",
+      "bytes": 28353,
+      "status": "extracted",
+      "pypdf_version": "6.21.4",
+      "page_count": 1,
+      "pages_processed": 1,
+      "characters": 393,
+      "low_text_pages": 0,
+      "zero_text_pages": 0,
+      "pages_with_image_xobjects": 1,
+      "date_candidate_count": 1,
+      "date_candidates": [
+        {
+          "page": 1,
+          "line": 3,
+          "raw": "6/26/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        }
+      ],
+      "email_header_candidate_count": 0,
+      "candidate_document_type": "unclassified",
+      "document_date": null,
+      "document_date_status": "requires_context_review",
+      "ocr_performed": false,
+      "ocr_review_needed": false,
+      "unique_words": 32,
+      "word_tokens": 43,
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 393,
+          "alphanumeric_characters": 294,
+          "substantive_alphanumeric_characters": 282,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        }
+      ],
+      "extraction_path": "extractions/ds11-EFTA02218986.json"
+    }
+  ]
+}

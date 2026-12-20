@@ -1,0 +1,6 @@
+dataset,file_id,url,status,bytes,sha256,page_count,pages_processed,characters,low_text_pages,zero_text_pages,pages_with_image_xobjects,date_candidate_count,email_header_candidate_count,ocr_review_needed,candidate_document_type,word_tokens,unique_words
+11,EFTA02218281,https://www.justice.gov/epstein/files/DataSet%2011/EFTA02218281.pdf,extracted,72963,a9a9d832c3d4f4d5b28c1cf27fa6688d6b55857aae2a815cb91a0f592736afeb,1,1,1512,0,0,1,2,1,False,email_headers_detected,177,116
+11,EFTA02218452,https://www.justice.gov/epstein/files/DataSet%2011/EFTA02218452.pdf,extracted,133538,42c0cac275547174e564c236908cd7295d758fbf00f6a20559efa95709bf6ae0,3,3,2165,0,0,3,2,0,False,unclassified,248,128
+11,EFTA02218620,https://www.justice.gov/epstein/files/DataSet%2011/EFTA02218620.pdf,extracted,148668,c7aa9af51364985b67ee737f542064371df249bc3937643b4d704a943415e7c5,3,3,2410,0,0,3,5,0,False,unclassified,275,138
+11,EFTA02218785,https://www.justice.gov/epstein/files/DataSet%2011/EFTA02218785.pdf,extracted,70866,39069d5bb48caf709a4519c4bdc9f4bded98d8b69c8686c207797448a704087a,2,2,1229,0,0,2,2,0,False,unclassified,144,104
+11,EFTA02218986,https://www.justice.gov/epstein/files/DataSet%2011/EFTA02218986.pdf,extracted,28353,53f31fc8c8131897496c0b629fd527cb52d2312f6f55cb13ee47fd620eb3f50c,1,1,393,0,0,1,1,0,False,unclassified,43,32

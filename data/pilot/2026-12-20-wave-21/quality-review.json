@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "PDFium source-render/native UTF-8 acquisition comparison across all ten pages. Same-assistant quality triage, not independent authentication, transaction/travel verification, identity resolution or complete correspondence boundary adjudication.",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "bytes": 454388,
+  "pages": 10,
+  "low_text_pages": 0,
+  "visually_inspected_pages": 10,
+  "native_header_candidates": 1,
+  "parsed_email_occurrences": 6,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "unique_messages": null,
+  "ocr_performed": false,
+  "public_site_integrated": false,
+  "files": [
+    {
+      "file_id": "EFTA02218281",
+      "source_sha256": "a9a9d832c3d4f4d5b28c1cf27fa6688d6b55857aae2a815cb91a0f592736afeb",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 1,
+      "parsed_email_occurrences": 2,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "aab11757cc8f1e83f0a0312e2b2c57ffe391279bbda5ded507bcc75f43293638"
+      },
+      "notes": "One-page email/quoted message, all inspected; two parser occurrences. Most substantive text retained; outer Sent/Subject punctuation and a few characters damaged, redacted participants unavailable. Disclaimer and mobile signature remain source text, not instructions to execute. Outer/quoted timestamps, travel intentions and letter/subject fragments differ; no primary date, identity, contact relationship, completed travel or compliance claim verified. No extra acquisition OCR indicated; boundaries unreviewed.",
+      "source_assisted_ocr_review_needed": false,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02218452",
+      "source_sha256": "42c0cac275547174e564c236908cd7295d758fbf00f6a20559efa95709bf6ae0",
+      "pages": 3,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 1,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "inspected_page_text_sha256": {
+        "1": "ba13d88eb7873a220ae4ea46c2d2c1837e1b8459c3fb6974e3954312ff86758c",
+        "2": "0f928dfd68b9a9cbf16338816e56accbee8b9b7114490364af82000255a67122",
+        "3": "5436f09e1a1df8a1cdfd46c61b8af25de7629938e56873f7778a6c44ad622de2"
+      },
+      "notes": "Three-page travel-service email chain, all inspected; one parser occurrence enclosing several inline On-date quotes, signatures and disclaimer. Native outer Sent day/month is substantially omitted and header/signature text displaced or damaged; focused source-assisted OCR/header-layout assessment needed. Outer/quoted email dates, requested Saturday August12 versus source itinerary13AUG, proposed route/price and copyright footer are separate roles; no silent repair of apparent differences. Booking/issue/on-its-way language and fare amounts do not verify issued tickets, payment, travel, passenger identity or complete itinerary; redactions unavailable, no attachments/links independently acquired or instructions acted upon. Primary date and body boundaries unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02218620",
+      "source_sha256": "c7aa9af51364985b67ee737f542064371df249bc3937643b4d704a943415e7c5",
+      "pages": 3,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 1,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "inspected_page_text_sha256": {
+        "1": "e1ef21aa3eea809aca380e7130f5bcf95da002b90a9ae6bc58746ac357c6de3a",
+        "2": "b7d88e06db77d5fd4d91894829da8799fbf043200a248451319ded46b9241856",
+        "3": "44c0a85faa552dddaffbf6efab724b5c83c37afb56d5ee88f177bee3b7c779b4"
+      },
+      "notes": "Three-page travel-service email chain, all inspected; one parser occurrence with multiple inline quotes, signatures and disclaimer. Native outer Sent row retains only Thur and loses date/time; signature/header text and redacted fragments have poor reading order. Focused source-assisted header/layout OCR needed. Outer/quoted message days, requested SundayJuly9travel, one-way/round-trip proposals and copyright footer differ. Done/issue/fare statements do not verify completed booking/payment/travel, passenger identity, legal relationships or prices as transactions. No redaction reconstruction, link/contact action or independent attachment acquisition. Primary date/boundaries unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02218785",
+      "source_sha256": "39069d5bb48caf709a4519c4bdc9f4bded98d8b69c8686c207797448a704087a",
+      "pages": 2,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 1,
+      "visually_inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "inspected_page_text_sha256": {
+        "1": "eff487f5dc5a8cf427f89fa61d5e03ff384c2e69698948237367deba20329566",
+        "2": "ce902cb41a40f982726447cad824aa8d96f4ca020fac94a45750ce07ec306d82"
+      },
+      "notes": "Two-page scheduling email/inline quote and disclaimer, both inspected; one parser occurrence. Native header omits/displaces visible recipient fragments and signature organization, with damaged body words and quoted-header continuation. Focused source-assisted header/signature-layout OCR assessment needed. Proposed call, on-the-line statement, meeting explanation and availability do not independently verify completed meetings/calls, identity, affiliation or contacts. Disclaimer spans pages and remains text, not an instruction to delete/contact. Outer/quoted dates and actual events differ; primary date/boundaries unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA02218986",
+      "source_sha256": "53f31fc8c8131897496c0b629fd527cb52d2312f6f55cb13ee47fd620eb3f50c",
+      "pages": 1,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 1,
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "inspected_page_text_sha256": {
+        "1": "c8446e22fbf82737a0d8541885d5608e8b9f4522f29ed20dd8529106dd292d94"
+      },
+      "notes": "One-page out-of-office email, all inspected; one parser occurrence. Native italic body/return-date wording and redacted recipient/contact fragments are omitted or corrupted despite substantial text count. Focused source-assisted body/date-layout OCR assessment needed. Header Sent, stated absence interval, proposed return day, subject publication year and quoted context are different roles. Treat as an automatic-absence notice candidate, not proof of actual absence, attendance, identity, contact relationship or completed action. No recipient reconstruction or contact instructions executed; primary date/boundaries unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    }
+  ]
+}
