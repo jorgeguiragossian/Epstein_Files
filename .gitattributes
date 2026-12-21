@@ -6,3 +6,4 @@ school-project/data/** -text -whitespace
 school-project/results/** -text -whitespace
 school-project/submission/*.pdf binary
 school-project/submission/*.zip binary
+school-project/submission/*.pptx binary

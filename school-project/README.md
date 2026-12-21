@@ -4,6 +4,8 @@ Research question: distinguish **correspondence, financial and legal opening pag
 
 Start with [submission/Final_Report.pdf](submission/Final_Report.pdf). The upload bundle is [submission/Epstein_NLP_Final_Project.zip](submission/Epstein_NLP_Final_Project.zip).
 
+The approved presentation is [submission/Epstein_Files_NLP_Presentation.pptx](submission/Epstein_Files_NLP_Presentation.pptx), exported from the final edited deck. It covers the viewer and the classification study and includes speaker notes and editable charts.
+
 ## Reproduce
 
 Use Python 3.12. The recorded run used Python 3.12.14 on Windows. From this directory:
