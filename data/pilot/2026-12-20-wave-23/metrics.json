@@ -1,0 +1,2376 @@
+{
+  "updated_at_utc": "2026-12-21T01:10:17.580928+00:00",
+  "method": "pypdf native text only; low-text threshold <80 substantive alphanumeric characters/page, excluding EFTA stamps. Dates and email blocks are unverified candidates, never established document dates or unique messages.",
+  "files": [
+    {
+      "dataset": 10,
+      "file_id": "EFTA01288154",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01288154.pdf",
+      "sha256": "9435a0a019a443015191883c5c1c281dcd63c988ed431ac920a15f82cdc0536d",
+      "bytes": 166615,
+      "status": "extracted",
+      "pypdf_version": "6.21.4",
+      "page_count": 3,
+      "pages_processed": 3,
+      "characters": 4701,
+      "low_text_pages": 0,
+      "zero_text_pages": 0,
+      "pages_with_image_xobjects": 3,
+      "date_candidate_count": 1,
+      "date_candidates": [
+        {
+          "page": 1,
+          "line": 32,
+          "raw": "December 1, 2018",
+          "role": "unclassified_mention",
+          "validated": false
+        }
+      ],
+      "email_header_candidate_count": 0,
+      "candidate_document_type": "unclassified",
+      "document_date": null,
+      "document_date_status": "requires_context_review",
+      "ocr_performed": false,
+      "ocr_review_needed": false,
+      "unique_words": 249,
+      "word_tokens": 531,
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 1312,
+          "alphanumeric_characters": 1016,
+          "substantive_alphanumeric_characters": 1004,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 2,
+          "characters": 1179,
+          "alphanumeric_characters": 940,
+          "substantive_alphanumeric_characters": 928,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 3,
+          "characters": 2210,
+          "alphanumeric_characters": 1746,
+          "substantive_alphanumeric_characters": 1734,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        }
+      ],
+      "extraction_path": "extractions/ds10-EFTA01288154.json"
+    },
+    {
+      "dataset": 10,
+      "file_id": "EFTA01291697",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01291697.pdf",
+      "sha256": "5ab7ed4b6ba9358048a050be6a1f1c768fb73f842ff5480d8451f2dfef32f0c8",
+      "bytes": 13141839,
+      "status": "extracted",
+      "pypdf_version": "6.21.4",
+      "page_count": 94,
+      "pages_processed": 94,
+      "characters": 312018,
+      "low_text_pages": 0,
+      "zero_text_pages": 0,
+      "pages_with_image_xobjects": 94,
+      "date_candidate_count": 93,
+      "date_candidates": [
+        {
+          "page": 1,
+          "line": 13,
+          "raw": "12/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 1,
+          "line": 13,
+          "raw": "12/31/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 4,
+          "line": 12,
+          "raw": "January 1, 2911",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 4,
+          "line": 13,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 4,
+          "line": 14,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 4,
+          "line": 23,
+          "raw": "January 31, 2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 13,
+          "line": 12,
+          "raw": "January 1, 2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 13,
+          "line": 13,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 13,
+          "line": 14,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 13,
+          "line": 17,
+          "raw": "January 31, 2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 13,
+          "line": 19,
+          "raw": "March 17, 2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 29,
+          "raw": "11/12/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 39,
+          "raw": "11/13/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 18,
+          "line": 13,
+          "raw": "10/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 18,
+          "line": 13,
+          "raw": "10/31/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 21,
+          "line": 7,
+          "raw": "10/28/13",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 21,
+          "line": 31,
+          "raw": "January 1, 2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 21,
+          "line": 32,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 21,
+          "line": 33,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 22,
+          "line": 11,
+          "raw": "10/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 26,
+          "line": 13,
+          "raw": "09/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 26,
+          "line": 13,
+          "raw": "09/30/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 28,
+          "line": 18,
+          "raw": "09/30/2115",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 29,
+          "line": 7,
+          "raw": "10/28/13",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 29,
+          "line": 30,
+          "raw": "January 1, 2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 29,
+          "line": 31,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 29,
+          "line": 32,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 29,
+          "line": 38,
+          "raw": "June 30, 2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 29,
+          "line": 40,
+          "raw": "July 31, 2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 30,
+          "line": 12,
+          "raw": "09/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 30,
+          "line": 14,
+          "raw": "June 30, 2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 31,
+          "line": 12,
+          "raw": "09/15/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 32,
+          "line": 6,
+          "raw": "09/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 35,
+          "line": 13,
+          "raw": "08/31/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 38,
+          "line": 30,
+          "raw": "January 1, 2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 38,
+          "line": 31,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 38,
+          "line": 32,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 39,
+          "line": 34,
+          "raw": "08/13/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 43,
+          "line": 13,
+          "raw": "07/31/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 44,
+          "line": 14,
+          "raw": "07/15/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 44,
+          "line": 16,
+          "raw": "07/16/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 45,
+          "line": 11,
+          "raw": "07/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 46,
+          "line": 12,
+          "raw": "January 1, 2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 46,
+          "line": 13,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 46,
+          "line": 14,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 47,
+          "line": 16,
+          "raw": "07/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 47,
+          "line": 33,
+          "raw": "07/08/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 51,
+          "line": 9,
+          "raw": "February 1, 2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 52,
+          "line": 23,
+          "raw": "08/30/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 53,
+          "line": 9,
+          "raw": "January 1, 2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 53,
+          "line": 10,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 53,
+          "line": 11,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 56,
+          "line": 12,
+          "raw": "06/30/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 60,
+          "line": 9,
+          "raw": "February 1, 2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 60,
+          "line": 21,
+          "raw": "05/18/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 61,
+          "line": 38,
+          "raw": "09/05/14",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 62,
+          "line": 9,
+          "raw": "January 1, 2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 62,
+          "line": 10,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 62,
+          "line": 11,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 65,
+          "line": 12,
+          "raw": "06/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 66,
+          "line": 13,
+          "raw": "04/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 66,
+          "line": 13,
+          "raw": "04/30/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 67,
+          "line": 9,
+          "raw": "February 1, 2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 69,
+          "line": 9,
+          "raw": "January 1, 2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 69,
+          "line": 10,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 69,
+          "line": 11,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 72,
+          "line": 12,
+          "raw": "04/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 72,
+          "line": 12,
+          "raw": "04/30/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 73,
+          "line": 11,
+          "raw": "03/31/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 75,
+          "line": 18,
+          "raw": "03/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 76,
+          "line": 4,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 76,
+          "line": 5,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 79,
+          "line": 14,
+          "raw": "03/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 79,
+          "line": 14,
+          "raw": "03/31/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 81,
+          "line": 13,
+          "raw": "02/28/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 82,
+          "line": 9,
+          "raw": "February 1, 2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 83,
+          "line": 36,
+          "raw": "02/27/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 84,
+          "line": 9,
+          "raw": "January 1, 2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 84,
+          "line": 10,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 84,
+          "line": 11,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 85,
+          "line": 20,
+          "raw": "02/12/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 85,
+          "line": 20,
+          "raw": "02/12/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 85,
+          "line": 28,
+          "raw": "02/13/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 85,
+          "line": 30,
+          "raw": "02/13/15",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 88,
+          "line": 13,
+          "raw": "01/31/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 89,
+          "line": 3,
+          "raw": "February 1, 2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 90,
+          "line": 32,
+          "raw": "01/31/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 90,
+          "line": 62,
+          "raw": "January 1, 2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 90,
+          "line": 63,
+          "raw": "January 1, 2012",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 90,
+          "line": 64,
+          "raw": "January 1, 2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 91,
+          "line": 13,
+          "raw": "March 16, 2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 92,
+          "line": 16,
+          "raw": "01/01/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 92,
+          "line": 35,
+          "raw": "01/15/15",
+          "role": "unclassified_mention",
+          "validated": false
+        }
+      ],
+      "email_header_candidate_count": 0,
+      "candidate_document_type": "unclassified",
+      "document_date": null,
+      "document_date_status": "requires_context_review",
+      "ocr_performed": false,
+      "ocr_review_needed": false,
+      "unique_words": 3075,
+      "word_tokens": 34515,
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 1742,
+          "alphanumeric_characters": 1312,
+          "substantive_alphanumeric_characters": 1300,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 2,
+          "characters": 1838,
+          "alphanumeric_characters": 1422,
+          "substantive_alphanumeric_characters": 1410,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 3,
+          "characters": 2195,
+          "alphanumeric_characters": 1642,
+          "substantive_alphanumeric_characters": 1630,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 4,
+          "characters": 3644,
+          "alphanumeric_characters": 2916,
+          "substantive_alphanumeric_characters": 2904,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 5,
+          "characters": 1889,
+          "alphanumeric_characters": 1391,
+          "substantive_alphanumeric_characters": 1379,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 6,
+          "characters": 4901,
+          "alphanumeric_characters": 3977,
+          "substantive_alphanumeric_characters": 3965,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 7,
+          "characters": 6139,
+          "alphanumeric_characters": 4969,
+          "substantive_alphanumeric_characters": 4957,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 8,
+          "characters": 1327,
+          "alphanumeric_characters": 1057,
+          "substantive_alphanumeric_characters": 1045,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 9,
+          "characters": 6974,
+          "alphanumeric_characters": 5629,
+          "substantive_alphanumeric_characters": 5617,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 10,
+          "characters": 1850,
+          "alphanumeric_characters": 1398,
+          "substantive_alphanumeric_characters": 1386,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 11,
+          "characters": 1913,
+          "alphanumeric_characters": 1488,
+          "substantive_alphanumeric_characters": 1476,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 12,
+          "characters": 2330,
+          "alphanumeric_characters": 1715,
+          "substantive_alphanumeric_characters": 1703,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 13,
+          "characters": 3575,
+          "alphanumeric_characters": 2874,
+          "substantive_alphanumeric_characters": 2862,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 14,
+          "characters": 2044,
+          "alphanumeric_characters": 1550,
+          "substantive_alphanumeric_characters": 1538,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 15,
+          "characters": 3633,
+          "alphanumeric_characters": 2937,
+          "substantive_alphanumeric_characters": 2925,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 16,
+          "characters": 6268,
+          "alphanumeric_characters": 5130,
+          "substantive_alphanumeric_characters": 5118,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 17,
+          "characters": 2654,
+          "alphanumeric_characters": 2092,
+          "substantive_alphanumeric_characters": 2080,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 18,
+          "characters": 1814,
+          "alphanumeric_characters": 1352,
+          "substantive_alphanumeric_characters": 1340,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 19,
+          "characters": 1608,
+          "alphanumeric_characters": 1248,
+          "substantive_alphanumeric_characters": 1236,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 20,
+          "characters": 2218,
+          "alphanumeric_characters": 1722,
+          "substantive_alphanumeric_characters": 1710,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 21,
+          "characters": 3599,
+          "alphanumeric_characters": 2820,
+          "substantive_alphanumeric_characters": 2808,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 22,
+          "characters": 2363,
+          "alphanumeric_characters": 1804,
+          "substantive_alphanumeric_characters": 1792,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 23,
+          "characters": 3662,
+          "alphanumeric_characters": 2954,
+          "substantive_alphanumeric_characters": 2942,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 24,
+          "characters": 6309,
+          "alphanumeric_characters": 5156,
+          "substantive_alphanumeric_characters": 5144,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 25,
+          "characters": 2599,
+          "alphanumeric_characters": 2079,
+          "substantive_alphanumeric_characters": 2067,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 26,
+          "characters": 1690,
+          "alphanumeric_characters": 1293,
+          "substantive_alphanumeric_characters": 1281,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 27,
+          "characters": 1546,
+          "alphanumeric_characters": 1212,
+          "substantive_alphanumeric_characters": 1200,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 28,
+          "characters": 2156,
+          "alphanumeric_characters": 1661,
+          "substantive_alphanumeric_characters": 1649,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 29,
+          "characters": 3794,
+          "alphanumeric_characters": 2961,
+          "substantive_alphanumeric_characters": 2949,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 30,
+          "characters": 2623,
+          "alphanumeric_characters": 1998,
+          "substantive_alphanumeric_characters": 1986,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 31,
+          "characters": 2060,
+          "alphanumeric_characters": 1661,
+          "substantive_alphanumeric_characters": 1649,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 32,
+          "characters": 6511,
+          "alphanumeric_characters": 5308,
+          "substantive_alphanumeric_characters": 5296,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 33,
+          "characters": 4434,
+          "alphanumeric_characters": 3575,
+          "substantive_alphanumeric_characters": 3563,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 34,
+          "characters": 6923,
+          "alphanumeric_characters": 5597,
+          "substantive_alphanumeric_characters": 5585,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 35,
+          "characters": 1799,
+          "alphanumeric_characters": 1372,
+          "substantive_alphanumeric_characters": 1360,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 36,
+          "characters": 1344,
+          "alphanumeric_characters": 1048,
+          "substantive_alphanumeric_characters": 1036,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 37,
+          "characters": 2145,
+          "alphanumeric_characters": 1646,
+          "substantive_alphanumeric_characters": 1634,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 38,
+          "characters": 4098,
+          "alphanumeric_characters": 3233,
+          "substantive_alphanumeric_characters": 3221,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 39,
+          "characters": 2014,
+          "alphanumeric_characters": 1500,
+          "substantive_alphanumeric_characters": 1488,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 40,
+          "characters": 2348,
+          "alphanumeric_characters": 1879,
+          "substantive_alphanumeric_characters": 1867,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 41,
+          "characters": 6807,
+          "alphanumeric_characters": 5566,
+          "substantive_alphanumeric_characters": 5554,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 42,
+          "characters": 3691,
+          "alphanumeric_characters": 2974,
+          "substantive_alphanumeric_characters": 2962,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 43,
+          "characters": 1802,
+          "alphanumeric_characters": 1362,
+          "substantive_alphanumeric_characters": 1350,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 44,
+          "characters": 1870,
+          "alphanumeric_characters": 1466,
+          "substantive_alphanumeric_characters": 1454,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 45,
+          "characters": 2156,
+          "alphanumeric_characters": 1623,
+          "substantive_alphanumeric_characters": 1611,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 46,
+          "characters": 3626,
+          "alphanumeric_characters": 2844,
+          "substantive_alphanumeric_characters": 2832,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 47,
+          "characters": 1709,
+          "alphanumeric_characters": 1299,
+          "substantive_alphanumeric_characters": 1287,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 48,
+          "characters": 5456,
+          "alphanumeric_characters": 4464,
+          "substantive_alphanumeric_characters": 4452,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 49,
+          "characters": 6409,
+          "alphanumeric_characters": 5184,
+          "substantive_alphanumeric_characters": 5172,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 50,
+          "characters": 1837,
+          "alphanumeric_characters": 1360,
+          "substantive_alphanumeric_characters": 1348,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 51,
+          "characters": 2498,
+          "alphanumeric_characters": 1969,
+          "substantive_alphanumeric_characters": 1957,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 52,
+          "characters": 2255,
+          "alphanumeric_characters": 1687,
+          "substantive_alphanumeric_characters": 1675,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 53,
+          "characters": 3761,
+          "alphanumeric_characters": 2979,
+          "substantive_alphanumeric_characters": 2967,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 54,
+          "characters": 1706,
+          "alphanumeric_characters": 1305,
+          "substantive_alphanumeric_characters": 1293,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 55,
+          "characters": 4725,
+          "alphanumeric_characters": 3833,
+          "substantive_alphanumeric_characters": 3821,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 56,
+          "characters": 6356,
+          "alphanumeric_characters": 5163,
+          "substantive_alphanumeric_characters": 5151,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 57,
+          "characters": 1323,
+          "alphanumeric_characters": 1046,
+          "substantive_alphanumeric_characters": 1034,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 58,
+          "characters": 7034,
+          "alphanumeric_characters": 5652,
+          "substantive_alphanumeric_characters": 5640,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 59,
+          "characters": 1763,
+          "alphanumeric_characters": 1341,
+          "substantive_alphanumeric_characters": 1329,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 60,
+          "characters": 2580,
+          "alphanumeric_characters": 2034,
+          "substantive_alphanumeric_characters": 2022,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 61,
+          "characters": 2317,
+          "alphanumeric_characters": 1691,
+          "substantive_alphanumeric_characters": 1679,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 62,
+          "characters": 3347,
+          "alphanumeric_characters": 2667,
+          "substantive_alphanumeric_characters": 2655,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 63,
+          "characters": 1520,
+          "alphanumeric_characters": 1190,
+          "substantive_alphanumeric_characters": 1178,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 64,
+          "characters": 5453,
+          "alphanumeric_characters": 4452,
+          "substantive_alphanumeric_characters": 4440,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 65,
+          "characters": 6434,
+          "alphanumeric_characters": 5185,
+          "substantive_alphanumeric_characters": 5173,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 66,
+          "characters": 1810,
+          "alphanumeric_characters": 1380,
+          "substantive_alphanumeric_characters": 1368,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 67,
+          "characters": 2439,
+          "alphanumeric_characters": 1951,
+          "substantive_alphanumeric_characters": 1939,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 68,
+          "characters": 2306,
+          "alphanumeric_characters": 1711,
+          "substantive_alphanumeric_characters": 1699,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 69,
+          "characters": 3346,
+          "alphanumeric_characters": 2652,
+          "substantive_alphanumeric_characters": 2640,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 70,
+          "characters": 1882,
+          "alphanumeric_characters": 1468,
+          "substantive_alphanumeric_characters": 1456,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 71,
+          "characters": 6822,
+          "alphanumeric_characters": 5611,
+          "substantive_alphanumeric_characters": 5599,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 72,
+          "characters": 4469,
+          "alphanumeric_characters": 3579,
+          "substantive_alphanumeric_characters": 3567,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 73,
+          "characters": 1700,
+          "alphanumeric_characters": 1305,
+          "substantive_alphanumeric_characters": 1293,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 74,
+          "characters": 1819,
+          "alphanumeric_characters": 1434,
+          "substantive_alphanumeric_characters": 1422,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 75,
+          "characters": 2831,
+          "alphanumeric_characters": 2179,
+          "substantive_alphanumeric_characters": 2167,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 76,
+          "characters": 2734,
+          "alphanumeric_characters": 2174,
+          "substantive_alphanumeric_characters": 2162,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 77,
+          "characters": 1876,
+          "alphanumeric_characters": 1483,
+          "substantive_alphanumeric_characters": 1471,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 78,
+          "characters": 7428,
+          "alphanumeric_characters": 6106,
+          "substantive_alphanumeric_characters": 6094,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 79,
+          "characters": 3602,
+          "alphanumeric_characters": 2865,
+          "substantive_alphanumeric_characters": 2853,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 80,
+          "characters": 6992,
+          "alphanumeric_characters": 5639,
+          "substantive_alphanumeric_characters": 5627,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 81,
+          "characters": 1752,
+          "alphanumeric_characters": 1311,
+          "substantive_alphanumeric_characters": 1299,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 82,
+          "characters": 2497,
+          "alphanumeric_characters": 1976,
+          "substantive_alphanumeric_characters": 1964,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 83,
+          "characters": 2262,
+          "alphanumeric_characters": 1705,
+          "substantive_alphanumeric_characters": 1693,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 84,
+          "characters": 3400,
+          "alphanumeric_characters": 2719,
+          "substantive_alphanumeric_characters": 2707,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 85,
+          "characters": 1579,
+          "alphanumeric_characters": 1225,
+          "substantive_alphanumeric_characters": 1213,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 86,
+          "characters": 5453,
+          "alphanumeric_characters": 4446,
+          "substantive_alphanumeric_characters": 4434,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 87,
+          "characters": 6461,
+          "alphanumeric_characters": 5210,
+          "substantive_alphanumeric_characters": 5198,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 88,
+          "characters": 1742,
+          "alphanumeric_characters": 1318,
+          "substantive_alphanumeric_characters": 1306,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 89,
+          "characters": 2317,
+          "alphanumeric_characters": 1831,
+          "substantive_alphanumeric_characters": 1819,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 90,
+          "characters": 3089,
+          "alphanumeric_characters": 2367,
+          "substantive_alphanumeric_characters": 2355,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 91,
+          "characters": 2871,
+          "alphanumeric_characters": 2242,
+          "substantive_alphanumeric_characters": 2230,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 92,
+          "characters": 1695,
+          "alphanumeric_characters": 1297,
+          "substantive_alphanumeric_characters": 1285,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 93,
+          "characters": 5442,
+          "alphanumeric_characters": 4461,
+          "substantive_alphanumeric_characters": 4449,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 94,
+          "characters": 6394,
+          "alphanumeric_characters": 5147,
+          "substantive_alphanumeric_characters": 5135,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        }
+      ],
+      "extraction_path": "extractions/ds10-EFTA01291697.json"
+    },
+    {
+      "dataset": 10,
+      "file_id": "EFTA01294998",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01294998.pdf",
+      "sha256": "404bd258ee54cff22e834239fa7d2ec1cc24d4c67baa39da2f284b028b2f5b31",
+      "bytes": 163422,
+      "status": "extracted",
+      "pypdf_version": "6.21.4",
+      "page_count": 2,
+      "pages_processed": 2,
+      "characters": 2657,
+      "low_text_pages": 0,
+      "zero_text_pages": 0,
+      "pages_with_image_xobjects": 2,
+      "date_candidate_count": 2,
+      "date_candidates": [
+        {
+          "page": 1,
+          "line": 22,
+          "raw": "02/11/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 2,
+          "line": 6,
+          "raw": "11/02/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        }
+      ],
+      "email_header_candidate_count": 0,
+      "candidate_document_type": "unclassified",
+      "document_date": null,
+      "document_date_status": "requires_context_review",
+      "ocr_performed": false,
+      "ocr_review_needed": false,
+      "unique_words": 158,
+      "word_tokens": 325,
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 2077,
+          "alphanumeric_characters": 1640,
+          "substantive_alphanumeric_characters": 1628,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 2,
+          "characters": 580,
+          "alphanumeric_characters": 451,
+          "substantive_alphanumeric_characters": 439,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        }
+      ],
+      "extraction_path": "extractions/ds10-EFTA01294998.json"
+    },
+    {
+      "dataset": 10,
+      "file_id": "EFTA01296188",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01296188.pdf",
+      "sha256": "a1d5734477de704ea4f144aa63bfe4bdf70b8151abc4132be43cc3ade26072c1",
+      "bytes": 1869851,
+      "status": "extracted",
+      "pypdf_version": "6.21.4",
+      "page_count": 32,
+      "pages_processed": 32,
+      "characters": 32303,
+      "low_text_pages": 0,
+      "zero_text_pages": 0,
+      "pages_with_image_xobjects": 32,
+      "date_candidate_count": 49,
+      "date_candidates": [
+        {
+          "page": 1,
+          "line": 32,
+          "raw": "06/16/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 2,
+          "line": 18,
+          "raw": "6/16/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 9,
+          "line": 32,
+          "raw": "06/19/2002",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 10,
+          "line": 6,
+          "raw": "09/15/2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 10,
+          "line": 28,
+          "raw": "07/16/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 11,
+          "line": 29,
+          "raw": "09/21/2011",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 11,
+          "line": 45,
+          "raw": "09/15/2000",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 12,
+          "line": 3,
+          "raw": "4/15/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 12,
+          "line": 4,
+          "raw": "4/15/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 12,
+          "line": 5,
+          "raw": "2/19/2019",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 12,
+          "line": 32,
+          "raw": "4/15/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 12,
+          "line": 33,
+          "raw": "4/15/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 13,
+          "line": 24,
+          "raw": "4/22/2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 13,
+          "line": 25,
+          "raw": "4/22/2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 13,
+          "line": 33,
+          "raw": "4/2/2013",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 13,
+          "line": 34,
+          "raw": "2/27/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 9,
+          "raw": "3/11/2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 10,
+          "raw": "1/20/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 25,
+          "raw": "8/20/2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 26,
+          "raw": "12/5/2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 41,
+          "raw": "7/14/2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 42,
+          "raw": "7/14/2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 15,
+          "line": 9,
+          "raw": "8/31/2009",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 15,
+          "line": 10,
+          "raw": "8/12/2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 15,
+          "line": 28,
+          "raw": "5/22/2013",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 15,
+          "line": 29,
+          "raw": "4/4/2014",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 15,
+          "line": 43,
+          "raw": "10/5/2013",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 15,
+          "line": 44,
+          "raw": "10/5/2013",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 18,
+          "line": 40,
+          "raw": "4/18/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 18,
+          "line": 41,
+          "raw": "6/15/2000",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 18,
+          "line": 48,
+          "raw": "4/18/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 18,
+          "line": 49,
+          "raw": "1/20/1993",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 18,
+          "line": 56,
+          "raw": "4/18/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 7,
+          "raw": "4/18/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 8,
+          "raw": "1/20/1993",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 16,
+          "raw": "4/18/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 17,
+          "raw": "5/2/2006",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 28,
+          "raw": "12/5/2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 29,
+          "raw": "4/27/2015",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 37,
+          "raw": "4/18/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 38,
+          "raw": "3/30/2006",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 46,
+          "raw": "4/18/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 47,
+          "raw": "5/31/2002",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 19,
+          "line": 56,
+          "raw": "1/13/2000",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 20,
+          "line": 7,
+          "raw": "4/18/2017",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 20,
+          "line": 8,
+          "raw": "8/25/1989",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 20,
+          "line": 19,
+          "raw": "12/5/2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 20,
+          "line": 31,
+          "raw": "12/5/2016",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 20,
+          "line": 32,
+          "raw": "9/25/2009",
+          "role": "unclassified_mention",
+          "validated": false
+        }
+      ],
+      "email_header_candidate_count": 0,
+      "candidate_document_type": "unclassified",
+      "document_date": null,
+      "document_date_status": "requires_context_review",
+      "ocr_performed": false,
+      "ocr_review_needed": false,
+      "unique_words": 522,
+      "word_tokens": 3482,
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 2089,
+          "alphanumeric_characters": 1644,
+          "substantive_alphanumeric_characters": 1632,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 2,
+          "characters": 688,
+          "alphanumeric_characters": 535,
+          "substantive_alphanumeric_characters": 523,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 3,
+          "characters": 507,
+          "alphanumeric_characters": 369,
+          "substantive_alphanumeric_characters": 357,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 4,
+          "characters": 401,
+          "alphanumeric_characters": 283,
+          "substantive_alphanumeric_characters": 271,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 5,
+          "characters": 964,
+          "alphanumeric_characters": 730,
+          "substantive_alphanumeric_characters": 718,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 6,
+          "characters": 907,
+          "alphanumeric_characters": 688,
+          "substantive_alphanumeric_characters": 676,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 7,
+          "characters": 1113,
+          "alphanumeric_characters": 840,
+          "substantive_alphanumeric_characters": 828,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 8,
+          "characters": 1126,
+          "alphanumeric_characters": 863,
+          "substantive_alphanumeric_characters": 851,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 9,
+          "characters": 1198,
+          "alphanumeric_characters": 926,
+          "substantive_alphanumeric_characters": 914,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 10,
+          "characters": 1023,
+          "alphanumeric_characters": 787,
+          "substantive_alphanumeric_characters": 775,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 11,
+          "characters": 1037,
+          "alphanumeric_characters": 790,
+          "substantive_alphanumeric_characters": 778,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 12,
+          "characters": 1153,
+          "alphanumeric_characters": 884,
+          "substantive_alphanumeric_characters": 872,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 13,
+          "characters": 1096,
+          "alphanumeric_characters": 837,
+          "substantive_alphanumeric_characters": 825,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 14,
+          "characters": 967,
+          "alphanumeric_characters": 719,
+          "substantive_alphanumeric_characters": 707,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 15,
+          "characters": 1097,
+          "alphanumeric_characters": 824,
+          "substantive_alphanumeric_characters": 812,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 16,
+          "characters": 467,
+          "alphanumeric_characters": 352,
+          "substantive_alphanumeric_characters": 340,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 17,
+          "characters": 182,
+          "alphanumeric_characters": 138,
+          "substantive_alphanumeric_characters": 126,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 18,
+          "characters": 889,
+          "alphanumeric_characters": 649,
+          "substantive_alphanumeric_characters": 637,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 19,
+          "characters": 1475,
+          "alphanumeric_characters": 1116,
+          "substantive_alphanumeric_characters": 1104,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 20,
+          "characters": 1037,
+          "alphanumeric_characters": 787,
+          "substantive_alphanumeric_characters": 775,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 21,
+          "characters": 191,
+          "alphanumeric_characters": 144,
+          "substantive_alphanumeric_characters": 132,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 22,
+          "characters": 192,
+          "alphanumeric_characters": 144,
+          "substantive_alphanumeric_characters": 132,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 23,
+          "characters": 390,
+          "alphanumeric_characters": 291,
+          "substantive_alphanumeric_characters": 279,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 24,
+          "characters": 1210,
+          "alphanumeric_characters": 885,
+          "substantive_alphanumeric_characters": 873,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 25,
+          "characters": 1244,
+          "alphanumeric_characters": 914,
+          "substantive_alphanumeric_characters": 902,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 26,
+          "characters": 1199,
+          "alphanumeric_characters": 884,
+          "substantive_alphanumeric_characters": 872,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 27,
+          "characters": 1415,
+          "alphanumeric_characters": 1034,
+          "substantive_alphanumeric_characters": 1022,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 28,
+          "characters": 1343,
+          "alphanumeric_characters": 973,
+          "substantive_alphanumeric_characters": 961,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 29,
+          "characters": 1404,
+          "alphanumeric_characters": 1026,
+          "substantive_alphanumeric_characters": 1014,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 30,
+          "characters": 1328,
+          "alphanumeric_characters": 1003,
+          "substantive_alphanumeric_characters": 991,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 31,
+          "characters": 1769,
+          "alphanumeric_characters": 1383,
+          "substantive_alphanumeric_characters": 1371,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 32,
+          "characters": 1202,
+          "alphanumeric_characters": 972,
+          "substantive_alphanumeric_characters": 960,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        }
+      ],
+      "extraction_path": "extractions/ds10-EFTA01296188.json"
+    },
+    {
+      "dataset": 10,
+      "file_id": "EFTA01297550",
+      "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01297550.pdf",
+      "sha256": "49b32af664837e76422bc5cdfc2a2b0c5b04aa2339632d485c453af65cc133ff",
+      "bytes": 758159,
+      "status": "extracted",
+      "pypdf_version": "6.21.4",
+      "page_count": 15,
+      "pages_processed": 15,
+      "characters": 11538,
+      "low_text_pages": 1,
+      "zero_text_pages": 0,
+      "pages_with_image_xobjects": 15,
+      "date_candidate_count": 6,
+      "date_candidates": [
+        {
+          "page": 1,
+          "line": 39,
+          "raw": "02/12/2018",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 2,
+          "line": 6,
+          "raw": "5/11/1960",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 2,
+          "line": 24,
+          "raw": "2/12/2018",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 10,
+          "raw": "January 3, 1950",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 11,
+          "raw": "February 23, 1950",
+          "role": "unclassified_mention",
+          "validated": false
+        },
+        {
+          "page": 14,
+          "line": 14,
+          "raw": "October 31, 1949",
+          "role": "unclassified_mention",
+          "validated": false
+        }
+      ],
+      "email_header_candidate_count": 0,
+      "candidate_document_type": "unclassified",
+      "document_date": null,
+      "document_date_status": "requires_context_review",
+      "ocr_performed": false,
+      "ocr_review_needed": true,
+      "unique_words": 499,
+      "word_tokens": 1257,
+      "page_metrics": [
+        {
+          "page": 1,
+          "characters": 2019,
+          "alphanumeric_characters": 1594,
+          "substantive_alphanumeric_characters": 1582,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 2,
+          "characters": 761,
+          "alphanumeric_characters": 591,
+          "substantive_alphanumeric_characters": 579,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 3,
+          "characters": 656,
+          "alphanumeric_characters": 500,
+          "substantive_alphanumeric_characters": 488,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 4,
+          "characters": 262,
+          "alphanumeric_characters": 192,
+          "substantive_alphanumeric_characters": 180,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 5,
+          "characters": 244,
+          "alphanumeric_characters": 189,
+          "substantive_alphanumeric_characters": 177,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 6,
+          "characters": 458,
+          "alphanumeric_characters": 354,
+          "substantive_alphanumeric_characters": 342,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 7,
+          "characters": 564,
+          "alphanumeric_characters": 433,
+          "substantive_alphanumeric_characters": 421,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 8,
+          "characters": 161,
+          "alphanumeric_characters": 120,
+          "substantive_alphanumeric_characters": 108,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 9,
+          "characters": 103,
+          "alphanumeric_characters": 81,
+          "substantive_alphanumeric_characters": 69,
+          "low_text_candidate": true,
+          "image_xobjects": 1
+        },
+        {
+          "page": 10,
+          "characters": 729,
+          "alphanumeric_characters": 547,
+          "substantive_alphanumeric_characters": 535,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 11,
+          "characters": 319,
+          "alphanumeric_characters": 241,
+          "substantive_alphanumeric_characters": 229,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 12,
+          "characters": 1318,
+          "alphanumeric_characters": 1007,
+          "substantive_alphanumeric_characters": 995,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 13,
+          "characters": 1170,
+          "alphanumeric_characters": 946,
+          "substantive_alphanumeric_characters": 934,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 14,
+          "characters": 2370,
+          "alphanumeric_characters": 1882,
+          "substantive_alphanumeric_characters": 1870,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        },
+        {
+          "page": 15,
+          "characters": 404,
+          "alphanumeric_characters": 309,
+          "substantive_alphanumeric_characters": 297,
+          "low_text_candidate": false,
+          "image_xobjects": 1
+        }
+      ],
+      "extraction_path": "extractions/ds10-EFTA01297550.json"
+    }
+  ]
+}

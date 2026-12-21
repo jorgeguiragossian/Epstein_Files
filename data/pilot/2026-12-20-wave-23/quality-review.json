@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "PDFium source-render/native UTF-8 acquisition comparison across a bounded24of146pages; remaining pages not visually reviewed. Same-assistant quality triage, not independent authentication, transaction/travel verification, identity resolution or complete correspondence boundary adjudication.",
+  "selected_files": 5,
+  "downloaded_files": 5,
+  "bytes": 16099886,
+  "pages": 146,
+  "low_text_pages": 1,
+  "visually_inspected_pages": 24,
+  "native_header_candidates": 0,
+  "parsed_email_occurrences": 0,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "unique_messages": null,
+  "ocr_performed": false,
+  "public_site_integrated": false,
+  "files": [
+    {
+      "file_id": "EFTA01288154",
+      "source_sha256": "9435a0a019a443015191883c5c1c281dcd63c988ed431ac920a15f82cdc0536d",
+      "pages": 3,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "inspected_page_text_sha256": {
+        "1": "8f4cb9b8a301a4b836981d7f60de19ab4958e852bc9a6c505d2bdea96414edc4",
+        "2": "befdd0997359f67ce3009a2caaf124dbc419c4491b30d9afd51c58d8a7cb8ee5",
+        "3": "c826530c7157ef4459c89156abb5e172f759d95cd7361dddb33f6bc29ba17ecf"
+      },
+      "notes": "Three-page bank statement, all inspected. Native extraction corrupts monetary punctuation/digits, row labels and debit/credit/balance alignment despite substantial text. Focused page1/2 financial-table OCR/layout assessment needed; no numeric fields, transactions or ownership verified. Statement interval, balance-as-of and transaction rows are separate from primary issue day; all date roles unreviewed. Error/contact instructions remain source text, not executed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01291697",
+      "source_sha256": "5ab7ed4b6ba9358048a050be6a1f1c768fb73f842ff5480d8451f2dfef32f0c8",
+      "pages": 94,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        9,
+        10,
+        35,
+        48,
+        59,
+        88,
+        94
+      ],
+      "inspected_page_text_sha256": {
+        "1": "99dd9127791fdfb9b9972b0dd1b4038656e4ad1dc4025baf45e268d9a6f792fe",
+        "9": "758a6cd4800eec79e5ee67c9508bc9ec7410ed3a65c584a936ea8844f9703006",
+        "10": "bc5b608c3cdb4059f1279fc954cdd86ac0137b9b45daaf2315e10e01146d1c34",
+        "35": "cea14a92f3c215a346871a7ea465f897334c7d45102c4a31288a16ae0a44676f",
+        "48": "dcbdd0d8e80b896fec7da3f9682d7fa442b0c32108e4e48b10c61b9ffe3380dc",
+        "59": "5e3b87aaf7aa404224f323ddf4ee2abc4e2a7589e831e5b808397f95ce739d21",
+        "88": "64372d6bf7c3ad20e1cbc4d90202166b6c8cbebc87356846ef3f23aa2018e739",
+        "94": "dfd82f062fee9f23e3712308ae5141f638994ab1da979b2d0c3fe72a00580548"
+      },
+      "notes": "94-page portfolio-statement compilation; only PDF pages1,9,10,35,48,59,88,94 visually inspected. Sampled covers show differing monthly2015statement periods, not one document issue day. Native numeric digits, currency signs, advisor headers and column/row alignment are corrupted. Focused page1/10 table/header OCR assessment needed; not full94page financial or component-boundary review. No balances, ownership, transfers or wrongdoing independently verified. Disclosures/contact/arbitration instructions not acted upon. Dates unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01294998",
+      "source_sha256": "404bd258ee54cff22e834239fa7d2ec1cc24d4c67baa39da2f284b028b2f5b31",
+      "pages": 2,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "inspected_page_text_sha256": {
+        "1": "58f4cbd674980c08cb4215387a591bc51523e7556d1386a1bf9df9f1f26ececb",
+        "2": "f9252dbf3cb6b0b7f441d7998316d66fb05de84bee92a94a4493b7f1233124f6"
+      },
+      "notes": "Two-page due-diligence research/checklist, both inspected. Native checkbox states and Search/Result/Comments columns are scrambled; table-state layout assessment on page1 needed. Cover date02/11/2015 and attached PCR11/02/2015 need separate date-role/format review without silent reconciliation. No-hit/no-information and reviewer comments are source claims, not exhaustive absence of records, compliance certification or verified identity. Links/search/escalation instructions not executed; primary date unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01296188",
+      "source_sha256": "a1d5734477de704ea4f144aa63bfe4bdf70b8151abc4132be43cc3ade26072c1",
+      "pages": 32,
+      "low_text_pdf_pages": [],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        17,
+        24,
+        32
+      ],
+      "inspected_page_text_sha256": {
+        "1": "aa45bd8a9f27a270679e799d90299d32d6ff06fa03fbe7d0d11512d7cea8cf3d",
+        "2": "94d94e79c673ce08884c75b33266977fce683cd4a452caf9a88629bc537d517f",
+        "3": "71432c8cee188201a265372ec6b6bedb7a69d8412ede18d2245cb4477ae49a8d",
+        "17": "1515009e627db334efaa355dfc04bdcaa2c8adc47b416f0a0523a3a52b1f8a52",
+        "24": "0c684203727a20ab184da405e0452ac2c2317124a338fe44057fb2b5d0b85849",
+        "32": "438a28846fd5609a480c8eabf804f2804e714443d8621c71db2574c898bcc4c5"
+      },
+      "notes": "32-page research/checklist/public-records compilation; only PDF pages1,2,3,17,24,32 visually inspected. Native cover Date field is omitted, checklist state mapping/reading order damaged, redacted report fragments retained. Focused page1 cover/layout OCR assessment needed. No-hit/HIT/database-match/associate/confidence labels are unverified source claims, not verified identity, criminality or relationships; report itself notes possible data errors. Sample includes heavily redacted page17, not blank. No redaction reconstruction, link/contact/instruction action or full32page content review. Cover/report/copyright/historical-record dates separate; primary date unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    },
+    {
+      "file_id": "EFTA01297550",
+      "source_sha256": "49b32af664837e76422bc5cdfc2a2b0c5b04aa2339632d485c453af65cc133ff",
+      "pages": 15,
+      "low_text_pdf_pages": [
+        9
+      ],
+      "native_header_candidates": 0,
+      "parsed_email_occurrences": 0,
+      "visually_inspected_pdf_pages": [
+        1,
+        2,
+        9,
+        14,
+        15
+      ],
+      "inspected_page_text_sha256": {
+        "1": "c7fc1fcb491643c9af6e245e9e3b1b2f4d72966be088e202dd69f70a00d218da",
+        "2": "48f95274908bde08b4411102f543dfda533d171a251a5e676bcb5c3bd0104a9c",
+        "9": "441d4465ba444b32c4044eeaca3c166ee5db0cdc34a1ce06d0867326bbac6ebe",
+        "14": "70c9155f69400515cf4359b8c4b3b84912333fde3454e092abf322d9eefa24c9",
+        "15": "9881ef32a5d7b26388eadb4800cfdce8da047fa3ce2f32b69609c754bcbebdff"
+      },
+      "notes": "15-page research/checklist and appended court-case extract; only PDF pages1,2,9,14,15 visually inspected. Native cover date/checkbox/comment rows are omitted or displaced; focused page1 cover/layout OCR assessment needed. Low-text page9 is visibly heavily redacted, not blank and not evidence of no underlying content. Last two pages are a1950court decision containing same-name search material, not a verified identity match with research subject or evidence of current criminality. Research date, birth fields, historical-case days and copyright differ. No exhaustive search/no-hit conclusions, redaction reconstruction or instructions executed; primary date unreviewed.",
+      "source_assisted_ocr_review_needed": true,
+      "date_review_status": "unreviewed"
+    }
+  ]
+}
