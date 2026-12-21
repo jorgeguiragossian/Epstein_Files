@@ -1,10 +1,10 @@
 # Classifying Opening-Page Genres in the Epstein Files
 
-Jorge Guiragossian | NLP Final Project | Submission draft
+Jorge Guiragossian | NLP Final Project | Syracuse University IST 664 | December 2026
 
 ## Abstract
 
-This exploratory study classifies the opening page of a source PDF as correspondence, legal, or financial. From a frozen 265-document pilot, 54 pages were selected purposively and visually reviewed with AI assistance; 53 usable text pages were retained. Seven engineered-feature classifiers and a training-majority baseline were evaluated on identical three-fold grouped splits. NLTK Naive Bayes with 500 cleaned unigrams achieved pooled macro-F1 of 0.560. A linear SVM using the combined feature set achieved 0.796 macro-F1 and 0.811 accuracy (43 of 53 pages correct). Larger vocabularies and combined features did not consistently help Naive Bayes. Small, uneven source-family groups and single-editor labels limit generalization; this is a reproducible pilot, not a validated classifier for the full release.
+This exploratory study classifies the opening page of a source PDF as correspondence, legal, or financial. From a frozen 265-document pilot, 54 pages were selected purposely and visually reviewed with AI assistance; 53 usable text pages were retained. Seven engineered-feature classifiers and a training-majority baseline were evaluated on identical three-fold grouped splits. NLTK Naive Bayes with 500 cleaned unigrams achieved pooled macro-F1 of 0.560. A linear SVM using the combined feature set achieved 0.796 macro-F1 and 0.811 accuracy (43 of 53 pages correct). Larger vocabularies and combined features did not consistently help Naive Bayes. Small, uneven source-family groups and single-editor labels limit generalization; this is a reproducible pilot, not a validated classifier for the full release.
 
 ## 1. Research question and project context
 
@@ -106,7 +106,7 @@ These explanations are qualitative observations from the source forms, not causa
 
 ## 8. Reliability, limitations and responsible scope
 
-The sample is small and purposively selected from an already nonrandom pilot. Only 53 opening pages and 25 groups are available, with just four financial groups. Large group sizes cause class-distribution shifts; a different source-family split could produce substantially different results. Readable opening pages are overrepresented, and excluded image/sparse pages are not modeled. Redaction, extraction errors, mixed packets, English-only tokenization and residual production cues further limit transfer.
+The sample is small and purposely selected from an already nonrandom pilot. Only 53 opening pages and 25 groups are available, with just four financial groups. Large group sizes cause class-distribution shifts; a different source-family split could produce substantially different results. Readable opening pages are overrepresented, and excluded image/sparse pages are not modeled. Redaction, extraction errors, mixed packets, English-only tokenization and residual production cues further limit transfer.
 
 Labels are single-editor AI-assisted decisions, not independently adjudicated ground truth. The source-image review improves traceability but does not remove annotation bias. The taxonomy mixes form and function for court submissions. The best observed configuration was identified using these same cross-validation results, so its score is not an unbiased final model-selection estimate. No population confidence intervals or statistical significance are claimed. The classifier does not detect allegations, identify victims, resolve names, establish guilt, or verify source assertions.
 
