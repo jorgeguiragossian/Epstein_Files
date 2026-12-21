@@ -32,7 +32,7 @@ Codex performed the source-image and extracted-text review and recorded editoria
 
 ## 4. Preparing the text and choosing useful clues
 
-First, NLTK split each page into words. We changed words to lowercase so that forms such as "Bank" and "bank" counted as the same word. We then compared versions with and without extra cleaning. Cleaning removed common words such as "the" and "and", along with selected document stamps, footers and web-address lines. The aim was to reduce distractions and help the programs focus on clues to document type; testing showed whether this actually helped.
+First, NLTK split each page into words. I changed words to lowercase so that forms such as "Bank" and "bank" counted as the same word. I then compared versions with and without extra cleaning. Cleaning removed common words such as "the" and "and", along with selected document stamps, footers and web-address lines. The aim was to reduce noise and help the algorithm focus on clues to document type; testing showed whether this actually helped.
 
 The first feature function, bag_of_words_features, recorded whether each of the 500 or 1,000 most common training words appeared on a page. Comparing these vocabulary sizes tested whether extra words helped or added noise. A second function, bigram_features, added 500 common word pairs to capture clues that single words might miss. In cleaned text, these pairs were formed after common words were removed. Each vocabulary was chosen using training pages only, so test pages could not influence what the program learned.
 
@@ -40,13 +40,21 @@ The custom structure_features function looked beyond word choice. It measured te
 
 Finally, combined_features brought the word, word-pair and structure clues together to test whether they worked better in combination. These feature functions were written explicitly rather than supplied by an automatic text-conversion tool. Separately stored document IDs, category labels and review notes were not used as clues. Names and some repeated wording remained in the page text and could still affect predictions.
 
-## 5. Experiments and evaluation protocol
+## 5. How the classification approaches were tested
 
-Configurations were specified before obtaining scores: raw 1,000-word Naive Bayes; cleaned 500-word and 1,000-word Naive Bayes; cleaned 1,000 words plus 500 bigrams; cleaned words plus structure; the full combined Naive Bayes model; and a combined-feature linear SVM. NLTK NaiveBayesClassifier uses its default ELE smoothing. The SVM uses LinearSVC(C=1.0, max_iter=20000, random_state=1729) and a manually constructed matrix whose columns are sorted feature-dictionary keys. Explicit False values represent absence for both learners.
+I compared two types of classifier: Naive Bayes (NB), which learns how strongly words and other clues are associated with each category, and a linear support vector machine (SVM), which learns boundaries between categories. I tested six NB versions and one SVM version. The settings were fixed before testing; the code records the exact values.
 
-StratifiedGroupKFold uses three folds, shuffle=True and seed 1729. All configurations reuse exactly those splits. Memberships are saved before fitting. Related indictments, court forms, statements, KYC forms and conservative email families stay together. Four high-overlap opening-page pairs flagged in the audit lie within the recorded groups. One example per PDF prevents page-level leakage; training-only vocabularies prevent test vocabulary leakage. Grouping reduces obvious dependence but cannot guarantee all shared source boilerplate is isolated.
+| Version | Clues used |
+| --- | --- |
+| NB raw 1000 words | 1,000 common words, without extra cleaning |
+| NB clean 500 words | 500 common words after cleaning |
+| NB clean 1000 words | 1,000 common words after cleaning |
+| NB words + bigrams | 1,000 cleaned words plus 500 word pairs |
+| NB words + structure | 1,000 cleaned words plus text-pattern clues |
+| NB combined | Cleaned words, word pairs and text-pattern clues |
+| SVM combined | The same combined clues used by NB combined |
 
-There are only four financial groups, including a nine-page statement family. The grouping constraint yields markedly uneven folds despite attempted stratification. The split was retained after seeing results, rather than trying seeds to improve scores. Every training and testing fold contains all three classes. C / F / L below means correspondence / financial / legal.
+All seven versions used the same three training/testing rounds. Each page was tested once using a classifier trained on the other pages. Closely related records, such as repeated bank-statement forms, stayed together so that the classifier could not learn from one copy and be tested on a similar one. This produced unequal round sizes: 31 training / 22 test pages, 33 / 20, and 42 / 11. Every round included all three categories. C / F / L below means correspondence / financial / legal.
 
 | Fold | Training C / F / L | Testing C / F / L | SVM macro-F1 |
 | --- | --- | --- | --- |
@@ -54,9 +62,11 @@ There are only four financial groups, including a nine-page statement family. Th
 | 2 | 18 / 5 / 10 | 3 / 9 / 8 | 0.734 |
 | 3 | 19 / 13 / 10 | 2 / 1 / 8 | 0.911 |
 
-Each page is predicted once out of fold. The main metric is macro-F1 computed from all 53 held-out predictions pooled together; it weights the three classes equally. Accuracy and support-weighted F1 are also reported. Precision = TP/(TP+FP), recall = TP/(TP+FN), and F1 = 2PR/(P+R), with zero for undefined values. Fold mean/SD uses the three fold macro-F1 values with sample SD (ddof=1); it is not a confidence interval and differs from pooled macro-F1. No significance claim, nested tuning or independent final test-set claim is made.
+The main score, macro-F1, balances two questions: how often a category prediction is correct (precision), and how many pages in that category the classifier finds (recall). It gives each category equal weight. Accuracy measures the share of all pages classified correctly. Section 6 compares all seven versions using these measures. Comparing the two combined versions also tests the classifiers using identical clues.
 
-The majority baseline selects the most frequent training label in each fold, with lexical tie-breaking. It performs unusually poorly because training and testing class proportions shift sharply across grouped folds. Its 0.132 accuracy should not be mistaken for the 21/53 whole-sample majority prevalence, or used alone to argue that the learned models generalize well.
+Related groups varied in size, so the results can change with the mix of pages in each round. The round-to-round spread is reported as SD, or standard deviation; it is not a confidence interval. I kept the original rounds rather than changing them to improve the scores. There was no additional, separate final test set.
+
+For context, a simple baseline always chose the most common training category. It scored poorly because the category mix differed between training and testing. Its low score alone does not establish that the other approaches will work well on new collections.
 
 ## 6. Results
 
