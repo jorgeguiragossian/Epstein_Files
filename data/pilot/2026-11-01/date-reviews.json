@@ -1777,6 +1777,167 @@
           "native_text_sha256": "b9826d85104b8075fdd35b3aab08d1a33ead7807cdc99256a51fdc988f9585ac"
         }
       ]
+    },
+    {
+      "file_id": "EFTA00000001",
+      "dataset": 1,
+      "source_sha256": "d8f6ba273d416f1b3160b94b5646374b218a9ecef9d2cb3ae33cd3788f8f862b",
+      "status": "dated",
+      "primary_date": "2019-07-06",
+      "date_type": "report",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "DATE",
+      "notes": "The source-visible DATE field reads 7/6/19 on an FBI photographic title sheet. Interpreted as July 6, 2019 in the US form context; this is the title-sheet record day, used as a report date. It is not an independently verified camera-capture, creation or seizure timestamp and does not date neighboring photograph PDFs. Native DATE text is only a page anchor because handwriting recognition is unreliable. A private hash-pinned date-field crop supports the reading; native text and redactions remain unchanged.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Six full pages and ten top/bottom 20% header/footer pairs across five PDFs; 16 pages/regions touched. All other pages and unrendered middle regions outside visual scope. Not complete 140-page content review or independent authentication.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "DATE",
+          "native_text_sha256": "5516dd2184e9a076c98eeb072096259173f008bec8f1b30a180d52b6d4d782f7"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00003927",
+      "dataset": 3,
+      "source_sha256": "dded36480bc7322570204494322ea808ae41579b83a58e6208663c757c2ca33c",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "WAS NOT",
+      "notes": "Both PDF pages inspected: an ITEM WAS NOT SCANNED placeholder describing a photo frame, followed by a redacted frame photograph. The footer revision July 27, 2020 is a template/version marker, not a supported issue, capture or assembly day. The placeholder does not establish absence of the supplied second image or completeness of original-item digitization. No primary day supported; no redacted image or identity reconstructed.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Six full pages and ten top/bottom 20% header/footer pairs across five PDFs; 16 pages/regions touched. All other pages and unrendered middle regions outside visual scope. Not complete 140-page content review or independent authentication.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "WAS NOT",
+          "native_text_sha256": "20270985a2f618d9f10643eb5bf6eaf5309b80cc21bc4282f8304548af0d789a"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "EFTA00003928",
+          "native_text_sha256": "7845fca742e1c20abac12035c67240d9fe42813196703ef90959702e20059bce"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008409",
+      "dataset": 5,
+      "source_sha256": "c7f86c9f8dd6e72ca9257fa6e8cb682227d9e4c41c3997ec5a31e768b8b36890",
+      "status": "dated",
+      "primary_date": "2025-03-11",
+      "date_type": "report",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "PHOTOGRAPHER",
+      "notes": "The photographic title sheet's source-visible DATE field reads 3/11/2025, interpreted as March 11, 2025 using the US form convention, also visible in its 7-24-2017 form version. Used as the title-sheet record/report date, not an independently verified camera-capture, creation, seizure or location timestamp. The 2017 form version is separate. Native extraction omits the DATE field: PHOTOGRAPHER is only a page anchor. A private hash-pinned date-field crop supports the reading; no native repair or propagation to other photographs.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Six full pages and ten top/bottom 20% header/footer pairs across five PDFs; 16 pages/regions touched. All other pages and unrendered middle regions outside visual scope. Not complete 140-page content review or independent authentication.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "PHOTOGRAPHER",
+          "native_text_sha256": "cf720fd3748e1cd8b10bec0ebbaeb94a2da4ebb5554a623a56307ac5067a06dc"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00039025",
+      "dataset": 9,
+      "source_sha256": "d64b26a941fa743d702e6a1a6daa32d4851576e2233ce920b6b770b7cb7ca070",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "JUNE 2023",
+      "notes": "OIG report 23-085 displays JUNE 2023 on its cover, establishing a month but no day. No June 1 default or externally supplied release day is imported. July 6 and August 10, 2019 on the executive-summary page concern historical events, not the report issue day. Full PDF pages 1 and 2 and top/bottom 20% bands of pages 127 and 128 inspected; other 124 pages and the middle 60% of the two regional pages were outside visual scope. No day-level primary date supported in this scope; report assertions were not independently verified.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Six full pages and ten top/bottom 20% header/footer pairs across five PDFs; 16 pages/regions touched. All other pages and unrendered middle regions outside visual scope. Not complete 140-page content review or independent authentication.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        127,
+        128
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "JUNE 2023",
+          "native_text_sha256": "fa046582f5b3882a24748c8e4d8072325164f321cf28af9cc8f33186c74bc787"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "August 10, 2019",
+          "native_text_sha256": "29b4dcc42edeaa713a3cf2b8af497b8d54325908373b4575a31d31a7daa2dd07"
+        },
+        {
+          "pdf_page": 127,
+          "quote": "OIG Analysis:",
+          "native_text_sha256": "5f7c850b87c29c48d6f0a0b1acd13dcc760aff3593dbf01031141ca2e8533e28"
+        },
+        {
+          "pdf_page": 128,
+          "quote": "OIG Analysis:",
+          "native_text_sha256": "4f9a91fb8a892aa32daac161fbf130f4cd78a7ae9fdffa17b60e92ac6605216b"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731465",
+      "dataset": 12,
+      "source_sha256": "90e0fb7b59723fc692ff7ac7457177582dc5a1d456497b338c7b1db621fa0c25",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "CONFIDENTIAL FOR ATTORNEY",
+      "notes": "Personal-document packet: top and bottom 20% bands of all eight PDF pages inspected for headings and dates, with native text screened as date candidates only. Middle 60% of each page was outside visual scope. No supported issue or creation day found in inspected regions. Redacted birthday fields, relative ages, narrative events and confidentiality footers do not establish a day for the complete PDF. No birthday, author, identity, age timeline or hidden text reconstructed; primary date uncertain.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Six full pages and ten top/bottom 20% header/footer pairs across five PDFs; 16 pages/regions touched. All other pages and unrendered middle regions outside visual scope. Not complete 140-page content review or independent authentication.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "CONFIDENTIAL FOR ATTORNEY",
+          "native_text_sha256": "b189eec806983fff614e72fda85d8b356a3f4d7f2968eb067dc4a7834d5d0656"
+        },
+        {
+          "pdf_page": 8,
+          "quote": "EFTA02731472",
+          "native_text_sha256": "23ba388a4daf6c821862e0e498bbc60a0a88b242540a0b93b367b0fb208b65c4"
+        }
+      ]
     }
   ]
 }

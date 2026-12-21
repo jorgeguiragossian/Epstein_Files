@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "bucket": "epstein-files-archive",
+  "batch": "2026-12-21-backlog-dates-08",
+  "source_revision": "e6dc40d3bedeb3a1e3a0ef1b66c375f9f545675f",
+  "scope": "Every current file in the selected batch (or all data/pilot if no batch), including PDFs, native/OCR evidence and metadata. Excludes Downloads, temporary QA sheets, software dependencies, credentials and Git internals.",
+  "files": [
+    {
+      "local_path": "data/pilot/2026-12-21-backlog-dates-08/cache/EFTA00000001-p1-date-field.png",
+      "bytes": 18151,
+      "sha256": "51e1d1ed0d7d8396899790924097375f9118e6c6ee3174ac2a141a2489f70bbb",
+      "object_key": "evidence/sha256/51e1d1ed0d7d8396899790924097375f9118e6c6ee3174ac2a141a2489f70bbb"
+    },
+    {
+      "local_path": "data/pilot/2026-12-21-backlog-dates-08/cache/EFTA00008409-p1-date-field.png",
+      "bytes": 85087,
+      "sha256": "dd978f8c62b417b75bd5206c759a0ba6aec258f4138999f942433e07d482ed7d",
+      "object_key": "evidence/sha256/dd978f8c62b417b75bd5206c759a0ba6aec258f4138999f942433e07d482ed7d"
+    },
+    {
+      "local_path": "data/pilot/2026-12-21-backlog-dates-08/date-reviews.json",
+      "bytes": 9408,
+      "sha256": "64326bd02e634f84b217526b6cec2f0bd519e561dce1ad3623e660015652c140",
+      "object_key": "evidence/sha256/64326bd02e634f84b217526b6cec2f0bd519e561dce1ad3623e660015652c140"
+    },
+    {
+      "local_path": "data/pilot/2026-12-21-backlog-dates-08/extractions/base-date-reviews.json",
+      "bytes": 101803,
+      "sha256": "334aaf8aaef74c17831316719ebd4f06b875ec950b8ee8d36539882f50889830",
+      "object_key": "evidence/sha256/334aaf8aaef74c17831316719ebd4f06b875ec950b8ee8d36539882f50889830"
+    },
+    {
+      "local_path": "data/pilot/2026-12-21-backlog-dates-08/review-sources.json",
+      "bytes": 18254,
+      "sha256": "f793af9e827ced9bab2457682654d0266ef2c4ef69a44e561cacf7bcc5b911b5",
+      "object_key": "evidence/sha256/f793af9e827ced9bab2457682654d0266ef2c4ef69a44e561cacf7bcc5b911b5"
+    }
+  ],
+  "file_count": 5,
+  "total_bytes": 232703
+}

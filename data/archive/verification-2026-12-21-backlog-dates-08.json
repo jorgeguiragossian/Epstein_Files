@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "bucket": "epstein-files-archive",
+  "status": "complete_inventory_restore_verified",
+  "completed_at_utc": "2026-12-21T21:57:04.665817+00:00",
+  "manifest_sha256": "9d445c699425e9e644804e9ce643f8e6b199c57b3c155b52b933d8c2ad2cee46",
+  "remote_manifest_key": "manifests/sha256/9d445c699425e9e644804e9ce643f8e6b199c57b3c155b52b933d8c2ad2cee46.json",
+  "files": 5,
+  "bytes": 232703,
+  "unique_objects": 5,
+  "originals_preserved": true,
+  "verification": "Every unique evidence object restored to temporary disk and SHA-256 checked; complete local inventory revalidated after transfer; remote manifest checked byte-for-byte.",
+  "objects": [
+    {
+      "object_key": "evidence/sha256/334aaf8aaef74c17831316719ebd4f06b875ec950b8ee8d36539882f50889830",
+      "bytes": 101803,
+      "sha256": "334aaf8aaef74c17831316719ebd4f06b875ec950b8ee8d36539882f50889830"
+    },
+    {
+      "object_key": "evidence/sha256/51e1d1ed0d7d8396899790924097375f9118e6c6ee3174ac2a141a2489f70bbb",
+      "bytes": 18151,
+      "sha256": "51e1d1ed0d7d8396899790924097375f9118e6c6ee3174ac2a141a2489f70bbb"
+    },
+    {
+      "object_key": "evidence/sha256/64326bd02e634f84b217526b6cec2f0bd519e561dce1ad3623e660015652c140",
+      "bytes": 9408,
+      "sha256": "64326bd02e634f84b217526b6cec2f0bd519e561dce1ad3623e660015652c140"
+    },
+    {
+      "object_key": "evidence/sha256/dd978f8c62b417b75bd5206c759a0ba6aec258f4138999f942433e07d482ed7d",
+      "bytes": 85087,
+      "sha256": "dd978f8c62b417b75bd5206c759a0ba6aec258f4138999f942433e07d482ed7d"
+    },
+    {
+      "object_key": "evidence/sha256/f793af9e827ced9bab2457682654d0266ef2c4ef69a44e561cacf7bcc5b911b5",
+      "bytes": 18254,
+      "sha256": "f793af9e827ced9bab2457682654d0266ef2c4ef69a44e561cacf7bcc5b911b5"
+    }
+  ]
+}

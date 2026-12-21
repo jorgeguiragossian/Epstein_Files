@@ -16,6 +16,18 @@ def get(path):
 def main():
     overview = get('/api/overview')
     assert overview['documents'] == 265 and overview['pages'] == 3434
+    for fid,day in [('EFTA00000001','2019-07-06'),('EFTA00008409','2025-03-11')]:
+        review=get(f'/api/documents/{fid}')['date_review']
+        assert review['primary_date']==day and review['date_type']=='report'
+        assert review['inspected_pdf_pages']==[1]
+        assert get(f'/api/search?q={fid}&date_from={day}&date_to={day}')['total_documents']==1
+    for fid,scope in [('EFTA00003927',[1,2]),('EFTA00039025',[1,2,127,128]),('EFTA02731465',list(range(1,9)))]:
+        review=get(f'/api/documents/{fid}')['date_review']
+        assert review['status']=='uncertain' and review['primary_date'] is None
+        assert review['inspected_pdf_pages']==scope
+    for fid,day in [('EFTA00003927','2020-07-27'),('EFTA00039025','2023-06-01'),
+                    ('EFTA00039025','2019-08-10'),('EFTA00008409','2017-07-24'),('EFTA00000002','2019-07-06')]:
+        assert get(f'/api/search?q={fid}&date_from={day}&date_to={day}')['total_documents']==0
     log=get('/api/documents/EFTA00009428')['date_review']
     assert log['primary_date']=='2006-07-19' and log['date_type']=='report'
     assert log['inspected_pdf_pages']==list(range(1,13))
@@ -322,9 +334,9 @@ def main():
     assert page['page']['number'] == 2 and page['page']['text']
     assert get('/api/search?quality=review')['total_documents'] == 110
     assert get('/api/search?q=zzznomatchpilot')['total_documents'] == 0
-    assert overview['date_status_counts']=={'dated':129,'uncertain':108,'unreviewed':28}
+    assert overview['date_status_counts']=={'dated':131,'uncertain':111,'unreviewed':23}
     words=get('/api/words')
-    assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(129,136)
+    assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(131,134)
     reporting=get('/api/words?date_basis=reporting_period')
     assert (reporting['eligible_reporting_period_documents'],reporting['excluded_without_reviewed_period'],reporting['selected_documents'])==(12,253,12)
     assert reporting['period_scope']==dict(reviewed_page_documents=11,whole_document_fallback_documents=1)
@@ -342,13 +354,13 @@ def main():
     memo=get('/api/search?q=EFTA00034623&date_from=2019-07-23&date_to=2019-07-23')
     assert memo['total_documents']==0
     timeline=get('/api/timeframes')
-    assert (timeline['selected_documents'],timeline['prepared_briefs'],timeline['date_evidence_only'],timeline['source_checked_briefs'])==(129,36,93,36)
+    assert (timeline['selected_documents'],timeline['prepared_briefs'],timeline['date_evidence_only'],timeline['source_checked_briefs'])==(131,36,95,36)
     assert get('/api/timeframes?date_from=2017-05-23&date_to=2017-05-23')['selected_documents']==0
     dated=get('/api/search?date_from=2019-06-18&date_to=2019-06-18')
     assert dated['total_documents']==3 and {r['id'] for r in dated['results']}=={'EFTA00008529','EFTA00008599','EFTA01264396'}
-    assert get('/api/search?date_status=uncertain')['total_documents']==108
+    assert get('/api/search?date_status=uncertain')['total_documents']==111
     assert get('/api/search?date_status=undated')['total_documents']==0
-    assert get('/api/search?date_status=unreviewed')['total_documents']==28
+    assert get('/api/search?date_status=unreviewed')['total_documents']==23
     assert get('/api/search?date_from=2014-01-01&date_to=2014-01-01&q=EFTA02730265')['total_documents']==0
     assert get('/api/documents/EFTA00039806')['date_review']['evidence_page']==2
     people=get('/api/people')['people']

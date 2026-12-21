@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "scope": "23 existing published primary dates still unreviewed; five scoped source-review outcomes removed from prior 28. Not a new acquisition plan or promise of recoverable dates.",
+  "prior_backlog_sha256": "3a8a1a056713e70a535d56351b791e95706e40b6e3ceab1a371f2f161914439c",
+  "consolidated_base_date_reviews_sha256": "334aaf8aaef74c17831316719ebd4f06b875ec950b8ee8d36539882f50889830",
+  "public_bundle_sha256": "7efd54eba3693a504189ecd7078f391500c0df0e6bcacaf29349fd7d825c5b2e",
+  "documents": [
+    {
+      "file_id": "EFTA00000009",
+      "dataset": 1,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000009.pdf"
+    },
+    {
+      "file_id": "EFTA00000017",
+      "dataset": 1,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000017.pdf"
+    },
+    {
+      "file_id": "EFTA00000025",
+      "dataset": 1,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000025.pdf"
+    },
+    {
+      "file_id": "EFTA00000033",
+      "dataset": 1,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000033.pdf"
+    },
+    {
+      "file_id": "EFTA00000041",
+      "dataset": 1,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000041.pdf"
+    },
+    {
+      "file_id": "EFTA00000050",
+      "dataset": 1,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%201/EFTA00000050.pdf"
+    },
+    {
+      "file_id": "EFTA00003159",
+      "dataset": 2,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%202/EFTA00003159.pdf"
+    },
+    {
+      "file_id": "EFTA00003167",
+      "dataset": 2,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%202/EFTA00003167.pdf"
+    },
+    {
+      "file_id": "EFTA00003175",
+      "dataset": 2,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%202/EFTA00003175.pdf"
+    },
+    {
+      "file_id": "EFTA00003183",
+      "dataset": 2,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%202/EFTA00003183.pdf"
+    },
+    {
+      "file_id": "EFTA00003191",
+      "dataset": 2,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%202/EFTA00003191.pdf"
+    },
+    {
+      "file_id": "EFTA00003199",
+      "dataset": 2,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%202/EFTA00003199.pdf"
+    },
+    {
+      "file_id": "EFTA00003207",
+      "dataset": 2,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%202/EFTA00003207.pdf"
+    },
+    {
+      "file_id": "EFTA00003380",
+      "dataset": 3,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%203/EFTA00003380.pdf"
+    },
+    {
+      "file_id": "EFTA00003441",
+      "dataset": 3,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%203/EFTA00003441.pdf"
+    },
+    {
+      "file_id": "EFTA00004105",
+      "dataset": 3,
+      "pages": 52,
+      "url": "https://www.justice.gov/epstein/files/DataSet%203/EFTA00004105.pdf"
+    },
+    {
+      "file_id": "EFTA00004250",
+      "dataset": 3,
+      "pages": 98,
+      "url": "https://www.justice.gov/epstein/files/DataSet%203/EFTA00004250.pdf"
+    },
+    {
+      "file_id": "EFTA00005878",
+      "dataset": 4,
+      "pages": 21,
+      "url": "https://www.justice.gov/epstein/files/DataSet%204/EFTA00005878.pdf"
+    },
+    {
+      "file_id": "EFTA00008425",
+      "dataset": 5,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%205/EFTA00008425.pdf"
+    },
+    {
+      "file_id": "EFTA00008433",
+      "dataset": 5,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%205/EFTA00008433.pdf"
+    },
+    {
+      "file_id": "EFTA00008449",
+      "dataset": 5,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%205/EFTA00008449.pdf"
+    },
+    {
+      "file_id": "EFTA00008457",
+      "dataset": 5,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%205/EFTA00008457.pdf"
+    },
+    {
+      "file_id": "EFTA02731260",
+      "dataset": 12,
+      "pages": 81,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731260.pdf"
+    }
+  ]
+}
