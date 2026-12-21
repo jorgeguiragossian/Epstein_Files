@@ -117,7 +117,13 @@ def main():
     md.append(f'[{zip_label}]({zip_url})\n')
     story.append(Paragraph(f'<link href="{html.escape(zip_url,quote=True)}" color="#176a9b"><u>{zip_label}</u></link>',styles['BodyStudy']))
     heading('10. Conclusions')
-    para('This study turns the existing document viewer into a bounded, reproducible supervised NLP experiment. On the fixed grouped evaluation, a compact cleaned bag-of-words model was the strongest NB variant, while the combined linear SVM scored highest overall. More features were not automatically better. The most useful outcome is a traceable baseline and concrete failure modes for future data collection, rather than a claim of readiness for all Epstein Files documents.')
+    para('This study compared seven approaches to sorting 53 opening pages into correspondence, legal and financial records. The SVM performed best, correctly classifying 43 pages, or about 81%. The strongest Naive Bayes version used 500 common words after cleaning. Adding more words or clues did not always improve results, showing why simpler and more complex approaches both need testing.')
+    para('The main challenges were unreadable text, repeated document formats and pages that could fit more than one category. Future work should use a larger, more varied sample, have people check the labels, and test the strongest approach on new documents. Financial records need particular attention because they were the hardest category to identify.')
+    viewer_url='https://jorgeguiragossian.github.io/Epstein_Files/'
+    viewer_text='Separately, the Epstein Files viewer uses NLP techniques to process and organize the 265-PDF sample for exploration: '
+    md.append(viewer_text+f'[Open the viewer]({viewer_url}).\n')
+    story.append(Paragraph(html.escape(viewer_text)+f'<link href="{viewer_url}" color="#176a9b"><u>Open the viewer</u></link>.',styles['BodyStudy']))
+    newpage()
     heading('References and assistance disclosure')
     para('Primary data: U.S. Department of Justice, Epstein Library; per-document PDF URLs appear in data/labeled-pages.csv. Project repository: https://github.com/jorgeguiragossian/Epstein_Files. NLTK API: https://www.nltk.org/api/nltk.classify.naivebayes.html. Scikit-learn API: https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html and https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html. Assignment and rubric supplied by the student: Final_Project.pdf and Grading_Rubric.pdf.')
     para('Assistance disclosure: Codex assisted with design, source-page annotation, code, experiment execution, analysis and drafting. Independent student validation is pending. Before submission, the student should understand the code, check annotations/results and feature novelty against their labs, and follow course disclosure rules.')

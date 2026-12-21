@@ -144,7 +144,11 @@ After package installation, the study runs offline. A second run reproduced the 
 
 ## 10. Conclusions
 
-This study turns the existing document viewer into a bounded, reproducible supervised NLP experiment. On the fixed grouped evaluation, a compact cleaned bag-of-words model was the strongest NB variant, while the combined linear SVM scored highest overall. More features were not automatically better. The most useful outcome is a traceable baseline and concrete failure modes for future data collection, rather than a claim of readiness for all Epstein Files documents.
+This study compared seven approaches to sorting 53 opening pages into correspondence, legal and financial records. The SVM performed best, correctly classifying 43 pages, or about 81%. The strongest Naive Bayes version used 500 common words after cleaning. Adding more words or clues did not always improve results, showing why simpler and more complex approaches both need testing.
+
+The main challenges were unreadable text, repeated document formats and pages that could fit more than one category. Future work should use a larger, more varied sample, have people check the labels, and test the strongest approach on new documents. Financial records need particular attention because they were the hardest category to identify.
+
+Separately, the Epstein Files viewer uses NLP techniques to process and organize the 265-PDF sample for exploration: [Open the viewer](https://jorgeguiragossian.github.io/Epstein_Files/).
 
 ## References and assistance disclosure
 
