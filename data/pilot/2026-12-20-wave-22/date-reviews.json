@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Four outer email calendar days; scanned form primary day uncertain. Quoted/fax/form/attachment filename dates distinct. Native and parser evidence unchanged; no new briefs.",
+  "reviews": [
+    {
+      "file_id": "EFTA00082132",
+      "dataset": 9,
+      "source_sha256": "953b160cf8ab000680beefc77f95c719800ad4298bf03655a81f6210dd1a1136",
+      "status": "dated",
+      "primary_date": "2019-08-20",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Date: Tue, 20 Aug 2019 20:48:33 +0000",
+      "notes": "Outer Date row establishes August20,2019. Quoted August20,15,14 headers, relative tomorrow/Thursday requests and prior-conversation statements are separate. Quoted native From without colon remains inside parent parser body; no parser repair, call/compliance/records-receipt or identity verification.",
+      "review_method": "Codex visual source/native UTF-8 date-role comparison; editorial overlay only, not native repair, parser mutation, independent authentication or verification of source assertions.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date: Tue, 20 Aug 2019 20:48:33 +0000",
+          "native_text_sha256": "aef64fa4a860aca85d07219a44dc64beabd5ac4f08489a3a262827a13aceec52"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00083354",
+      "dataset": 9,
+      "source_sha256": "a0aa6aaf105e4bd51104e7199929ca52bc42955f44b4f2b2a48c30d4e9291ade",
+      "status": "dated",
+      "primary_date": "2020-04-12",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Date: Sun, 12 Apr 2020 14:23:45 +0000",
+      "notes": "Outer Date row establishes April12,2020. Quoted April11request is separate. Search-status statement does not prove absence or existence of interrogatories; no participant reconstruction or completed-action verification.",
+      "review_method": "Codex visual source/native UTF-8 date-role comparison; editorial overlay only, not native repair, parser mutation, independent authentication or verification of source assertions.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date: Sun, 12 Apr 2020 14:23:45 +0000",
+          "native_text_sha256": "8a44edc93d88a087620b7411592fd910514e41a52248e03667c03424c9d4e034"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00083989",
+      "dataset": 9,
+      "source_sha256": "11e0a20293e2c9accc026a35a5682c9c45125e086cc7a8d32f228f1a751a0fea",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "J.P. Morgan Entity Account Application",
+      "notes": "One scanned application page has a fax-style March1,2010 timestamp, incorporation and birth fields, plus internal pagination; these do not establish its issue, execution, account-opening or assembly day. Native extraction and local OCR badly corrupt labels/fields; no primary day inferred from fax/form fields. Page marked1of2 does not establish complete form. No ownership, identity, account opening or transaction independently verified; native text unchanged.",
+      "review_method": "Codex visual source/native UTF-8 date-role comparison; editorial overlay only, not native repair, parser mutation, independent authentication or verification of source assertions.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "J.P. Morgan Entity Account Application",
+          "native_text_sha256": "b9b6e2242c579703b08d8f4f22eec2da23ddd4f35103b7407f80442fa16838b9"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00084759",
+      "dataset": 9,
+      "source_sha256": "ffe9c6fcacb5b31fa4c08561279e7c8fd7023fc54402477ec0faef4e669d3778",
+      "status": "dated",
+      "primary_date": "2018-12-18",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Date: Tue, 18 Dec 2018 19:08:56 +0000",
+      "notes": "Outer Date row establishes December18,2018. Planned attorney contact/interview statement is not a completed interview/contact date. Redactions and signature errors preserved; no identity/contact verification.",
+      "review_method": "Codex visual source/native UTF-8 date-role comparison; editorial overlay only, not native repair, parser mutation, independent authentication or verification of source assertions.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date: Tue, 18 Dec 2018 19:08:56 +0000",
+          "native_text_sha256": "6f17bfc66bbd3682fda69108c4b9382008b42ced2fa52e87f2fdf160a334906b"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00085769",
+      "dataset": 9,
+      "source_sha256": "37834d892be1201945277a913c61a0a63a6113cfee0905cd0f58cc82c7d2e723",
+      "status": "dated",
+      "primary_date": "2021-07-29",
+      "date_type": "email_sent",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Date: Thu, 29 Jul 2021 21:46:49 +0000",
+      "notes": "Outer Date row establishes July29,2021. Attachment filename July30day is a separate role, not the email day or proof of attachment contents/issue/service. Referenced attachment not independently acquired. Request for school records/subpoena service does not verify receipt, service or records contents; native errors/redactions retained.",
+      "review_method": "Codex visual source/native UTF-8 date-role comparison; editorial overlay only, not native repair, parser mutation, independent authentication or verification of source assertions.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date: Thu, 29 Jul 2021 21:46:49 +0000",
+          "native_text_sha256": "1852aa1c5a9f76b526e0a594da78b6713bd5c6e1bbcaf86f80fe50597364d1b5"
+        }
+      ]
+    }
+  ]
+}
