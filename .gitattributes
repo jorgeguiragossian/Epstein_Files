@@ -7,3 +7,4 @@ school-project/results/** -text -whitespace
 school-project/submission/*.pdf binary
 school-project/submission/*.zip binary
 school-project/submission/*.pptx binary
+school-project/submission/*.ipynb text eol=lf

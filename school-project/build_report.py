@@ -144,10 +144,10 @@ def main():
         canvas.setFont('Helvetica',8);canvas.setFillColor(colors.HexColor('#607580'));canvas.drawRightString(558,30,str(doc.page))
     SimpleDocTemplate(str(out/'Final_Report.pdf'),pagesize=(612,792),rightMargin=54,leftMargin=54,topMargin=42,bottomMargin=48,title='Classifying Opening-Page Genres in the Epstein Files',author='Jorge Guiragossian').build(story,onFirstPage=footer,onLaterPages=footer)
     # Explicit allowlist prevents accidental publication of private evidence/credentials.
-    files=[ROOT/n for n in ['README.md','LABELING_GUIDE.md','RUBRIC_MAP.md','requirements.txt','requirements-lock.txt','features.py','run_experiments.py','verify_reproduction.py','test_study.py','build_report.py'] if (ROOT/n).exists()]
+    files=[ROOT/n for n in ['README.md','LABELING_GUIDE.md','RUBRIC_MAP.md','requirements.txt','requirements-lock.txt','requirements-notebook.txt','features.py','run_experiments.py','verify_reproduction.py','test_study.py','build_report.py','build_notebook.py'] if (ROOT/n).exists()]
     for directory in ['data','results','figures']:
         files.extend(p for p in (ROOT/directory).rglob('*') if p.is_file())
-    files.extend(out/n for n in ['Final_Report.md','Final_Report.pdf'])
+    files.extend(out/n for n in ['Final_Report.md','Final_Report.pdf','Epstein_Files_Classifier.ipynb'] if (out/n).exists())
     with zipfile.ZipFile(out/'Epstein_NLP_Final_Project.zip','w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(files):z.write(p,Path('Epstein_NLP_Final_Project')/p.relative_to(ROOT))
     print('Built report and submission archive:',out)

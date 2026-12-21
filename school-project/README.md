@@ -6,6 +6,14 @@ Start with [submission/Final_Report.pdf](submission/Final_Report.pdf). The uploa
 
 The approved presentation is [submission/Epstein_Files_NLP_Presentation.pptx](submission/Epstein_Files_NLP_Presentation.pptx), exported from the final edited deck. It covers the viewer and the classification study and includes speaker notes and editable charts.
 
+## Standalone Jupyter notebook
+
+[submission/Epstein_Files_Classifier.ipynb](submission/Epstein_Files_Classifier.ipynb) contains the full classifier study: embedded data, EDA, preprocessing, feature functions, grouped training/testing, all model comparisons, error analysis and reproducibility checks. It includes executed outputs and eight charts. It needs no original PDFs, repo checkout, helper scripts or network after package installation.
+
+Open it in Jupyter or VS Code, select a Python 3.12 kernel and choose **Restart Kernel and Run All**. The optional installation cell lists the required modeling packages. `requirements-notebook.txt` also includes the tools used to build and execute it. Labels describe opening-page genre and come from AI-assisted editorial review.
+
+To regenerate the executed notebook from the frozen repository inputs: `python build_notebook.py --execute --update-zip`. This updates the notebook and submission ZIP without changing the reviewed report or presentation. The notebook reproduces the original predictions, not just the rounded summary scores.
+
 ## Reproduce
 
 Use Python 3.12. The recorded run used Python 3.12.14 on Windows. From this directory:
