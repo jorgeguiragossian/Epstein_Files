@@ -16,6 +16,17 @@ def get(path):
 def main():
     overview = get('/api/overview')
     assert overview['documents'] == 265 and overview['pages'] == 3434
+    for fid,day,kind,scope in [('EFTA00008599','2019-06-18','presentation',[1,32]),
+                             ('EFTA00008716','2020-06-29','presentation',[1,28]),
+                             ('EFTA00009664','2020-07-30','court_filing',[1,12])]:
+        review=get('/api/documents/'+fid)['date_review']
+        assert review['primary_date']==day and review['date_type']==kind and review['inspected_pdf_pages']==scope
+        assert get('/api/search?q='+fid+'&date_from='+day+'&date_to='+day)['total_documents']==1
+    for fid in ['EFTA00008874','EFTA00008998']:
+        review=get('/api/documents/'+fid)['date_review']
+        assert review['status']=='uncertain' and review['primary_date'] is None and review['inspected_pdf_pages']==[1,17,18]
+        assert get('/api/search?q='+fid+'&date_from=1958-09-25&date_to=1958-09-25')['total_documents']==0
+    assert get('/api/search?q=EFTA00008599&date_from=2004-09-16&date_to=2004-09-16')['total_documents']==0
     for month,first,last in [(1,88,94),(2,81,87),(12,1,9)]:
         result=get(f'/api/search?q=EFTA01291697&period_from=2015-{month:02d}-01&period_to=2015-{month:02d}-01')
         assert result['results'][0]['matching_pages']==list(range(first,last+1))
@@ -287,9 +298,9 @@ def main():
     assert page['page']['number'] == 2 and page['page']['text']
     assert get('/api/search?quality=review')['total_documents'] == 110
     assert get('/api/search?q=zzznomatchpilot')['total_documents'] == 0
-    assert overview['date_status_counts']=={'dated':122,'uncertain':100,'unreviewed':43}
+    assert overview['date_status_counts']=={'dated':125,'uncertain':102,'unreviewed':38}
     words=get('/api/words')
-    assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(122,143)
+    assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(125,140)
     reporting=get('/api/words?date_basis=reporting_period')
     assert (reporting['eligible_reporting_period_documents'],reporting['excluded_without_reviewed_period'],reporting['selected_documents'])==(12,253,12)
     assert reporting['period_scope']==dict(reviewed_page_documents=11,whole_document_fallback_documents=1)
@@ -307,13 +318,13 @@ def main():
     memo=get('/api/search?q=EFTA00034623&date_from=2019-07-23&date_to=2019-07-23')
     assert memo['total_documents']==0
     timeline=get('/api/timeframes')
-    assert (timeline['selected_documents'],timeline['prepared_briefs'],timeline['date_evidence_only'],timeline['source_checked_briefs'])==(122,36,86,36)
+    assert (timeline['selected_documents'],timeline['prepared_briefs'],timeline['date_evidence_only'],timeline['source_checked_briefs'])==(125,36,89,36)
     assert get('/api/timeframes?date_from=2017-05-23&date_to=2017-05-23')['selected_documents']==0
     dated=get('/api/search?date_from=2019-06-18&date_to=2019-06-18')
-    assert dated['total_documents']==2 and {r['id'] for r in dated['results']}=={'EFTA00008529','EFTA01264396'}
-    assert get('/api/search?date_status=uncertain')['total_documents']==100
+    assert dated['total_documents']==3 and {r['id'] for r in dated['results']}=={'EFTA00008529','EFTA00008599','EFTA01264396'}
+    assert get('/api/search?date_status=uncertain')['total_documents']==102
     assert get('/api/search?date_status=undated')['total_documents']==0
-    assert get('/api/search?date_status=unreviewed')['total_documents']==43
+    assert get('/api/search?date_status=unreviewed')['total_documents']==38
     assert get('/api/search?date_from=2014-01-01&date_to=2014-01-01&q=EFTA02730265')['total_documents']==0
     assert get('/api/documents/EFTA00039806')['date_review']['evidence_page']==2
     people=get('/api/people')['people']
@@ -327,7 +338,7 @@ def main():
     names={p['id']:p for p in people}
     assert names['ghislaine-maxwell']['documents']==30 and names['ghislaine-maxwell']['pages']==124
     person=get('/api/search?person=ghislaine-maxwell&date_from=2020-06-29&date_to=2020-06-29')
-    assert person['total_documents']==3 and {r['id'] for r in person['results']}=={'EFTA00008631','EFTA00008892','EFTA00008920'}
+    assert person['total_documents']==4 and {r['id'] for r in person['results']}=={'EFTA00008631','EFTA00008716','EFTA00008892','EFTA00008920'}
     assert person['results'][0]['matching_pages'][0]==1
     page=get('/api/documents/EFTA00008631?page=1')
     assert any(m['id']=='ghislaine-maxwell' for m in page['page']['name_mentions'])

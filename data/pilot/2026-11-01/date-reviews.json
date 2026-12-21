@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_on": "2026-11-02",
-  "scope": "Consolidated original-pilot primary-date reviews; original entries preserved. Five additional source-bound reviews on2026-12-20; dated entries alone participate in primary-date filters.",
+  "scope": "Consolidated original-pilot primary-date reviews; prior entries preserved. Five additional scoped cover/closing-page reviews on 2026-12-21; dated entries alone participate in primary-date filters.",
   "reviews": [
     {
       "file_id": "EFTA00008529",
@@ -695,7 +695,7 @@
       "precision": "day",
       "evidence_page": 1,
       "evidence_quote": "Creation Date: 06/18/2019",
-      "notes": "Explicit Creation Date establishes June18,2019,corroborated by Run Date. Query interval2002\u20132006,individual2005/2006connection rows and laterprint/export footer are separate roles. Query basis Eastern versus source rowsUTC retained without converting dates/times. No subscriber identity,verified contacts,end-to-end calls,location/travel or actual conversation inferred; source says provider may have handled only a leg. No numeric/contact fields promoted or links/actions executed.",
+      "notes": "Explicit Creation Date establishes June18,2019,corroborated by Run Date. Query interval2002–2006,individual2005/2006connection rows and laterprint/export footer are separate roles. Query basis Eastern versus source rowsUTC retained without converting dates/times. No subscriber identity,verified contacts,end-to-end calls,location/travel or actual conversation inferred; source says provider may have handled only a leg. No numeric/contact fields promoted or links/actions executed.",
       "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
       "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
       "reviewed_on": "2026-12-20",
@@ -1205,6 +1205,173 @@
           "pdf_page": 6,
           "quote": "August 12, 2019",
           "native_text_sha256": "94180361ca664ca42333e7591184b6ceafc1db7275899ce4a3da158f181f2247"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008599",
+      "dataset": 6,
+      "source_sha256": "b13a360390295f1007de73fff3252570e68a0950295299dc780b8ecffc3a3c10",
+      "status": "dated",
+      "primary_date": "2019-06-18",
+      "date_type": "presentation",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "June 18, 2019 Presentation",
+      "notes": "The presentation cover explicitly displays June 18, 2019. The final-slide heading September 16, 2004 Flight is an exhibit/event label, not the presentation date. Only the cover and final-page top/bottom quarters were visually inspected, not all 32 pages. The label does not independently establish actual presentation delivery, flight/travel, passengers, identities or allegations.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Twelve selected pages/regions across five PDFs: ten full pages and two final-slide top/bottom-quarter pairs. Not full 108-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        32
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "June 18, 2019 Presentation",
+          "native_text_sha256": "a9173a991ee4831fb2dab63309a435bc406421e637873e2ea8e9edd3f09166d2"
+        },
+        {
+          "pdf_page": 32,
+          "quote": "September 16, 2004 Flight",
+          "native_text_sha256": "6d5c9173bc903e96ba0c0ba85769f7e4cdaf14b3ce03077254ab9b13a0f2a8ce"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008716",
+      "dataset": 6,
+      "source_sha256": "6cb4fa1c9774def2aa8e8d01db1f5cf3872574e531287f566e035ab76fe800a2",
+      "status": "dated",
+      "primary_date": "2020-06-29",
+      "date_type": "presentation",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "June 29, 2020 Grand Jury Presentation",
+      "notes": "The cover explicitly displays June 29, 2020 Grand Jury Presentation. Only the cover and final-page top/bottom quarters were visually inspected, not all 28 pages. The ending is an excerpt slide, not a separately dated presentation cover. Embedded testimony/event dates are not substituted for the cover day; no delivery, testimony truth, identities, relationships or allegations independently verified.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Twelve selected pages/regions across five PDFs: ten full pages and two final-slide top/bottom-quarter pairs. Not full 108-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        28
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "June 29, 2020 Grand Jury Presentation",
+          "native_text_sha256": "92d0fb3e1bf3a2ede44a29306f06182242d6270a7227dc6fb42031aa84f430c7"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008874",
+      "dataset": 6,
+      "source_sha256": "da562b204e8a04a1a9f27b155011cd8b12bc80776231944de7739ad8b3604f92",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 18,
+      "evidence_quote": "Form No. USA -33s-274 (Ed. 9-25-58)",
+      "notes": "Scoped review of the cover and closing pages 17–18 does not establish an issue, return or filing day. The 20 Cr. case-year fragment, exhibit sticker and historical allegations are not a primary date. Ed. 9-25-58 is a printed form-edition marker, not this indictment date. An undated signature-like mark does not establish signing day or authenticity. Remaining pages were not visually reviewed in this pass; primary date uncertain.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Twelve selected pages/regions across five PDFs: ten full pages and two final-slide top/bottom-quarter pairs. Not full 108-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        17,
+        18
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "SEALED",
+          "native_text_sha256": "6445b9219b0c1ac727cc50a7c9010aef44f87228736a1e36ab903f1e76003d1f"
+        },
+        {
+          "pdf_page": 17,
+          "quote": "FOREPERSON",
+          "native_text_sha256": "ee0be7abf62473f0838a84a5b82cfc83640a0ca7ca6fe604f1ce2ccdc3d19c66"
+        },
+        {
+          "pdf_page": 18,
+          "quote": "Form No. USA -33s-274 (Ed. 9-25-58)",
+          "native_text_sha256": "2916fc49b755a9dab7e9799df91a113038140199c1780584d081e408430f72d9"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008998",
+      "dataset": 6,
+      "source_sha256": "4fd76f4c2115739cba74934e6df1274127d4a393daa074731d9602da8f42a97b",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 18,
+      "evidence_quote": "Form No. USA-33s-274 (Ed. 9-25-58)",
+      "notes": "Scoped review of the cover and closing pages 17–18 does not establish an issue, return or filing day. The S1 20 Cr. 330 (AJN) identifier and grand-jury exhibit sticker are not dates. Ed. 9-25-58 is a form-edition marker, not this document date. Closing signature/foreperson lines do not supply a legible day. Remaining pages were not visually reviewed in this pass; primary date uncertain.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Twelve selected pages/regions across five PDFs: ten full pages and two final-slide top/bottom-quarter pairs. Not full 108-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        17,
+        18
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "SUPERSEDING INDICTMENT",
+          "native_text_sha256": "14a3d0ecc5003bee06edffda9ebc0966cf6228202c333139d6498483695daf8c"
+        },
+        {
+          "pdf_page": 17,
+          "quote": "FOREPERSON",
+          "native_text_sha256": "28a993f392e343bdfdfb25996470a7f7e578071cadb2f27b0cec701b8eeab5f2"
+        },
+        {
+          "pdf_page": 18,
+          "quote": "Form No. USA-33s-274 (Ed. 9-25-58)",
+          "native_text_sha256": "03cd85ac15683578853ac3df2270cf0bd63fec2b72f53f5cac19fd9208edda0f"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00009664",
+      "dataset": 7,
+      "source_sha256": "f218b2d1dc4b4b3429924f12ea37764cf86894f15fcdd99ef9bfcddf1682e8e4",
+      "status": "dated",
+      "primary_date": "2020-07-30",
+      "date_type": "court_filing",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Document 36 Filed 07/30/20",
+      "notes": "Electronic filing headers on the cover and closing page establish July 30, 2020. The cover filing box and source Dated line on page 12 corroborate the displayed day. Only pages 1 and 12 were visually inspected, not all 12 pages. Filing day does not independently verify signature authenticity, current legal force, service, production, compliance, identities or outcomes. Source order/restriction text remains unexecuted source content.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Twelve selected pages/regions across five PDFs: ten full pages and two final-slide top/bottom-quarter pairs. Not full 108-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        12
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Document 36 Filed 07/30/20",
+          "native_text_sha256": "fe9543c7f65d9f02dd942aff1acb34d3339569c2d34add232a256bdf96896a69"
+        },
+        {
+          "pdf_page": 12,
+          "quote": "Document 36 Filed 07/30/20",
+          "native_text_sha256": "ee39723434f443d7a06bf84b8e4473f5270cf896353a9f874ab7927a8800170c"
+        },
+        {
+          "pdf_page": 12,
+          "quote": "July  30 , 2020",
+          "native_text_sha256": "ee39723434f443d7a06bf84b8e4473f5270cf896353a9f874ab7927a8800170c"
         }
       ]
     }

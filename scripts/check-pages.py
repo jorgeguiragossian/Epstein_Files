@@ -100,6 +100,21 @@ for row in page_review['reviews']:
 paths+=['/api/documents/EFTA01283668?page=7','/api/documents/EFTA01283668?page=14',
         '/api/search?q=EFTA01283668&period_from=2018-06-30&period_to=2018-06-30',
         '/api/words?date_basis=reporting_period&date_from=2018-06-01&date_to=2018-06-30']
+for fid,day,page in [('EFTA00008599','2019-06-18',1),('EFTA00008716','2020-06-29',1),
+                     ('EFTA00008874',None,18),('EFTA00008998',None,18),('EFTA00009664','2020-07-30',12)]:
+    paths.extend([f'/api/documents/{fid}?page={page}',f'/api/search?q={fid}&date_status={"dated" if day else "uncertain"}'])
+    if day:
+        paths.append(f'/api/search?q={fid}&date_from={day}&date_to={day}')
+        assert catalog.search(q=fid,date_from=day,date_to=day)['total_documents']==1
+    else:
+        for wrong in ['1958-09-25','2020-06-29']:
+            paths.append(f'/api/search?q={fid}&date_from={wrong}&date_to={wrong}')
+            assert catalog.search(q=fid,date_from=wrong,date_to=wrong)['total_documents']==0
+for day in ['2019-06-18','2020-06-29','2020-07-30']:
+    paths.extend([f'/api/timeframes?date_from={day}&date_to={day}',f'/api/words?date_from={day}&date_to={day}'])
+paths+=['/api/search?q=EFTA00008599&date_from=2004-09-16&date_to=2004-09-16',
+        '/api/search?q=EFTA00009664&date_from=2020-07-29&date_to=2020-07-29',
+        '/api/search?person=ghislaine-maxwell&dataset=6&date_from=2020-06-29&date_to=2020-06-29']
 for path in paths:
     url=urlsplit(path);q={k:v[0] for k,v in parse_qs(url.query).items()}
     if url.path=='/api/overview':result=catalog.overview()
