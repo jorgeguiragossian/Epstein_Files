@@ -59,6 +59,7 @@ paths+=['/api/documents/EFTA00003601?page=2','/api/documents/EFTA00003726','/api
 paths+=['/api/search?q=EFTA00003726&date_status=uncertain','/api/search?q=EFTA00003601&date_status=uncertain','/api/search?q=EFTA00003726&date_from=2020-01-01&date_to=2025-12-31']
 paths+=['/api/documents/EFTA00004231','/api/documents/EFTA00003858?page=4','/api/documents/EFTA00005586?page=119','/api/documents/EFTA00004577?page=43','/api/search?dataset=3&date_status=unreviewed','/api/emails?document=EFTA00004577']
 paths+=['/api/search?q=EFTA00004231&date_from=2020-07-17&date_to=2020-07-17','/api/search?q=EFTA00003931&date_from=2020-07-27&date_to=2020-07-27','/api/timeframes?dataset=3&date_from=2020-07-17&date_to=2020-07-17','/api/words?dataset=3&date_from=2020-07-17&date_to=2020-07-17','/api/search?q=EFTA00005091&date_status=uncertain']
+paths+=['/api/documents/EFTA00082132?page=2','/api/documents/EFTA00083354','/api/documents/EFTA00083989','/api/documents/EFTA00084759','/api/documents/EFTA00085769','/api/emails?document=EFTA00082132','/api/emails?document=EFTA00083354','/api/emails?document=EFTA00083989','/api/emails?document=EFTA00084759','/api/emails?document=EFTA00085769','/api/search?q=EFTA00083989&date_status=unreviewed']
 for path in paths:
     url=urlsplit(path);q={k:v[0] for k,v in parse_qs(url.query).items()}
     if url.path=='/api/overview':result=catalog.overview()

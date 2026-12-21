@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "bucket": "epstein-files-archive",
+  "status": "complete_inventory_restore_verified",
+  "completed_at_utc": "2026-12-21T00:57:14.793890+00:00",
+  "manifest_sha256": "f75c64831e4f75a8598ffd17180c2ac9a596b83e80276d0915fdf4a90d17ac91",
+  "remote_manifest_key": "manifests/sha256/f75c64831e4f75a8598ffd17180c2ac9a596b83e80276d0915fdf4a90d17ac91.json",
+  "files": 34,
+  "bytes": 2681296,
+  "unique_objects": 34,
+  "originals_preserved": true,
+  "verification": "Every unique evidence object restored to temporary disk and SHA-256 checked; complete local inventory revalidated after transfer; remote manifest checked byte-for-byte.",
+  "objects": [
+    {
+      "object_key": "evidence/sha256/0169fc376679e40f181f99054c14337a37b383bd76b11ad4f781205c11731604",
+      "bytes": 306868,
+      "sha256": "0169fc376679e40f181f99054c14337a37b383bd76b11ad4f781205c11731604"
+    },
+    {
+      "object_key": "evidence/sha256/11e0a20293e2c9accc026a35a5682c9c45125e086cc7a8d32f228f1a751a0fea",
+      "bytes": 281850,
+      "sha256": "11e0a20293e2c9accc026a35a5682c9c45125e086cc7a8d32f228f1a751a0fea"
+    },
+    {
+      "object_key": "evidence/sha256/13c7454bb73ba56d6e4f5d75a888278975c4db86acdf04abb6e17266d29eb37d",
+      "bytes": 844,
+      "sha256": "13c7454bb73ba56d6e4f5d75a888278975c4db86acdf04abb6e17266d29eb37d"
+    },
+    {
+      "object_key": "evidence/sha256/18bda95d27f9ce889aaf13be3bd07784f379bdb1c9432765397b3b5ecddeef9e",
+      "bytes": 26678,
+      "sha256": "18bda95d27f9ce889aaf13be3bd07784f379bdb1c9432765397b3b5ecddeef9e"
+    },
+    {
+      "object_key": "evidence/sha256/1b6950364e047c97183ae074c686760caa3de2e86fc8b5ec866621af9f4982b2",
+      "bytes": 152,
+      "sha256": "1b6950364e047c97183ae074c686760caa3de2e86fc8b5ec866621af9f4982b2"
+    },
+    {
+      "object_key": "evidence/sha256/1cec718767a7b460441871193d108e37a41d6b11421940736b18c3d9a774f2db",
+      "bytes": 2147,
+      "sha256": "1cec718767a7b460441871193d108e37a41d6b11421940736b18c3d9a774f2db"
+    },
+    {
+      "object_key": "evidence/sha256/1ffbdfc1eacb1559c9b8b38e22671026694f5aa455ede1aceaa71cd7e3ded451",
+      "bytes": 1017,
+      "sha256": "1ffbdfc1eacb1559c9b8b38e22671026694f5aa455ede1aceaa71cd7e3ded451"
+    },
+    {
+      "object_key": "evidence/sha256/34a2c49bc27dc937465c7da6ef3d2304935114257f598819ada4951f9d28e262",
+      "bytes": 10240,
+      "sha256": "34a2c49bc27dc937465c7da6ef3d2304935114257f598819ada4951f9d28e262"
+    },
+    {
+      "object_key": "evidence/sha256/37834d892be1201945277a913c61a0a63a6113cfee0905cd0f58cc82c7d2e723",
+      "bytes": 28713,
+      "sha256": "37834d892be1201945277a913c61a0a63a6113cfee0905cd0f58cc82c7d2e723"
+    },
+    {
+      "object_key": "evidence/sha256/48afd898cac4158c7aafc4b2e03b39c5348e1a863052111c266cd47483691c52",
+      "bytes": 152,
+      "sha256": "48afd898cac4158c7aafc4b2e03b39c5348e1a863052111c266cd47483691c52"
+    },
+    {
+      "object_key": "evidence/sha256/5d67b7b56da3c4283d25fb71621255eafaf0b548e9c7b68e2c468466407683a0",
+      "bytes": 4487,
+      "sha256": "5d67b7b56da3c4283d25fb71621255eafaf0b548e9c7b68e2c468466407683a0"
+    },
+    {
+      "object_key": "evidence/sha256/648e3890a09e3fd9b62d3f5f25f33a95007fcf297c6c3fd20410c3e6deaf5b55",
+      "bytes": 4471,
+      "sha256": "648e3890a09e3fd9b62d3f5f25f33a95007fcf297c6c3fd20410c3e6deaf5b55"
+    },
+    {
+      "object_key": "evidence/sha256/67e080d785119bd1b250e35630e4754815a8e31b9b860353094f0955b3307335",
+      "bytes": 10113,
+      "sha256": "67e080d785119bd1b250e35630e4754815a8e31b9b860353094f0955b3307335"
+    },
+    {
+      "object_key": "evidence/sha256/697755620681cfa3dbd6e29ea91f2018837953eab4af9d69e9fac5d97d36c200",
+      "bytes": 2629,
+      "sha256": "697755620681cfa3dbd6e29ea91f2018837953eab4af9d69e9fac5d97d36c200"
+    },
+    {
+      "object_key": "evidence/sha256/69c2e3f69dece5acf2b14cded1b251871a837eb1242f3056d05be32123e60c44",
+      "bytes": 2584,
+      "sha256": "69c2e3f69dece5acf2b14cded1b251871a837eb1242f3056d05be32123e60c44"
+    },
+    {
+      "object_key": "evidence/sha256/738063fd44cf0c2c48d5792c242eab09a1be799a5467414fa60c56862890cbfb",
+      "bytes": 8204,
+      "sha256": "738063fd44cf0c2c48d5792c242eab09a1be799a5467414fa60c56862890cbfb"
+    },
+    {
+      "object_key": "evidence/sha256/7d810b9ccfdfb1719cb059e0c4963fe056bc8122d239ffdee1c6db67d74e2051",
+      "bytes": 8064,
+      "sha256": "7d810b9ccfdfb1719cb059e0c4963fe056bc8122d239ffdee1c6db67d74e2051"
+    },
+    {
+      "object_key": "evidence/sha256/86a6d1e1840a10f5fc1e06a5584ed16d3fd265e3349dcb68c41d1e34925b272d",
+      "bytes": 46318,
+      "sha256": "86a6d1e1840a10f5fc1e06a5584ed16d3fd265e3349dcb68c41d1e34925b272d"
+    },
+    {
+      "object_key": "evidence/sha256/8cf96d58788caf2a3f6b5114f9cd8ba54aae8848df189d19c3306a627f63b086",
+      "bytes": 6013,
+      "sha256": "8cf96d58788caf2a3f6b5114f9cd8ba54aae8848df189d19c3306a627f63b086"
+    },
+    {
+      "object_key": "evidence/sha256/953b160cf8ab000680beefc77f95c719800ad4298bf03655a81f6210dd1a1136",
+      "bytes": 66016,
+      "sha256": "953b160cf8ab000680beefc77f95c719800ad4298bf03655a81f6210dd1a1136"
+    },
+    {
+      "object_key": "evidence/sha256/961d5e18bffef8e1732c452b17983c567890b82882468b2113b3bd9da05384e0",
+      "bytes": 25632,
+      "sha256": "961d5e18bffef8e1732c452b17983c567890b82882468b2113b3bd9da05384e0"
+    },
+    {
+      "object_key": "evidence/sha256/9c1f27e27f2242ef3dd6c2e9c9be8e2935a084e19b021c03dcc876fb0e05c76e",
+      "bytes": 1489300,
+      "sha256": "9c1f27e27f2242ef3dd6c2e9c9be8e2935a084e19b021c03dcc876fb0e05c76e"
+    },
+    {
+      "object_key": "evidence/sha256/a0aa6aaf105e4bd51104e7199929ca52bc42955f44b4f2b2a48c30d4e9291ade",
+      "bytes": 23312,
+      "sha256": "a0aa6aaf105e4bd51104e7199929ca52bc42955f44b4f2b2a48c30d4e9291ade"
+    },
+    {
+      "object_key": "evidence/sha256/a8cb37e325725c0cbee66d343c0fa90adeb52fb5f67e96a0565eebd5ad5366c1",
+      "bytes": 45127,
+      "sha256": "a8cb37e325725c0cbee66d343c0fa90adeb52fb5f67e96a0565eebd5ad5366c1"
+    },
+    {
+      "object_key": "evidence/sha256/a96bdbe5120af95e16fe528353188b1bb1331613f8c8d58f643979643fd1c660",
+      "bytes": 15120,
+      "sha256": "a96bdbe5120af95e16fe528353188b1bb1331613f8c8d58f643979643fd1c660"
+    },
+    {
+      "object_key": "evidence/sha256/bd7e9a6e52666743c2b0aa3ba4cc0df0e35acd1608e94ecb8b474f8b0d753e27",
+      "bytes": 211924,
+      "sha256": "bd7e9a6e52666743c2b0aa3ba4cc0df0e35acd1608e94ecb8b474f8b0d753e27"
+    },
+    {
+      "object_key": "evidence/sha256/cd99f8b63ed3cc4476ef13c0a4655c445c6b2adecb1322ba4db74322e26af369",
+      "bytes": 17691,
+      "sha256": "cd99f8b63ed3cc4476ef13c0a4655c445c6b2adecb1322ba4db74322e26af369"
+    },
+    {
+      "object_key": "evidence/sha256/d1693a6efadbc41f40e53734069ef551b1ccf678513ab0985fbceee04267d9c4",
+      "bytes": 2972,
+      "sha256": "d1693a6efadbc41f40e53734069ef551b1ccf678513ab0985fbceee04267d9c4"
+    },
+    {
+      "object_key": "evidence/sha256/d929b07f9cdaa66aae4ab0c161932c5323a24239c546a2cb7a91d9a6ee5b70e7",
+      "bytes": 723,
+      "sha256": "d929b07f9cdaa66aae4ab0c161932c5323a24239c546a2cb7a91d9a6ee5b70e7"
+    },
+    {
+      "object_key": "evidence/sha256/d9a0086241a4038a5ea61fc05f865d84d67f90820a8f80e0ca09939b8bff271a",
+      "bytes": 152,
+      "sha256": "d9a0086241a4038a5ea61fc05f865d84d67f90820a8f80e0ca09939b8bff271a"
+    },
+    {
+      "object_key": "evidence/sha256/e186f50e44c17e8a405bb7e0e0e4f15845875e96fe094428c35d6e6e97ddab00",
+      "bytes": 1335,
+      "sha256": "e186f50e44c17e8a405bb7e0e0e4f15845875e96fe094428c35d6e6e97ddab00"
+    },
+    {
+      "object_key": "evidence/sha256/e44cfd6196a1ab1c224747682363e5008008251d731e3d3297e9ff367bec5381",
+      "bytes": 12519,
+      "sha256": "e44cfd6196a1ab1c224747682363e5008008251d731e3d3297e9ff367bec5381"
+    },
+    {
+      "object_key": "evidence/sha256/ea33ae5cd14868407fee436f998d66a4b3535d352b7b71346e7d5688adc21075",
+      "bytes": 2539,
+      "sha256": "ea33ae5cd14868407fee436f998d66a4b3535d352b7b71346e7d5688adc21075"
+    },
+    {
+      "object_key": "evidence/sha256/ffe9c6fcacb5b31fa4c08561279e7c8fd7023fc54402477ec0faef4e669d3778",
+      "bytes": 15390,
+      "sha256": "ffe9c6fcacb5b31fa4c08561279e7c8fd7023fc54402477ec0faef4e669d3778"
+    }
+  ]
+}
