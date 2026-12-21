@@ -122,13 +122,23 @@ This small test used 53 deliberately selected opening pages, not a random sample
 
 AI-assisted labels could contain mistakes, and some category boundaries were open to interpretation. For example, a court-submitted letter was labeled legal because of its purpose, despite looking like correspondence. The strongest classifier was selected using these same test results, so it needs a further check on new pages. These scores describe this sample and do not establish performance across the full release. The task sorts pages by document type; it does not verify their contents or draw conclusions about anyone named in them.
 
-## 9. Reproducibility and deliverables
+## 9. How to repeat the study
 
-The submission includes all 53 extracted opening-page texts and annotation metadata, code, fixed splits, per-fold vocabularies, raw predictions, metrics, figures and this report. No private R2 credentials, original source PDFs, full OCR evidence store or full viewer database is needed to reproduce the study. Source hashes and DOJ URLs make the inputs traceable. The frozen parent snapshot SHA-256 is 68be343f3d6bef60c3ba43749ed315c6a9d26efb334ed17b0a985632f7f9ac5d; the sample CSV hash is recorded in results/provenance.json.
+The submission ZIP includes the 53 page texts, their labels, the Python code, results, charts and this report. No original PDFs or private accounts are needed. To repeat the study:
 
-From the school-project directory, create a Python 3.12 environment, install requirements.txt, run python run_experiments.py, run python -m unittest discover -s . -p test_study.py, then python build_report.py. No NLTK corpus download or network is needed after dependency installation. The requirements and dependency lock record the measured environment. A second experiment run was compared byte-for-byte for deterministic results, vocabularies and predictions; verification details are recorded separately.
+1. Unzip the submission and open the Epstein_NLP_Final_Project folder in a terminal.
 
-Measured runtime: Python 3.12.14; nltk 3.9.2, scikit-learn 1.7.2, numpy 2.5.5, scipy 1.18.1, matplotlib 3.10.7. Seeds, configurations, input hash, group counts and fold memberships are machine-readable. Tests check group separation, complete one-time held-out coverage, text hashes, prediction/metric consistency and isolation of a held-out-only sentinel token from the learned vocabulary.
+2. Follow README.md to set up a Python 3.12 environment. Use that environment for the commands below.
+
+3. Install the required packages: python -m pip install -r requirements-lock.txt
+
+4. Run the classification experiments: python run_experiments.py. This saves the predictions and scores in the results folder.
+
+5. Check the study files and testing setup: python -m unittest discover -s . -p test_study.py
+
+6. Rebuild the charts, report and submission ZIP: python build_report.py
+
+An internet connection is needed to install the packages, but the study can then run offline. A second run in the recorded environment produced identical scores and predictions. The README provides full setup instructions, and the results folder records the settings and verification details.
 
 ## 10. Conclusions
 
