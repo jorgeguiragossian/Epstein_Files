@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-21",
+  "scope": "Six existing single-page photograph PDFs / six pages hash-bound and fully rendered for date inspection. All six uncertain; no new acquisition or date propagation.",
+  "reviews": [
+    {
+      "file_id": "EFTA00000009",
+      "dataset": 1,
+      "source_sha256": "605248ca80a66f0df89693111cd38cf6de3ee1bacc232a7a48eeb44cc812711a",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00000009",
+      "notes": "Single-page photograph showing door-edge/lock detail; the full source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Visible object labels, incidental printed material, room appearance and file order do not date the photograph. July 6, 2019 on EFTA00000001 was not transferred to this separate PDF. Native sparse/garbled text remains unchanged; no embedded-camera metadata or external source-family linkage was examined, and location, ownership and object identities were not independently authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00000009",
+          "native_text_sha256": "ebc52c4e6e470ec81fd14bf81afda2748b0093e2661eb0d55b40e146dd7a1588"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00000017",
+      "dataset": 1,
+      "source_sha256": "e054a1f75b08cd8700664702c5644868d5f6e5911adb637e087ba614b3de8dd8",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00000017",
+      "notes": "Single-page photograph showing desk and display screens; the full source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Visible object labels, incidental printed material, room appearance and file order do not date the photograph. July 6, 2019 on EFTA00000001 was not transferred to this separate PDF. Native sparse/garbled text remains unchanged; no embedded-camera metadata or external source-family linkage was examined, and location, ownership and object identities were not independently authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00000017",
+          "native_text_sha256": "f98a1777c506a1e3a309d1be5a8fcf177b995eaf753a7257572c335a995701b4"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00000025",
+      "dataset": 1,
+      "source_sha256": "777629bd2d9cd334bec47b53e8138b54bf682103996f3c641c3e5f68b6aa3213",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00000025",
+      "notes": "Single-page photograph showing shelving/storage area; the full source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Visible object labels, incidental printed material, room appearance and file order do not date the photograph. July 6, 2019 on EFTA00000001 was not transferred to this separate PDF. Native sparse/garbled text remains unchanged; no embedded-camera metadata or external source-family linkage was examined, and location, ownership and object identities were not independently authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00000025",
+          "native_text_sha256": "8fbe1629e757eb59189b8993acc69a82f5525f172733a2416fcc9ab55409bd1a"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00000033",
+      "dataset": 1,
+      "source_sha256": "8ee2ff68d36b8b0d12bd4d299fb8d1b379b1ee3f8add75b819410b75e43c9751",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00000033",
+      "notes": "Single-page photograph showing office interior; the full source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Visible object labels, incidental printed material, room appearance and file order do not date the photograph. July 6, 2019 on EFTA00000001 was not transferred to this separate PDF. Native sparse/garbled text remains unchanged; no embedded-camera metadata or external source-family linkage was examined, and location, ownership and object identities were not independently authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00000033",
+          "native_text_sha256": "164420410f993337d03bc355c19a82063c7fd24207fbed7c0dd3f4880cfe482b"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00000041",
+      "dataset": 1,
+      "source_sha256": "7223770a45b446600159915b4b7761609763788905f16a2f7393d12182b5845e",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00000041",
+      "notes": "Single-page photograph showing cabinets and stored items; the full source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Visible object labels, incidental printed material, room appearance and file order do not date the photograph. July 6, 2019 on EFTA00000001 was not transferred to this separate PDF. Native sparse/garbled text remains unchanged; no embedded-camera metadata or external source-family linkage was examined, and location, ownership and object identities were not independently authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00000041",
+          "native_text_sha256": "e13ec0632e233642761bb21c8bb78fdca3d18a30672547c7086722912bd3acd1"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00000050",
+      "dataset": 1,
+      "source_sha256": "5ee63341f8e85b621a1a8c2bdd761a3428d51a9d1c7966ee2d7b3531dee67b42",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00000050",
+      "notes": "Single-page photograph showing framed pictures and a table; the full source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Visible object labels, incidental printed material, room appearance and file order do not date the photograph. July 6, 2019 on EFTA00000001 was not transferred to this separate PDF. Native sparse/garbled text remains unchanged; no embedded-camera metadata or external source-family linkage was examined, and location, ownership and object identities were not independently authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00000050",
+          "native_text_sha256": "cd636a24ccf0acbfc8100a668f73ba3e91226e626688656d6c0e92f363c982ce"
+        }
+      ]
+    }
+  ]
+}
