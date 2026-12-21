@@ -138,7 +138,9 @@ The submission ZIP includes the 53 page texts, their labels, the Python code, re
 
 6. Rebuild the charts, report and submission ZIP: python build_report.py
 
-An internet connection is needed to install the packages, but the study can then run offline. A second run in the recorded environment produced identical scores and predictions. The README provides full setup instructions, and the results folder records the settings and verification details.
+After package installation, the study runs offline. A second run reproduced the scores and predictions exactly.
+
+[Download the submission ZIP from the public GitHub repository.](https://github.com/jorgeguiragossian/Epstein_Files/raw/refs/heads/main/school-project/submission/Epstein_NLP_Final_Project.zip)
 
 ## 10. Conclusions
 

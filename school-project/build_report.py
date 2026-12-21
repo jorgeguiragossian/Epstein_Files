@@ -111,7 +111,11 @@ def main():
     para('4. Run the classification experiments: python run_experiments.py. This saves the predictions and scores in the results folder.')
     para('5. Check the study files and testing setup: python -m unittest discover -s . -p test_study.py')
     para('6. Rebuild the charts, report and submission ZIP: python build_report.py')
-    para('An internet connection is needed to install the packages, but the study can then run offline. A second run in the recorded environment produced identical scores and predictions. The README provides full setup instructions, and the results folder records the settings and verification details.')
+    para('After package installation, the study runs offline. A second run reproduced the scores and predictions exactly.')
+    zip_url='https://github.com/jorgeguiragossian/Epstein_Files/raw/refs/heads/main/school-project/submission/Epstein_NLP_Final_Project.zip'
+    zip_label='Download the submission ZIP from the public GitHub repository.'
+    md.append(f'[{zip_label}]({zip_url})\n')
+    story.append(Paragraph(f'<link href="{html.escape(zip_url,quote=True)}" color="#176a9b"><u>{zip_label}</u></link>',styles['BodyStudy']))
     heading('10. Conclusions')
     para('This study turns the existing document viewer into a bounded, reproducible supervised NLP experiment. On the fixed grouped evaluation, a compact cleaned bag-of-words model was the strongest NB variant, while the combined linear SVM scored highest overall. More features were not automatically better. The most useful outcome is a traceable baseline and concrete failure modes for future data collection, rather than a claim of readiness for all Epstein Files documents.')
     heading('References and assistance disclosure')
