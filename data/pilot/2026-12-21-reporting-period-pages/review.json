@@ -1,0 +1,763 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-21",
+  "method": "Codex editorial source review of the top 18% and bottom 20% of every PDF page, rendered at scale 1.8. All 94 printed page-number/total pairs checked in order; repeated period headings and the twelve previously reviewed cover intervals compared. Page membership only, not full-page content, financial fields, identities or independent authentication.",
+  "date_role_source": {
+    "path": "data/pilot/2026-12-20-wave-23/table-date-role-reviews.json",
+    "sha256": "9baa13d3a87f90c71a397d0fb76fc05fc1c46c90e7664ddc8220ac1dabf312a8"
+  },
+  "reviews": [
+    {
+      "file_id": "EFTA01291697",
+      "source_sha256": "5ab7ed4b6ba9358048a050be6a1f1c768fb73f842ff5480d8451f2dfef32f0c8",
+      "pdf_pages": 94,
+      "scope": "Twelve contiguous monthly statement components covering PDF pages 1–94. Includes each component’s disclosures and terms. Source periods do not restrict individual transactions or establish a primary issue date. Native/OCR errors and prior quality-review limits remain unchanged.",
+      "components": [
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-12-01",
+          "period_end": "2015-12-31",
+          "pdf_page_start": 1,
+          "pdf_page_end": 9
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-11-01",
+          "period_end": "2015-11-30",
+          "pdf_page_start": 10,
+          "pdf_page_end": 17
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-10-01",
+          "period_end": "2015-10-31",
+          "pdf_page_start": 18,
+          "pdf_page_end": 25
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-09-01",
+          "period_end": "2015-09-30",
+          "pdf_page_start": 26,
+          "pdf_page_end": 34
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-08-01",
+          "period_end": "2015-08-31",
+          "pdf_page_start": 35,
+          "pdf_page_end": 42
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-07-01",
+          "period_end": "2015-07-31",
+          "pdf_page_start": 43,
+          "pdf_page_end": 49
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-06-01",
+          "period_end": "2015-06-30",
+          "pdf_page_start": 50,
+          "pdf_page_end": 58
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-05-01",
+          "period_end": "2015-05-31",
+          "pdf_page_start": 59,
+          "pdf_page_end": 65
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-04-01",
+          "period_end": "2015-04-30",
+          "pdf_page_start": 66,
+          "pdf_page_end": 72
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-03-01",
+          "period_end": "2015-03-31",
+          "pdf_page_start": 73,
+          "pdf_page_end": 80
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-02-01",
+          "period_end": "2015-02-28",
+          "pdf_page_start": 81,
+          "pdf_page_end": 87
+        },
+        {
+          "role": "statement_reporting_period",
+          "period_start": "2015-01-01",
+          "period_end": "2015-01-31",
+          "pdf_page_start": 88,
+          "pdf_page_end": 94
+        }
+      ],
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "printed_page": 1,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 1 of 9",
+          "native_text_sha256": "99dd9127791fdfb9b9972b0dd1b4038656e4ad1dc4025baf45e268d9a6f792fe"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": 2,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 2 of 9",
+          "native_text_sha256": "2f8442580ea0a7cee212e0886b681f4dd4d6cbe09deb5b1ebf84c0a9c6c31df7"
+        },
+        {
+          "pdf_page": 3,
+          "printed_page": 3,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 3 of 9",
+          "native_text_sha256": "f6f9aad12fd56f6ca19faca2a9a308a19d43b873d3d935685b3ab61d432a2c76"
+        },
+        {
+          "pdf_page": 4,
+          "printed_page": 4,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 4 of 9",
+          "native_text_sha256": "1d58ccddb146cb61e8b787c9608dca17cec48cc8d65fe13d73184ff1fadcc3f2"
+        },
+        {
+          "pdf_page": 5,
+          "printed_page": 5,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 5 of 9",
+          "native_text_sha256": "70f348109b4302bfa381d890e24cb9d6d6266f9fa22667b099ac6915aa119ce3"
+        },
+        {
+          "pdf_page": 6,
+          "printed_page": 6,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 6 of 9",
+          "native_text_sha256": "e3aa2682ea03de3c2a218a58396a9e7b6a7e61372a2b9a0a08f7abd6650dfba8"
+        },
+        {
+          "pdf_page": 7,
+          "printed_page": 7,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 7 of 9",
+          "native_text_sha256": "292bde028665c32337badae0760878e7b895dcd03239f2c16847785973b72f7b"
+        },
+        {
+          "pdf_page": 8,
+          "printed_page": 8,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 8 of 9",
+          "native_text_sha256": "8f8412dddf033e25c82b5be95ea088d86b0f590901bf4610886f2aa9b4f09ee4"
+        },
+        {
+          "pdf_page": 9,
+          "printed_page": 9,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 9 of 9",
+          "native_text_sha256": "758a6cd4800eec79e5ee67c9508bc9ec7410ed3a65c584a936ea8844f9703006"
+        },
+        {
+          "pdf_page": 10,
+          "printed_page": 1,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 1 of 8",
+          "native_text_sha256": "bc5b608c3cdb4059f1279fc954cdd86ac0137b9b45daaf2315e10e01146d1c34"
+        },
+        {
+          "pdf_page": 11,
+          "printed_page": 2,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 2 of 8",
+          "native_text_sha256": "025e05fcf4f67aa1009cae0f11dc7fc2d704a8e8ffa377ee6eab3aef8fa17d15"
+        },
+        {
+          "pdf_page": 12,
+          "printed_page": 3,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 3 of 8",
+          "native_text_sha256": "f78c665a17c19a7899a7203b342dfe847043b6143fd2865fbbb373d5cb37606e"
+        },
+        {
+          "pdf_page": 13,
+          "printed_page": 4,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 4 of 8",
+          "native_text_sha256": "75f4cf3b87797ad632a72c07123d59b141adafde0352c8aa404749a4758453b2"
+        },
+        {
+          "pdf_page": 14,
+          "printed_page": 5,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 5 of 8",
+          "native_text_sha256": "4a6fd20c7e92550cf863b105dc8f9ca572d0a916fe9e354b116f85e81bc4f393"
+        },
+        {
+          "pdf_page": 15,
+          "printed_page": 6,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 6 of 8",
+          "native_text_sha256": "dbfb3f2116fee410443aa402fed16d9ebf71e8f224103796af352be9ca8ecda1"
+        },
+        {
+          "pdf_page": 16,
+          "printed_page": 7,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 7 of 8",
+          "native_text_sha256": "9e4782f0a2bf6ed80582ca436b90ac7501dcae35cd317947726ef3bed8e858d0"
+        },
+        {
+          "pdf_page": 17,
+          "printed_page": 8,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 8 of 8",
+          "native_text_sha256": "672cee7fe0120f934e57f429bafa0f9ba44f4ea5e74934c93e51d16a37e7557c"
+        },
+        {
+          "pdf_page": 18,
+          "printed_page": 1,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 1 of 8",
+          "native_text_sha256": "fdc0a86f6f872736fbba051df1d22646372e55d9bd4eb4ab6ffd2d97f60bec71"
+        },
+        {
+          "pdf_page": 19,
+          "printed_page": 2,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 2 of 8",
+          "native_text_sha256": "c3f2a400a5b3841437ccf32e05f94acd25ebbdbf3ed57e48d0515dc9f9b4caf6"
+        },
+        {
+          "pdf_page": 20,
+          "printed_page": 3,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 3 of 8",
+          "native_text_sha256": "9f6dd1fd0c82feb99d2b1fc86a726922d5dee628570ae9cd449be4d3c30875f1"
+        },
+        {
+          "pdf_page": 21,
+          "printed_page": 4,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 4 of 8",
+          "native_text_sha256": "883b90d43a41308c0804a362b556a53ac2c3f8dbab70bcc8b05ddc4851860d39"
+        },
+        {
+          "pdf_page": 22,
+          "printed_page": 5,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 5 of 8",
+          "native_text_sha256": "6af5ebd48c288c90b246d11e73ec451d5d70aa1b3569b55d2ab1ddfa86ccc7da"
+        },
+        {
+          "pdf_page": 23,
+          "printed_page": 6,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 6 of 8",
+          "native_text_sha256": "af619c7c3704f55209baf9bc5a75814ab16ca652151043a4399c745afe5543dd"
+        },
+        {
+          "pdf_page": 24,
+          "printed_page": 7,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 7 of 8",
+          "native_text_sha256": "52a7124ef83aef685452c9b1e44583316f87f296a5aadf5bdfb4a8e93a69b56e"
+        },
+        {
+          "pdf_page": 25,
+          "printed_page": 8,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 8 of 8",
+          "native_text_sha256": "ce975efefebee5f2fc9306fcfc9b90748716efa37cff9686bd0b65c09505ae18"
+        },
+        {
+          "pdf_page": 26,
+          "printed_page": 1,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 1 of 9",
+          "native_text_sha256": "e4affe3ab1435514824b2963da9eed10218584bc9db754522417cc62e8c1fa5d"
+        },
+        {
+          "pdf_page": 27,
+          "printed_page": 2,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 2 of 9",
+          "native_text_sha256": "7339c67de7c243dcc591005734b1e18e1738c75a566b684f33d35418ff21941e"
+        },
+        {
+          "pdf_page": 28,
+          "printed_page": 3,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 3 of 9",
+          "native_text_sha256": "a84a6a8b1b052344d9d03061129c0ba69a1c8654d247e34d243d1fafba556d4c"
+        },
+        {
+          "pdf_page": 29,
+          "printed_page": 4,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 4 of 9",
+          "native_text_sha256": "ba913f58b2aa71b210ed38190cb9f1a62ced23ecbf28a7bc04d1d41d3f39f8b7"
+        },
+        {
+          "pdf_page": 30,
+          "printed_page": 5,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 5 of 9",
+          "native_text_sha256": "3b2a7a79dc5c5a123b4be28662e2b255b5e8c51514a29e8cd03940c3fb8ae164"
+        },
+        {
+          "pdf_page": 31,
+          "printed_page": 6,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 6 of 9",
+          "native_text_sha256": "8d84fb764a8b0d08089c4a85d73484416d95cef795afa7a2bbb079a64327dfaa"
+        },
+        {
+          "pdf_page": 32,
+          "printed_page": 7,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 7 of 9",
+          "native_text_sha256": "49994cd97ac840c2c88f9eded433e2bddb2aec4db7878ce1b5b7c555d12b35e8"
+        },
+        {
+          "pdf_page": 33,
+          "printed_page": 8,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 8 of 9",
+          "native_text_sha256": "e33ef1952bd608ad28da82d8cdee036c109546b3ae1aebd1f8d3fdd423bdfda6"
+        },
+        {
+          "pdf_page": 34,
+          "printed_page": 9,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 9 of 9",
+          "native_text_sha256": "8f8d57ecedc51ce0744c9bb27d1d435ef58f8fa93ff07a1a45c62d90062aeb62"
+        },
+        {
+          "pdf_page": 35,
+          "printed_page": 1,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 1 of 8",
+          "native_text_sha256": "cea14a92f3c215a346871a7ea465f897334c7d45102c4a31288a16ae0a44676f"
+        },
+        {
+          "pdf_page": 36,
+          "printed_page": 2,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 2 of 8",
+          "native_text_sha256": "22bdcdd3b3f536399212466fc51dbaa8828ce4b22bef5fe66fd8cf0398a047c8"
+        },
+        {
+          "pdf_page": 37,
+          "printed_page": 3,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 3 of 8",
+          "native_text_sha256": "b73c50a0a0ac4a33bf0e83814c402a9652ba4e649ff5285f2a96b33701164bf8"
+        },
+        {
+          "pdf_page": 38,
+          "printed_page": 4,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 4 of 8",
+          "native_text_sha256": "5a1045d11cdf7326f90602ee09a7bd6a242db33b2e40e60368f4f250b3ef7ee4"
+        },
+        {
+          "pdf_page": 39,
+          "printed_page": 5,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 5 of 8",
+          "native_text_sha256": "b2964fbfc6acf7f695f1cfdbed535b692268ba552489ec848d6e8ba347fc9a94"
+        },
+        {
+          "pdf_page": 40,
+          "printed_page": 6,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 6 of 8",
+          "native_text_sha256": "06733ceeea588a194a15b633a488b7836108d6ba17973afe6242b7346d4ccfcb"
+        },
+        {
+          "pdf_page": 41,
+          "printed_page": 7,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 7 of 8",
+          "native_text_sha256": "354563bddd8395ca5157206b1cb9151176486c2b670f176bbdf5a1e6944f1e0e"
+        },
+        {
+          "pdf_page": 42,
+          "printed_page": 8,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 8 of 8",
+          "native_text_sha256": "f9005a8ebbd9a6dc3f6f5b9b7e9e07968de1c9ffeb78f9188d8fbe2e3e96290f"
+        },
+        {
+          "pdf_page": 43,
+          "printed_page": 1,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 1 of 7",
+          "native_text_sha256": "3c3eb72402a1ed564c9751adc7750a47d6cb6af86a0e4768384beecd46227371"
+        },
+        {
+          "pdf_page": 44,
+          "printed_page": 2,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 2 of 7",
+          "native_text_sha256": "06526dd16a332102846345a03d35e579d2e72a3f42df3246ccf5568259a2c435"
+        },
+        {
+          "pdf_page": 45,
+          "printed_page": 3,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 3 of 7",
+          "native_text_sha256": "4b9a5c6ba8ca3ad07e68aa6857e402ba06a3785d6b559a4ba270d5cd83d9fa1f"
+        },
+        {
+          "pdf_page": 46,
+          "printed_page": 4,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 4 of 7",
+          "native_text_sha256": "98e5281e3ac639d255079097700276de78e41e57a2c77c3339fbefbc512a54af"
+        },
+        {
+          "pdf_page": 47,
+          "printed_page": 5,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 5 of 7",
+          "native_text_sha256": "c4314fbb51adb06e2d0bfa2e25cff442fa83f7336f80ed72bf1e11a9690debd4"
+        },
+        {
+          "pdf_page": 48,
+          "printed_page": 6,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 6 of 7",
+          "native_text_sha256": "dcbdd0d8e80b896fec7da3f9682d7fa442b0c32108e4e48b10c61b9ffe3380dc"
+        },
+        {
+          "pdf_page": 49,
+          "printed_page": 7,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 7 of 7",
+          "native_text_sha256": "229b3cd82eb48d6b9202ec080af300e23f16122e48945d2ab74b31d26c60f012"
+        },
+        {
+          "pdf_page": 50,
+          "printed_page": 1,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 1 of 9",
+          "native_text_sha256": "0760a25459ef0378f514a46fa678ac111b3e9caf9a8f6d1d32e2263e0ffd3d61"
+        },
+        {
+          "pdf_page": 51,
+          "printed_page": 2,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 2 of 9",
+          "native_text_sha256": "c32fbaeb849fefbe9136b6314f31db60c6a085b7d8c9a80c45a75a406e6493a5"
+        },
+        {
+          "pdf_page": 52,
+          "printed_page": 3,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 3 of 9",
+          "native_text_sha256": "44db96038669e02f552446c5f80de9bd82a8c37994cb4fd22de38dbba2dfb400"
+        },
+        {
+          "pdf_page": 53,
+          "printed_page": 4,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 4 of 9",
+          "native_text_sha256": "766fd1ae5d52cf241ae121b46b52fd8e0d27449666b96b5b9c923ca221f4df5d"
+        },
+        {
+          "pdf_page": 54,
+          "printed_page": 5,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 5 of 9",
+          "native_text_sha256": "ad2584bd628ed39b8450aef1fb70803eb15ff88990987b03a3ab492464e20356"
+        },
+        {
+          "pdf_page": 55,
+          "printed_page": 6,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 6 of 9",
+          "native_text_sha256": "d28800edeb4591a39a9402f910d800df7c990b44badb3ce0abae8f722c5abc21"
+        },
+        {
+          "pdf_page": 56,
+          "printed_page": 7,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 7 of 9",
+          "native_text_sha256": "71d1cc6cd7a3d161fda7d02973ea4616b68deb40b43075dd490c78c2f8e4c4ab"
+        },
+        {
+          "pdf_page": 57,
+          "printed_page": 8,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 8 of 9",
+          "native_text_sha256": "7af52a1b37272ec1d8e8617cc12df6af95656554816dc5845de23b9d6a9024d4"
+        },
+        {
+          "pdf_page": 58,
+          "printed_page": 9,
+          "printed_total": 9,
+          "source_visible_pagination": "Page 9 of 9",
+          "native_text_sha256": "2ddf9451cc6790e8e7f3abafc182906f702cd90f5d1f2cbbe29992657a095148"
+        },
+        {
+          "pdf_page": 59,
+          "printed_page": 1,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 1 of 7",
+          "native_text_sha256": "5e3b87aaf7aa404224f323ddf4ee2abc4e2a7589e831e5b808397f95ce739d21"
+        },
+        {
+          "pdf_page": 60,
+          "printed_page": 2,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 2 of 7",
+          "native_text_sha256": "2dd563fdd363b9054a50488cd076614876683219d538d0a05d7a4a789e2259ca"
+        },
+        {
+          "pdf_page": 61,
+          "printed_page": 3,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 3 of 7",
+          "native_text_sha256": "15f0fc73819c1195e08a639c380afe52aaeda106219efbd09bc6a6258fe03128"
+        },
+        {
+          "pdf_page": 62,
+          "printed_page": 4,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 4 of 7",
+          "native_text_sha256": "4575ff6cd7fb09f48c86ae49a702d9114e955934a6d179d937aedc064c19f04c"
+        },
+        {
+          "pdf_page": 63,
+          "printed_page": 5,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 5 of 7",
+          "native_text_sha256": "aad0fe6929f1af30a8eb99c57d2abf329479005a8625b55e9c04754d194cedff"
+        },
+        {
+          "pdf_page": 64,
+          "printed_page": 6,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 6 of 7",
+          "native_text_sha256": "6397cc045177bec6d4bb14c62b6fe5171b646fa43aca3dfd70a5715cffdaa795"
+        },
+        {
+          "pdf_page": 65,
+          "printed_page": 7,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 7 of 7",
+          "native_text_sha256": "e391e6716f4d9b17f8dfaef7ab1b397c26c7627d333f5700927cc38ee9ebaa9c"
+        },
+        {
+          "pdf_page": 66,
+          "printed_page": 1,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 1 of 7",
+          "native_text_sha256": "c2f9082b90cf373cc0a7ad6613c61e068dcab710146782959b54086326a4cb57"
+        },
+        {
+          "pdf_page": 67,
+          "printed_page": 2,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 2 of 7",
+          "native_text_sha256": "12435053d40cf51f2df4eaf69fa5717c0acbf17b7a88230a1a0b746117b08ad8"
+        },
+        {
+          "pdf_page": 68,
+          "printed_page": 3,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 3 of 7",
+          "native_text_sha256": "0494509ab870f83922aa85c704c3ac5be89047f715e0ada84c9855aaf7b54b6a"
+        },
+        {
+          "pdf_page": 69,
+          "printed_page": 4,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 4 of 7",
+          "native_text_sha256": "149b7ae46fffd7a8b8eaf9feae4e285f8fb43aba6bdfe21a41b0c3ea054a31b4"
+        },
+        {
+          "pdf_page": 70,
+          "printed_page": 5,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 5 of 7",
+          "native_text_sha256": "cad246f87dbc8d5c23442d1ebbcb546ab304b95b8c0ade17c86b90133d82b470"
+        },
+        {
+          "pdf_page": 71,
+          "printed_page": 6,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 6 of 7",
+          "native_text_sha256": "aa34c9a63d76be2369ff0aae8aafa576153f0316ce022f53fcc673b3acfa7808"
+        },
+        {
+          "pdf_page": 72,
+          "printed_page": 7,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 7 of 7",
+          "native_text_sha256": "594d90b64db246a6638b20a6e3d897eed0d0df5a5ec0a26e24cba9a939431daf"
+        },
+        {
+          "pdf_page": 73,
+          "printed_page": 1,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 1 of 8",
+          "native_text_sha256": "ab08437ba62ad31832888634f324bb249e69fd3a0c4e63c382608fe3e7b419bf"
+        },
+        {
+          "pdf_page": 74,
+          "printed_page": 2,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 2 of 8",
+          "native_text_sha256": "fe48e689b55e0f6036b4eb1ced4dd0b78a3a547004a08c6fc4b348818fb88667"
+        },
+        {
+          "pdf_page": 75,
+          "printed_page": 3,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 3 of 8",
+          "native_text_sha256": "4dbd6e60c7c866a86915cefaffd85e1b9e86f01525a32dab62e9d400a3605513"
+        },
+        {
+          "pdf_page": 76,
+          "printed_page": 4,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 4 of 8",
+          "native_text_sha256": "69011b6953956989dec6109a228a39597f542e1880fcdd664b64053a1ee03f56"
+        },
+        {
+          "pdf_page": 77,
+          "printed_page": 5,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 5 of 8",
+          "native_text_sha256": "40c9358dae40a1dd842ca261a96b1adc046aea0a9f38fe8f2dcd4e73f972d567"
+        },
+        {
+          "pdf_page": 78,
+          "printed_page": 6,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 6 of 8",
+          "native_text_sha256": "3550bcc123f8323d869563e6b967d526c84613c1b2cb9ed5953a428d79b1ed1c"
+        },
+        {
+          "pdf_page": 79,
+          "printed_page": 7,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 7 of 8",
+          "native_text_sha256": "64b19536ff8ef1a59dbcd18eabc0b8a729a94cc7dd83b9903603be2e3ee6a75d"
+        },
+        {
+          "pdf_page": 80,
+          "printed_page": 8,
+          "printed_total": 8,
+          "source_visible_pagination": "Page 8 of 8",
+          "native_text_sha256": "2ade840dbdf7b549642b10409911869fde2bddbcca35a98e132a4f8101a64fa1"
+        },
+        {
+          "pdf_page": 81,
+          "printed_page": 1,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 1 of 7",
+          "native_text_sha256": "5c12608513546f543dba7a9690002b4f099dcf3f98a3fb328523d5d51070270e"
+        },
+        {
+          "pdf_page": 82,
+          "printed_page": 2,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 2 of 7",
+          "native_text_sha256": "b74cf5a7b2e52222713861446500baf62fcc93d61d5dc12041df42c7a4780154"
+        },
+        {
+          "pdf_page": 83,
+          "printed_page": 3,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 3 of 7",
+          "native_text_sha256": "529359c3d932ddf0a33b01cdb2429e54f8bfcc7860cd7e75173bd925aabbbc02"
+        },
+        {
+          "pdf_page": 84,
+          "printed_page": 4,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 4 of 7",
+          "native_text_sha256": "09d43a6cc983780a962962942dc0970cc5d5a34682c29f05a79162d167d807ed"
+        },
+        {
+          "pdf_page": 85,
+          "printed_page": 5,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 5 of 7",
+          "native_text_sha256": "7f03b1376c4b084340cffcfa2a07e35eba6b996bb54d303e452adee9c1fb32ae"
+        },
+        {
+          "pdf_page": 86,
+          "printed_page": 6,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 6 of 7",
+          "native_text_sha256": "857de630922b7151083f4ff868a384d20a5b3fa8076826f1320d32745633d6bf"
+        },
+        {
+          "pdf_page": 87,
+          "printed_page": 7,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 7 of 7",
+          "native_text_sha256": "9bb3faf9c0c9a2a8e58604252c0d270f9f85985122e1d8c59ab8648aed58dff1"
+        },
+        {
+          "pdf_page": 88,
+          "printed_page": 1,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 1 of 7",
+          "native_text_sha256": "64372d6bf7c3ad20e1cbc4d90202166b6c8cbebc87356846ef3f23aa2018e739"
+        },
+        {
+          "pdf_page": 89,
+          "printed_page": 2,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 2 of 7",
+          "native_text_sha256": "4505ec36e18b2cc31b4ea34d8a3935898e9e548ef953c070a0d943c8bbd0a37d"
+        },
+        {
+          "pdf_page": 90,
+          "printed_page": 3,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 3 of 7",
+          "native_text_sha256": "2325546f13d9112ec525b0e2f37fdac449835e1f8b30a8dbfe54cc9917ccaeeb"
+        },
+        {
+          "pdf_page": 91,
+          "printed_page": 4,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 4 of 7",
+          "native_text_sha256": "956b06a0d4f8dece170d7ebbc5779ba9df6f3c5f7c43d4f44b2c10e919c8d828"
+        },
+        {
+          "pdf_page": 92,
+          "printed_page": 5,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 5 of 7",
+          "native_text_sha256": "30bd086ce89b8edbe2107cdf0f193a6858076d03ca67022ddfac1481f12d3836"
+        },
+        {
+          "pdf_page": 93,
+          "printed_page": 6,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 6 of 7",
+          "native_text_sha256": "9adf60a00d6b536de4e950430a0fa3b611bd63fb98fe8ba63b784ff3106c6753"
+        },
+        {
+          "pdf_page": 94,
+          "printed_page": 7,
+          "printed_total": 7,
+          "source_visible_pagination": "Page 7 of 7",
+          "native_text_sha256": "dfd82f062fee9f23e3712308ae5141f638994ab1da979b2d0c3fe72a00580548"
+        }
+      ]
+    }
+  ]
+}

@@ -91,6 +91,31 @@ class CatalogTests(unittest.TestCase):
                       {'period_from':'2020-02-01','period_to':'2020-01-01'}):
             with self.subTest(query=query),self.assertRaises(ValueError):self.catalog.search(**query)
 
+    def test_scoped_period_search_intersects_text_person_and_primary_filters(self):
+        # Isolated copy keeps this test independent of the shared fixture's order.
+        with tempfile.TemporaryDirectory() as folder:
+            db=Path(folder)/'scoped.sqlite'
+            with closing(sqlite3.connect(self.db)) as source, closing(sqlite3.connect(db)) as c:
+                source.backup(c)
+                observations=[dict(role='statement_reporting_period',period_start=f'2020-{month:02d}-01',
+                    period_end=f'2020-{month:02d}-28',pdf_page=number,
+                    page_scope=dict(pdf_page_start=number,pdf_page_end=number))
+                    for month,number in [(1,1),(2,2)]]
+                c.execute('INSERT INTO document_reviews VALUES (?,?)',('EFTA00000001',json.dumps(dict(date_observations=observations))))
+                c.commit()
+            catalog=viewer.Catalog(db)
+            query=dict(period_from='2020-02-01',period_to='2020-02-28')
+            result=catalog.search(q='EFTA00000001',**query)
+            self.assertEqual(result['results'][0]['matching_pages'],[2])
+            self.assertEqual(result['results'][0]['first_page'],2)
+            self.assertEqual(result['period_scope'],dict(reviewed_page_documents=1,whole_document_fallback_documents=0))
+            self.assertEqual(catalog.search(q='Bob',**query)['total_documents'],0)
+            self.assertEqual(catalog.search(person='bob-person',**query)['total_documents'],0)
+            self.assertEqual(catalog.search(q='continued',person='alice-example',dataset='1',date_from='2019-06-18',date_to='2019-06-18',**query)['total_matching_pages'],1)
+            self.assertEqual(catalog.search(q='continued',dataset='2',**query)['total_documents'],0)
+            fallback=catalog.search(q='EFTA00000003',period_to='2020-01-31')
+            self.assertEqual(fallback['results'][0]['reporting_period_scope']['mode'],'whole_document_fallback')
+
     def test_search_groups_pages_and_links_to_first_match(self):
         response = self.catalog.search('New York')
         self.assertEqual(response['total_documents'],1)

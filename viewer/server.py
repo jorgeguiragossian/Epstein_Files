@@ -19,12 +19,14 @@ try:
     from .wordcloud import build_word_index,word_cloud,reviewed_periods
     from .timeframes import validate_briefs,timeframe_index,select_timeframe
     from .batches import load_expansions,load_expansion_dates,merge_catalog
+    from .period_pages import attach_page_scopes,select_period_pages,scope_counts
 except ImportError:
     from email_parser import build_email_catalog,review_page
     from email_coverage import review_coverage
     from wordcloud import build_word_index,word_cloud,reviewed_periods
     from timeframes import validate_briefs,timeframe_index,select_timeframe
     from batches import load_expansions,load_expansion_dates,merge_catalog
+    from period_pages import attach_page_scopes,select_period_pages,scope_counts
 
 ROOT = Path(__file__).resolve().parents[1]
 PILOT = ROOT / 'data/pilot/2026-11-01'
@@ -153,6 +155,17 @@ def build_index(pilot=PILOT, database=DB):
             reviews[key] = review
     if len({m['file_id'] for m, item, extracted, pdf in prepared}) != len(prepared):
         raise ValueError('Duplicate document identifiers across batches')
+    if pilot.resolve() == PILOT.resolve():
+        registry=load(ROOT/'data/pilot/viewer-batches.json')
+        pinned=registry['reporting_period_page_scopes']
+        review_path=(ROOT/pinned['path']).resolve()
+        if not review_path.is_relative_to(ROOT/'data/pilot') or hashlib.sha256(review_path.read_bytes()).hexdigest()!=pinned['sha256']:
+            raise ValueError('Reporting-period page review changed.')
+        scope_review=load(review_path)
+        parent=scope_review['date_role_source'];parent_path=(ROOT/parent['path']).resolve()
+        if not parent_path.is_relative_to(ROOT/'data/pilot') or hashlib.sha256(parent_path.read_bytes()).hexdigest()!=parent['sha256']:
+            raise ValueError('Reporting-period parent evidence changed.')
+        attach_page_scopes(prepared,scope_review)
     people=load(pilot/'people.json')['people']
     validate_people(people,prepared)
     database.parent.mkdir(parents=True, exist_ok=True)
@@ -302,18 +315,18 @@ class Catalog:
         if period_to:iso_day(period_to,'Reporting-period end')
         if period_from and period_to and period_from>period_to:
             raise ValueError('Reporting-period start must be on or before end.')
+        period_scopes={}
         if period_from or period_to:
             eligible=[]
             with self.connect() as c:
-                for row in c.execute('SELECT document_id,payload FROM document_reviews'):
-                    observations=json.loads(row['payload']).get('date_observations',[])
-                    if any(o['role'] in ('statement_reporting_period','transaction_reporting_period')
-                           and o.get('period_start') and o.get('period_end')
-                           and (not period_from or o['period_end']>=period_from)
-                           and (not period_to or o['period_start']<=period_to) for o in observations):
-                        eligible.append(row['document_id'])
-            where.append('d.id IN ('+','.join('?' for _ in eligible)+')' if eligible else '0')
-            params.extend(eligible)
+                for row in c.execute('SELECT document_id,payload,page_count FROM document_reviews JOIN documents ON documents.id=document_id'):
+                    periods=reviewed_periods(dict(page_count=row['page_count'],source_quality_review=json.loads(row['payload'])))
+                    allowed,selection=select_period_pages(periods,range(1,row['page_count']+1),period_from,period_to)
+                    if not allowed:continue
+                    period_scopes[row['document_id']]=selection
+                    eligible.append('(d.id=? AND p.number IN ('+','.join('?' for _ in allowed)+'))')
+                    params.extend([row['document_id'],*sorted(allowed)])
+            where.append('('+' OR '.join(eligible)+')' if eligible else '0')
         person_forms=[]
         if person:
             with self.connect() as c:
@@ -370,11 +383,14 @@ class Catalog:
                 if row['id'] not in groups:
                     groups[row['id']] = {k:row[k] for k in ('id','dataset','page_count','low_text_pages','bytes','date_count','email_headers','date_status','primary_date','date_type')}
                     groups[row['id']].update(first_page=row['number'], snippet=snippet(row['text'], person_forms+words), matching_pages=[])
+                    if period_scopes:groups[row['id']]['reporting_period_scope']=period_scopes[row['id']]
                 groups[row['id']]['matching_pages'].append(row['number'])
         documents = list(groups.values())
         page_size = 15
-        return {'query':q, 'total_documents':len(documents), 'total_matching_pages':hit_pages,
+        result={'query':q, 'total_documents':len(documents), 'total_matching_pages':hit_pages,
             'page':page, 'page_size':page_size, 'results':documents[(page-1)*page_size:page*page_size]}
+        if period_from or period_to:result['period_scope']=scope_counts([r['reporting_period_scope'] for r in documents])
+        return result
 
     def document(self, document_id, page=1):
         with self.connect() as c:

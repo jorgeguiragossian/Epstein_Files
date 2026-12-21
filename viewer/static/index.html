@@ -43,7 +43,7 @@
         <p id="date-coverage" class="date-coverage">Primary-date review covers part of the collection. Ranges use the reviewed primary date, not every date mentioned in the text.</p>
         <details class="evidence"><summary>Filter by reviewed reporting period</summary>
           <div class="date-filters"><label for="period-from">Reporting period overlaps from<input id="period-from" type="date" name="period_from"></label><label for="period-to">Reporting period overlaps through<input id="period-to" type="date" name="period_to"></label><button type="button" id="clear-periods" class="text-button">Clear reporting period</button></div>
-          <p class="date-coverage">Matches documents whose reviewed reporting period overlaps these inclusive bounds. Coverage is partial; as-of dates and transaction dates alone do not qualify. Primary-date and other filters also apply. This filter affects document search; word clouds and timeframe briefs still use primary dates.</p>
+          <p class="date-coverage">Matches reviewed reporting periods using inclusive bounds. Reviewed statement page ranges limit matching pages; otherwise results label a whole-PDF fallback because boundaries are unreviewed. As-of dates and transaction dates alone do not qualify. Other filters also apply. Word analysis offers its own reporting-period mode; timeframe briefs use primary dates.</p>
         </details>
       </form>
       <div class="content-grid">

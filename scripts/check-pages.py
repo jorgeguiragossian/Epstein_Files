@@ -67,6 +67,23 @@ paths+=['/api/documents/EFTA00009794?page=2','/api/documents/EFTA01262782?page=2
 paths+=['/api/documents/EFTA00006104?page=3','/api/documents/EFTA00008863?page=4','/api/documents/EFTA00008870?page=4','/api/documents/EFTA00009654?page=3','/api/documents/EFTA00009658?page=5','/api/search?q=EFTA00008863&date_from=2021-03-29&date_to=2021-03-29','/api/search?q=EFTA00009654&date_from=2021-11-24&date_to=2021-11-24','/api/search?q=EFTA00009658&date_from=2019-07-25&date_to=2019-07-25','/api/search?q=EFTA00008863&date_from=2002-10-07&date_to=2002-10-07','/api/search?q=EFTA00008870&date_from=2005-04-11&date_to=2005-04-11','/api/search?q=EFTA00009658&date_from=2019-07-24&date_to=2019-07-24']
 paths+=['/api/documents/EFTA00003948?page=3','/api/documents/EFTA00004051?page=4','/api/documents/EFTA00006371?page=2','/api/documents/EFTA00008417','/api/documents/EFTA00008441','/api/search?q=EFTA00003948&date_status=uncertain','/api/search?q=EFTA00008441&date_status=uncertain','/api/search?q=EFTA00003948&date_from=2020-07-27&date_to=2020-07-27','/api/search?q=EFTA00008417&date_from=2019-08-12&date_to=2019-08-12']
 paths+=['/api/documents/EFTA01262895?page=2','/api/documents/EFTA01263093?page=3','/api/documents/EFTA01263093?page=9','/api/search?q=EFTA01263093&date_from=2020-06-26&date_to=2020-06-26','/api/search?q=EFTA01262895&date_from=2019-07-12&date_to=2019-07-12','/api/search?q=EFTA01263093&date_from=2019-07-06&date_to=2019-07-06','/api/search?q=EFTA01263093&date_from=2020-07-06&date_to=2020-07-06','/api/timeframes?date_from=2020-06-26&date_to=2020-06-26']
+# Page-scoped periods: inclusive edges, open bounds, union and filter intersections.
+for extra in ['period_from=2015-01-31&period_to=2015-01-31',
+              'period_from=2015-02-01&period_to=2015-02-01',
+              'period_from=2015-01-31&period_to=2015-02-01',
+              'period_to=2015-01-31', 'period_from=2015-12-31',
+              'period_to=2014-12-31', 'period_from=2015-02-01&period_to=2015-02-28&person=jeffrey-epstein',
+              'period_from=2015-02-01&period_to=2015-02-28&date_status=uncertain',
+              'period_from=2015-02-01&period_to=2015-02-28&date_from=2015-01-01']:
+    paths.append('/api/search?q=EFTA01291697&'+extra)
+for query in ['date_from=2015-01-31&date_to=2015-02-01', 'date_to=2015-01-31',
+              'date_from=2015-02-01&date_to=2015-02-28&person=jeffrey-epstein',
+              'date_from=2015-02-01&date_to=2015-02-28&exclude=bank']:
+    paths.append('/api/words?date_basis=reporting_period&'+query)
+for month, first, last in [(1,88,94),(2,81,87),(12,1,9)]:
+    result=catalog.search(q='EFTA01291697',period_from=f'2015-{month:02d}-01',period_to=f'2015-{month:02d}-01')
+    assert result['results'][0]['matching_pages']==list(range(first,last+1))
+    assert result['results'][0]['reporting_period_scope']['mode']=='reviewed_pages'
 for path in paths:
     url=urlsplit(path);q={k:v[0] for k,v in parse_qs(url.query).items()}
     if url.path=='/api/overview':result=catalog.overview()

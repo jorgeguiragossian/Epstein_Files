@@ -16,6 +16,15 @@ def get(path):
 def main():
     overview = get('/api/overview')
     assert overview['documents'] == 265 and overview['pages'] == 3434
+    for month,first,last in [(1,88,94),(2,81,87),(12,1,9)]:
+        result=get(f'/api/search?q=EFTA01291697&period_from=2015-{month:02d}-01&period_to=2015-{month:02d}-01')
+        assert result['results'][0]['matching_pages']==list(range(first,last+1))
+        assert result['period_scope']==dict(reviewed_page_documents=1,whole_document_fallback_documents=0)
+    fallback=get('/api/search?q=EFTA01288154&period_from=2018-12-31&period_to=2018-12-31')
+    assert fallback['results'][0]['reporting_period_scope']['mode']=='whole_document_fallback'
+    cloud=get('/api/words?date_basis=reporting_period&date_from=2015-02-01&date_to=2015-02-28')
+    assert cloud['period_scope']['reviewed_page_documents']==1
+    assert all(81<=source['page']<=87 for term in cloud['terms'] for source in term['sources'] if source['file_id']=='EFTA01291697')
     warrant=get('/api/documents/EFTA01263093')['date_review']
     assert warrant['primary_date']=='2020-06-26' and warrant['date_type']=='court_order' and warrant['inspected_pdf_pages']==list(range(1,10))
     faint=get('/api/documents/EFTA01262895')['date_review']
@@ -272,7 +281,8 @@ def main():
     reporting=get('/api/words?date_basis=reporting_period')
     assert (reporting['eligible_reporting_period_documents'],reporting['excluded_without_reviewed_period'],reporting['selected_documents'])==(12,253,12)
     selected=get('/api/words?date_basis=reporting_period&date_from=2015-11-30&date_to=2015-11-30')
-    assert (selected['selected_documents'],selected['selected_pages'])==(4,103)
+    assert (selected['selected_documents'],selected['selected_pages'])==(4,17)
+    assert selected['period_scope']==dict(reviewed_page_documents=1,whole_document_fallback_documents=3)
     assert {s['file_id'] for term in selected['terms'] for s in term['sources']}=={'EFTA01280951','EFTA01285837','EFTA01285834','EFTA01291697'}
     assert get('/api/words?date_basis=reporting_period&date_from=2015-12-01&date_to=2015-12-01')['selected_documents']==1
     assert get('/api/documents/EFTA00039826')['date_review']['date_type']=='letter'

@@ -416,5 +416,9 @@
       },
       "date_role_mode": "table_date_roles_v1"
     }
-  ]
+  ],
+  "reporting_period_page_scopes": {
+    "path": "data/pilot/2026-12-21-reporting-period-pages/review.json",
+    "sha256": "610e995e0ac053889f582bd41137d3719b18b6a3a31beae21aa41a3c9e06a0f3"
+  }
 }

@@ -11,7 +11,7 @@ const api=context.window.PilotStatic;
 for(const item of golden){
  const actual=JSON.parse(JSON.stringify(api.dispatch(data,item.path)));
  if(item.path.startsWith('/api/search')){
-  const clean=x=>({total_documents:x.total_documents,total_matching_pages:x.total_matching_pages,results:x.results.map(r=>({id:r.id,matching_pages:r.matching_pages,first_page:r.first_page,date_status:r.date_status,primary_date:r.primary_date}))});
+  const clean=x=>({total_documents:x.total_documents,total_matching_pages:x.total_matching_pages,...(x.period_scope?{period_scope:x.period_scope}:{}),results:x.results.map(r=>({id:r.id,matching_pages:r.matching_pages,first_page:r.first_page,date_status:r.date_status,primary_date:r.primary_date,...(r.reporting_period_scope?{reporting_period_scope:r.reporting_period_scope}:{})}))});
   assert.deepEqual(clean(actual),clean(item.result),item.path);
  }else assert.deepEqual(actual,item.result,item.path);
 }

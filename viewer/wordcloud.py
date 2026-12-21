@@ -3,6 +3,10 @@ import re
 import unicodedata
 from collections import Counter
 from datetime import date
+try:
+    from .period_pages import reviewed_periods,select_period_pages,scope_counts
+except ImportError:
+    from period_pages import reviewed_periods,select_period_pages,scope_counts
 
 STOP=set('''the and for that this with from are was were have has had not but you your our their they them she his her him who what when where which will would could should can may shall into about after before also any all each more most some such than then there these those been being its itself here how out over under very well does did doing said say says just only other same through upon within without please thank thanks dear regards sincerely subject sent date mailto http https www com org net pdf page pages mon tue wed thu fri sat sun monday tuesday wednesday thursday friday saturday sunday january february march april june july august september october november december jan feb mar apr jun jul aug sep oct nov dec am pm est edt utc gmt efta sdny gm'''.split())
 STAMP=re.compile(r'^\s*(?:EFTA\S*|(?:SDNY|GM)[_\s]\S*|\d+)\s*$',re.I)
@@ -17,19 +21,6 @@ def frequencies(text):
     # Digit-bearing IDs and artifacts must not become partial words.
     words=re.findall(r'\b[a-z]{3,}\b',text)
     return dict(sorted(Counter(w for w in words if w not in STOP).items()))
-
-
-def reviewed_periods(doc):
-    result=[]
-    for observation in doc.get('source_quality_review',{}).get('date_observations',[]):
-        if observation['role'] not in ('statement_reporting_period','transaction_reporting_period'):
-            continue
-        start=observation.get('period_start');end=observation.get('period_end')
-        if not start or not end:continue
-        if date.fromisoformat(start).isoformat()!=start or date.fromisoformat(end).isoformat()!=end or start>end:
-            raise ValueError('Invalid reviewed reporting period.')
-        result.append(dict(start=start,end=end,pdf_page=observation.get('pdf_page')))
-    return result
 
 
 def build_word_index(documents):
@@ -65,9 +56,12 @@ def word_cloud(index,people,date_from='',date_to='',dataset='',person='',exclude
         within=[r for r in periods if any((not date_from or p['end']>=date_from) and (not date_to or p['start']<=date_to) for p in r['reporting_periods'])]
     else:
         within=[r for r in dated if (not date_from or r['primary_date']>=date_from) and (not date_to or r['primary_date']<=date_to)]
+    scopes=[]
     for doc in within:
-        selected=[p for p in doc['pages'] if not person or person in p['people']]
+        allowed,selection=select_period_pages(doc.get('reporting_periods',[]),[p['number'] for p in doc['pages']],date_from,date_to) if date_basis=='reporting_period' else (None,None)
+        selected=[p for p in doc['pages'] if (allowed is None or p['number'] in allowed) and (not person or person in p['people'])]
         if not selected:continue
+        if selection:scopes.append(selection)
         documents+=1;pages+=len(selected)
         for page in selected:
             for term,count in page['terms'].items():
@@ -76,5 +70,5 @@ def word_cloud(index,people,date_from='',date_to='',dataset='',person='',exclude
     terms=[dict(term=term,count=count,documents=len({r['file_id'] for r in sources[term]}),sources=sorted(sources[term],key=lambda r:(r['file_id'],r['page']))) for term,count in sorted(totals.items(),key=lambda item:(-item[1],item[0]))[:50]]
     result=dict(version=index['version'],stop_words=index['stop_words'],scope_documents=len(scope),eligible_dated_documents=len(dated),excluded_without_reviewed_date=len(scope)-len(dated),documents_in_date_range=len(within),selected_documents=documents,selected_pages=pages,total_tokens=sum(totals.values()),distinct_terms=len(totals),terms=terms)
     if date_basis=='reporting_period':
-        result.update(date_basis=date_basis,eligible_reporting_period_documents=len(periods),excluded_without_reviewed_period=len(scope)-len(periods),documents_in_period_range=len(within))
+        result.update(date_basis=date_basis,eligible_reporting_period_documents=len(periods),excluded_without_reviewed_period=len(scope)-len(periods),documents_in_period_range=len(within),period_scope=scope_counts(scopes))
     return result
