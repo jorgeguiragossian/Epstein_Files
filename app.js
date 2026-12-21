@@ -101,10 +101,11 @@ function renderResults() {
     badges.append(node('span','badge date-badge',result.primary_date ? `${result.primary_date} · ${dateTypes[result.date_type]}` : dateLabels[result.date_status]));
     if (result.low_text_pages) badges.append(node('span', 'badge review', `${result.low_text_pages} low-text ${result.low_text_pages === 1 ? 'page' : 'pages'}`));
     if (result.email_headers) badges.append(node('span', 'badge', `${result.email_headers} email header ${result.email_headers === 1 ? 'candidate' : 'candidates'}`));
-    if (state.q||state.person) badges.append(node('span', 'badge', `${result.matching_pages.length} matching ${result.matching_pages.length === 1 ? 'page' : 'pages'}`));
+    if (state.q||state.person||state.periodFrom||state.periodTo) badges.append(node('span', 'badge', `${result.matching_pages.length} matching ${result.matching_pages.length === 1 ? 'page' : 'pages'}`));
+    if(result.reporting_period_scope)badges.append(node('span','badge',result.reporting_period_scope.mode==='reviewed_pages'?'Reviewed statement pages':'Whole PDF · page ranges unreviewed'));
     button.append(head, meta, excerpt, badges);
     button.addEventListener('click', () => {
-      state.matches = state.q||state.person ? result.matching_pages : [];
+      state.matches = state.q||state.person||state.periodFrom||state.periodTo ? result.matching_pages : [];
       openDocument(result.id, result.first_page, true);
     });
     $('#results').append(button);
@@ -139,8 +140,9 @@ async function search({ resetPage = true, keepReader = false } = {}) {
     state.results = result.results;
     renderResults();
     $('#results-title').textContent = selectedPerson ? `Mentions: ${selectedPerson.label}` : state.q ? 'Search results' : state.dataset ? `Dataset ${String(state.dataset).padStart(2, '0')}` : 'Pilot documents';
-    $('#results-status').textContent = `${format(result.total_documents)} ${result.total_documents === 1 ? 'document' : 'documents'}${state.q||state.person ? ` · ${format(result.total_matching_pages)} matching ${result.total_matching_pages===1?'page':'pages'}` : ' in the pilot sample'} · ordered by dataset and file ID`;
+    $('#results-status').textContent = `${format(result.total_documents)} ${result.total_documents === 1 ? 'document' : 'documents'}${state.q||state.person||state.periodFrom||state.periodTo ? ` · ${format(result.total_matching_pages)} matching ${result.total_matching_pages===1?'page':'pages'}` : ' in the pilot sample'} · ordered by dataset and file ID`;
     if(state.periodFrom||state.periodTo)$('#results-status').textContent+=' · reviewed reporting-period overlap';
+    if(result.period_scope)$('#results-status').textContent+=` · ${result.period_scope.reviewed_page_documents} with reviewed page ranges; ${result.period_scope.whole_document_fallback_documents} whole-PDF fallback (page ranges unreviewed)`;
     $('#reset').hidden = !state.q && !state.dataset && !state.person && state.quality === 'all' && !state.dateFrom && !state.dateTo && !state.periodFrom && !state.periodTo && state.dateStatus==='all';
     const maxPage = Math.max(1, Math.ceil(result.total_documents / result.page_size));
     $('#result-page').textContent = `Page ${state.resultPage} of ${maxPage}`;
@@ -243,7 +245,9 @@ async function openDocument(id, page, focus = false) {
     const review = record.date_review;
     const primary = $('#primary-date');
     primary.append(node('strong','',review.primary_date ? `${review.primary_date} · ${dateTypes[review.date_type]}` : dateLabels[review.status]));
-    primary.append(node('p','',review.notes));
+    const pageReview=record.source_quality_review?.reporting_period_page_review;
+    if(pageReview)primary.append(node('p','evidence-note','Current reporting-period behavior: searches and word analysis use the reviewed statement page ranges. The earlier date-review note below records the behavior before that boundary review. The primary date remains unchanged.'));
+    primary.append(node('p','',`${pageReview?'Earlier primary-date review: ':''}${review.notes}`));
     if (review.evidence_page) {
       const evidence = node('button','text-button',`View date evidence · PDF page ${review.evidence_page} ↗`);
       evidence.type='button';
@@ -281,13 +285,15 @@ async function openDocument(id, page, focus = false) {
         panel.append(node('p','evidence-note','Observed starts are not complete component segmentation. No primary date or verified legal status is assigned.'));
       }
       const roles={application_signature_date:'Application signature date',court_order_signature_date:'Court order signature date',form_version_marker:'Form / version marker',document_year:'Document year',preliminary_print_timestamp:'Preliminary print timestamp',planned_settlement_date:'Planned settlement date',statement_reporting_period:'Statement reporting period',portfolio_as_of_date:'Portfolio as-of date',transaction_reporting_period:'Transaction reporting period',handwritten_date_unresolved:'Handwritten date · unresolved'};
-      if(quality.date_role_review_scope)panel.append(node('p','evidence-note',quality.date_role_review_scope));
+      if(quality.date_role_review_scope)panel.append(node('p','evidence-note',`${quality.reporting_period_page_review?'Earlier date-role review scope: ':''}${quality.date_role_review_scope}`));
+      if(quality.reporting_period_page_review)panel.append(node('p','evidence-note',`Statement page ranges reviewed: ${quality.reporting_period_page_review.component_count} components. ${quality.reporting_period_page_review.scope} ${quality.reporting_period_page_review.method}`));
       const details=node('details','evidence');details.append(node('summary','',`Date roles & source evidence (${quality.date_observations.length})`));
       for(const observation of quality.date_observations){
         const section=node('div','');
         const reading=observation.period_start?`${observation.period_start} through ${observation.period_end}`:observation.normalized_day||observation.source_year||'No primary-date assignment';
         section.append(node('h4','',`${roles[observation.role]||observation.role} · ${reading}`));
-        if(observation.note)section.append(node('p','',observation.note));
+        if(observation.note)section.append(node('p','',`${observation.page_scope?'Earlier date-review note: ':''}${observation.note}`));
+        if(observation.page_scope){const scope=observation.page_scope;section.append(node('p','evidence-note',`Reviewed statement component: PDF pages ${scope.pdf_page_start}–${scope.pdf_page_end}. Period search and word analysis use these complete pages, not individual transaction dates.`));for(const number of [...new Set([scope.pdf_page_start,scope.pdf_page_end])]){const edge=node('button','text-button',`View component boundary · PDF page ${number} ↗`);edge.type='button';edge.addEventListener('click',()=>openDocument(id,number));section.append(edge);}}
         section.append(node('blockquote','',observation.native_quote));
         const button=node('button','text-button',`View role evidence · PDF page ${observation.pdf_page} ↗`);button.type='button';
         button.addEventListener('click',()=>openDocument(id,observation.pdf_page));section.append(button);details.append(section);
@@ -387,7 +393,7 @@ async function init() {
     await search({ resetPage: false, keepReader: true });
     if (initialDocument) {
       const result = state.results.find((r) => r.id === initialDocument);
-      state.matches = (state.q||state.person) && result ? result.matching_pages : [];
+      state.matches = (state.q||state.person||state.periodFrom||state.periodTo) && result ? result.matching_pages : [];
       await openDocument(initialDocument, initialPage);
     }
   } catch (error) {
