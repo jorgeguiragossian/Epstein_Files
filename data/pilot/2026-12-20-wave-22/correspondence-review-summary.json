@@ -1,0 +1,18 @@
+{
+  "candidate_occurrences": 7,
+  "reviewed_candidates": 7,
+  "unreviewed_candidates": 0,
+  "body_partitions": 7,
+  "header_status_counts": {
+    "redacted_or_native_layout_errors": 7
+  },
+  "boundary_status_counts": {
+    "scoped_lossless_partition": 7
+  },
+  "unique_messages": null,
+  "contact_rankings_ready": false,
+  "public_site_integration": false,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "scope": "Seven occurrences reviewed and seven retained bodies losslessly partitioned. Undetected inline quote, cross-page body, damaged quote separator, attachment/header continuation and signatures preserved; no unique/contact/identity/primary-date verification."
+}

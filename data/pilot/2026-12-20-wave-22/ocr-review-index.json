@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Three flagged PDFs; three full first-page local OCR attempts. Zero native replacements or literal readings; all six source pages compared, not repaired transcripts.",
+  "reviews": [
+    {
+      "file_id": "EFTA00083354",
+      "review_file": "ocr-review-EFTA00083354.json",
+      "review_sha256": "ea33ae5cd14868407fee436f998d66a4b3535d352b7b71346e7d5688adc21075"
+    },
+    {
+      "file_id": "EFTA00083989",
+      "review_file": "ocr-review-EFTA00083989.json",
+      "review_sha256": "697755620681cfa3dbd6e29ea91f2018837953eab4af9d69e9fac5d97d36c200"
+    },
+    {
+      "file_id": "EFTA00085769",
+      "review_file": "ocr-review-EFTA00085769.json",
+      "review_sha256": "69c2e3f69dece5acf2b14cded1b251871a837eb1242f3056d05be32123e60c44"
+    }
+  ]
+}

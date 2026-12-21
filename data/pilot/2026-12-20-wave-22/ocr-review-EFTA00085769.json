@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA00085769",
+  "dataset": 9,
+  "source_sha256": "37834d892be1201945277a913c61a0a63a6113cfee0905cd0f58cc82c7d2e723",
+  "native_extraction_sha256": "648e3890a09e3fd9b62d3f5f25f33a95007fcf297c6c3fd20410c3e6deaf5b55",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison,no external service or complete transcript repair.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA00085769-page-1-r0.png",
+      "image_sha256": "0169fc376679e40f181f99054c14337a37b383bd76b11ad4f781205c11731604",
+      "result_path": "extractions/ocr-review/EFTA00085769-page-1-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "86a6d1e1840a10f5fc1e06a5584ed16d3fd265e3349dcb68c41d1e34925b272d",
+      "recognized_lines": 22,
+      "recognized_characters": 706,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "1852aa1c5a9f76b526e0a594da78b6713bd5c6e1bbcaf86f80fe50597364d1b5",
+      "finding": "OCR drops recipient/Cc labels and time digits, separates Date label, reorders redaction-adjacent body fragments and still changes filename punctuation. No reliable attachment/header reconstruction or native replacement accepted; attachment not independently acquired."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA00085769-editorial-readings.json",
+    "sha256": "d9a0086241a4038a5ea61fc05f865d84d67f90820a8f80e0ca09939b8bff271a"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Header/body displacement, scanned-form corruption and redactions retained",
+    "No authenticated identities,contacts,account opening,ownership,records receipt or service",
+    "Email/quoted/form/fax-style/filename dates require separate adjudication",
+    "Undetected inline quote remains within parent parser body"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private;findings and source hashes only."
+}

@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "method": "Same-assistant source/native review of all five correspondence PDF pages and complete detected bodies, plus the one-page scanned form; three local OCR assessments. Not independent authentication.",
+  "scope": "Seven occurrences reviewed and seven retained bodies losslessly partitioned. Undetected inline quote, cross-page body, damaged quote separator, attachment/header continuation and signatures preserved; no unique/contact/identity/primary-date verification.",
+  "reviews": [
+    {
+      "file_id": "EFTA00082132",
+      "source_sha256": "953b160cf8ab000680beefc77f95c719800ad4298bf03655a81f6210dd1a1136",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "7e01a71094f83e85597e87a31a8935335c39048bddb74c659a9fa7b3195b2178",
+      "record_id": "b92e3c744ab847ce2a20",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and source renders; three bounded local OCR assessments include the separate scanned form",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Three detected occurrences across two pages. A fourth visible quoted header begins native line16 with From lacking a colon and remains inside the line9 parent; its header/prose is marked inline quote without fabricating a parser occurrence. Last detected header ends page1 and body/signature continues page2. Native redaction-edge fragments retained without identity reconstruction. Scheduling requests and subpoena/production statements do not independently verify calls, compliance, records received or relationships. Dates not adjudicated.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "4c8c684c75ecc96e3a5c22baded903b6199f5b152de7ec2fabd5627054f66a15",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "aef64fa4a860aca85d07219a44dc64beabd5ac4f08489a3a262827a13aceec52"
+        }
+      ],
+      "spans": [
+        {
+          "id": "b92e3c744ab847ce2a20-span-1",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 7,
+          "kind": "authored_text_candidate",
+          "text_sha256": "7992aec9bc997305ad8e3db7d27a9a2c6ff034e65a69539869366b2babe4c6ab"
+        },
+        {
+          "id": "b92e3c744ab847ce2a20-span-2",
+          "page": 1,
+          "line_start": 8,
+          "line_end": 8,
+          "kind": "signature",
+          "text_sha256": "11dfba8f980e7ce31e5de46e0d0bb05246dee4e9ce923cc145ec0f661d608269"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00082132",
+      "source_sha256": "953b160cf8ab000680beefc77f95c719800ad4298bf03655a81f6210dd1a1136",
+      "source_page": 1,
+      "source_line": 9,
+      "visible_fingerprint": "b23d2d12038f6b26e0664a74b2de8bc748d7eb6b22248249502634202e8f97b0",
+      "record_id": "c91cee5a1d6d0588320a",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and source renders; three bounded local OCR assessments include the separate scanned form",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Three detected occurrences across two pages. A fourth visible quoted header begins native line16 with From lacking a colon and remains inside the line9 parent; its header/prose is marked inline quote without fabricating a parser occurrence. Last detected header ends page1 and body/signature continues page2. Native redaction-edge fragments retained without identity reconstruction. Scheduling requests and subpoena/production statements do not independently verify calls, compliance, records received or relationships. Dates not adjudicated.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "ecb6ebf056809ab6433c0b5d552563ebfc063f0546a9d35736d6222b8b915ed9",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "aef64fa4a860aca85d07219a44dc64beabd5ac4f08489a3a262827a13aceec52"
+        }
+      ],
+      "spans": [
+        {
+          "id": "c91cee5a1d6d0588320a-span-1",
+          "page": 1,
+          "line_start": 14,
+          "line_end": 14,
+          "kind": "authored_text_candidate",
+          "text_sha256": "1951f8a83196c69de3c00a9708082b23a73bd24a778b2128de523f7386716046"
+        },
+        {
+          "id": "c91cee5a1d6d0588320a-span-2",
+          "page": 1,
+          "line_start": 15,
+          "line_end": 15,
+          "kind": "signature",
+          "text_sha256": "11dfba8f980e7ce31e5de46e0d0bb05246dee4e9ce923cc145ec0f661d608269"
+        },
+        {
+          "id": "c91cee5a1d6d0588320a-span-3",
+          "page": 1,
+          "line_start": 16,
+          "line_end": 21,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "e9fae0db6853c4fd7065a5977edfc4b8ad66d2837cc62b7a5b8ae486e2082e3b"
+        },
+        {
+          "id": "c91cee5a1d6d0588320a-span-4",
+          "page": 1,
+          "line_start": 22,
+          "line_end": 30,
+          "kind": "inline_quote",
+          "text_sha256": "53e63b25b3c60cb8c379594fc6b1077be62004c1232ace263bdc89691f72c248"
+        },
+        {
+          "id": "c91cee5a1d6d0588320a-span-5",
+          "page": 1,
+          "line_start": 31,
+          "line_end": 31,
+          "kind": "signature",
+          "text_sha256": "c868f2fe40825f25afdefb547c2af3fd73634089470d88e401bf8c1ba794c380"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00082132",
+      "source_sha256": "953b160cf8ab000680beefc77f95c719800ad4298bf03655a81f6210dd1a1136",
+      "source_page": 1,
+      "source_line": 32,
+      "visible_fingerprint": "25cadddbafc3efd3e2e6dd03877d8887e16778c1b6119491f0421ce1d5e99689",
+      "record_id": "95f234e0036f1ade8f5c",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and source renders; three bounded local OCR assessments include the separate scanned form",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Three detected occurrences across two pages. A fourth visible quoted header begins native line16 with From lacking a colon and remains inside the line9 parent; its header/prose is marked inline quote without fabricating a parser occurrence. Last detected header ends page1 and body/signature continues page2. Native redaction-edge fragments retained without identity reconstruction. Scheduling requests and subpoena/production statements do not independently verify calls, compliance, records received or relationships. Dates not adjudicated.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "29ce7a2e5a53136fddbe935a613bec44b6edbf34095dc20036673cf289324735",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "aef64fa4a860aca85d07219a44dc64beabd5ac4f08489a3a262827a13aceec52"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "bb06f895de08caca0e9737fe9bfcd72ed0b0e690d7e0aeb99a0f455bac6fe917"
+        }
+      ],
+      "spans": [
+        {
+          "id": "95f234e0036f1ade8f5c-span-1",
+          "page": 2,
+          "line_start": 1,
+          "line_end": 2,
+          "kind": "authored_text_candidate",
+          "text_sha256": "6d0f5c84a8dbcb19daa4afd4d622a0458c7da99dbe1b465f48a38b0286258839"
+        },
+        {
+          "id": "95f234e0036f1ade8f5c-span-2",
+          "page": 2,
+          "line_start": 3,
+          "line_end": 5,
+          "kind": "signature",
+          "text_sha256": "e8ba1650f8b3ed875b7d65f10d8576752c914239a124ab4dce571cf608df6837"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00083354",
+      "source_sha256": "a0aa6aaf105e4bd51104e7199929ca52bc42955f44b4f2b2a48c30d4e9291ade",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "5df2e6f230742ceba2bbd66491c378e5c01568e47dbd8eee68b561dac5719571",
+      "record_id": "551df8187ef4d77b4dc2",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and source renders; three bounded local OCR assessments include the separate scanned form",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Two detected occurrences. Damaged original-message separator at line6 remains in outer parsed body and is marked quote-header material. Quoted request is separate detected occurrence. Native weekday/redaction-edge errors preserved. Search-status statement does not prove records absent or requested interrogatories exist. No participant reconstruction or source requests executed; dates not adjudicated.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "2bee4e95bec630a88033d44acebdfddc456ace353a196b1560b096c23baed0b0",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "8a44edc93d88a087620b7411592fd910514e41a52248e03667c03424c9d4e034"
+        }
+      ],
+      "spans": [
+        {
+          "id": "551df8187ef4d77b4dc2-span-1",
+          "page": 1,
+          "line_start": 5,
+          "line_end": 5,
+          "kind": "authored_text_candidate",
+          "text_sha256": "31fa1dfcb00e921aac839a3495a8854f8bb1c0de08bf85c129764d41cf3c5c3e"
+        },
+        {
+          "id": "551df8187ef4d77b4dc2-span-2",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 6,
+          "kind": "inline_quote_header_only",
+          "text_sha256": "1b8bf5c0251b3c102e612dfea15a9d8f257252dd32289fd458afc153fa36730a"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00083354",
+      "source_sha256": "a0aa6aaf105e4bd51104e7199929ca52bc42955f44b4f2b2a48c30d4e9291ade",
+      "source_page": 1,
+      "source_line": 7,
+      "visible_fingerprint": "1c4bfd78c65459d247c4214afe755b1bc06d28b5ce38b4d3a23da12b2877f28a",
+      "record_id": "17d59b4799a4043501c6",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and source renders; three bounded local OCR assessments include the separate scanned form",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Two detected occurrences. Damaged original-message separator at line6 remains in outer parsed body and is marked quote-header material. Quoted request is separate detected occurrence. Native weekday/redaction-edge errors preserved. Search-status statement does not prove records absent or requested interrogatories exist. No participant reconstruction or source requests executed; dates not adjudicated.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "91452344f8a7e37e73445fc61d91cc34f95d03bf9790c614f35e1094ea0a3ab7",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "8a44edc93d88a087620b7411592fd910514e41a52248e03667c03424c9d4e034"
+        }
+      ],
+      "spans": [
+        {
+          "id": "17d59b4799a4043501c6-span-1",
+          "page": 1,
+          "line_start": 11,
+          "line_end": 11,
+          "kind": "authored_text_candidate",
+          "text_sha256": "91452344f8a7e37e73445fc61d91cc34f95d03bf9790c614f35e1094ea0a3ab7"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00084759",
+      "source_sha256": "ffe9c6fcacb5b31fa4c08561279e7c8fd7023fc54402477ec0faef4e669d3778",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "5c3b874d35beb1dfa2930997527db72f249dee0e62a725456c7a683b66492941",
+      "record_id": "eab3efd19f50284f61b2",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and source renders; three bounded local OCR assessments include the separate scanned form",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Importance row is header continuation; substantive planned-contact statement and mobile signature separated. Planned interviews/contact are not verified completed actions or contact relationships. Native redaction-edge artifacts preserved. Dates not adjudicated.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "7bfb983380a55530afb547c390195a6ace6a7b6556d07f489972505401ab3701",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "6f17bfc66bbd3682fda69108c4b9382008b42ced2fa52e87f2fdf160a334906b"
+        }
+      ],
+      "spans": [
+        {
+          "id": "eab3efd19f50284f61b2-span-1",
+          "page": 1,
+          "line_start": 5,
+          "line_end": 5,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "97f355e676d382c3da3f854db4d9b56b60dfd33dfc88abded8cff7c078dd757b"
+        },
+        {
+          "id": "eab3efd19f50284f61b2-span-2",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 6,
+          "kind": "authored_text_candidate",
+          "text_sha256": "d0c45ea9cb63cf83d73898388143de0dd80f246e3bdb128be754b589404cbdf3"
+        },
+        {
+          "id": "eab3efd19f50284f61b2-span-3",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 7,
+          "kind": "signature",
+          "text_sha256": "77a97713cd8ce3bb179238ff8147eca20f4ad59fcd3041c6cbf5d49317110343"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00085769",
+      "source_sha256": "37834d892be1201945277a913c61a0a63a6113cfee0905cd0f58cc82c7d2e723",
+      "source_page": 1,
+      "source_line": 1,
+      "visible_fingerprint": "0b842f413cb326e57e54efc1abbd862788b9c740aea617bf8dcfc659c672ea32",
+      "record_id": "189837bb8d8cbf3742e1",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "scope": "All detected source/header/body pages compared with native UTF-8 and source renders; three bounded local OCR assessments include the separate scanned form",
+      "review_status": "source_assisted_editorial_review",
+      "header_status": "redacted_or_native_layout_errors",
+      "boundary_status": "scoped_lossless_partition",
+      "date_status": "not_adjudicated",
+      "unique_message_verified": false,
+      "contact_count_eligible": false,
+      "notes": "Attachment filename retained as header continuation rather than authored prose, followed by request/body and institutional signature. Referenced attachment was not acquired or authenticated; filename day is not adjudicated as email date. Records/service request does not verify service, receipt or record contents. Redactions remain unavailable; contact instructions not executed. Dates not adjudicated.",
+      "coverage": "detected_header_and_body_pages",
+      "detected_body_sha256": "65afb97356e1d76373b93918618a1ec24477ff04c3d63f632040f7d5d0f6ea48",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "1852aa1c5a9f76b526e0a594da78b6713bd5c6e1bbcaf86f80fe50597364d1b5"
+        }
+      ],
+      "spans": [
+        {
+          "id": "189837bb8d8cbf3742e1-span-1",
+          "page": 1,
+          "line_start": 6,
+          "line_end": 6,
+          "kind": "uncertain_header_continuation",
+          "text_sha256": "9f80bf5de1522bb2bedca0c2ab3663dc55f3826a011a391a56bee13e827adf8f"
+        },
+        {
+          "id": "189837bb8d8cbf3742e1-span-2",
+          "page": 1,
+          "line_start": 7,
+          "line_end": 12,
+          "kind": "authored_text_candidate",
+          "text_sha256": "54d48b076eaa0e16a48d1781362afa4d9132cf13b4064ed582513656bcc153e1"
+        },
+        {
+          "id": "189837bb8d8cbf3742e1-span-3",
+          "page": 1,
+          "line_start": 13,
+          "line_end": 18,
+          "kind": "signature",
+          "text_sha256": "056cccf1dd9f1cf492f6a2fe5688348e32fd053208374aca2d8bebaf827110fa"
+        }
+      ]
+    }
+  ]
+}
