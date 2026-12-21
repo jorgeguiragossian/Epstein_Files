@@ -164,6 +164,4 @@ Separately, the Epstein Files viewer, which I built to help users explore the co
 
 6. [Scikit-learn: LinearSVC documentation](https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html). Linear support vector machine classifier.
 
-7. Course materials: Final_Project.pdf and Grading_Rubric.pdf. Provided for this project; no public link.
-
 Assistance disclosure: Codex assisted with design, source-page annotation, code, experiment execution, analysis and drafting.

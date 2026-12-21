@@ -132,7 +132,6 @@ def main():
         ('NLTK: Naive Bayes classifier documentation','https://www.nltk.org/api/nltk.classify.naivebayes.html',''),
         ('Scikit-learn: StratifiedGroupKFold documentation','https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html','Grouped training/testing splits.'),
         ('Scikit-learn: LinearSVC documentation','https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html','Linear support vector machine classifier.'),
-        ('Course materials: Final_Project.pdf and Grading_Rubric.pdf',None,'Provided for this project; no public link.'),
     ]
     for number,(label,url,note) in enumerate(references,1):
         md.append(f'{number}. '+(f'[{label}]({url})' if url else label)+(f'. {note}' if note else '.')+'\n')
