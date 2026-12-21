@@ -48,5 +48,3 @@ The archive contains the reproducible study, not the original PDFs or private so
 Best observed NLTK NB: cleaned 500 unigrams, pooled macro-F1 **0.560**, accuracy **0.642**. Combined linear SVM: macro-F1 **0.796**, accuracy **0.811**. These are exploratory results on one fixed grouped split, with no independent final test set. Larger/combined feature sets did not consistently help NB.
 
 Annotation is **AI-assisted editorial source review by Codex**, not independent human ground truth. The 53 pages were purposively selected, not randomly sampled. The 25 source/style groups produce uneven folds, with only four financial families. These scores do not estimate performance on the entire DOJ release. No claim about guilt, identities or factual truth follows from genre labels.
-
-Before submission, the student should read and understand the code/report, spot-check annotations using their source URLs, confirm the custom feature is distinct from the specific labs, add any course identification required by the instructor, and follow the course's assistance-disclosure rules. The report explicitly discloses Codex's role.
