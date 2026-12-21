@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "source_batch": "data/pilot/2026-11-01",
+  "reviewed_on": "2026-12-21",
+  "backlog_checkpoint": "data/pilot/2026-12-21-backlog-dates-09-completion/date-review-backlog.json",
+  "backlog_checkpoint_sha256": "07f11a4d8dad256f4f2daec0e0065175b39b926b543f5356c297457072699066",
+  "published_baseline_sha256": "4569cdfe2ba1105f579cbbb33a17959e78c5bce03d2e1a812b07a775487a5737",
+  "prior_consolidated_date_reviews_sha256": "265bed5c8d549dd656d62dcff52aefd7c58bc6779282aac5ac097aad5904a8fc",
+  "prior_review_count": 83,
+  "consolidated_base_date_reviews_sha256": "18c06c1858d16f80bdba89a0e7e906ef48f98ae7acb132f496b980ca0eb97623",
+  "source_files": [
+    {
+      "file_id": "EFTA00003159",
+      "dataset": 2,
+      "pdf_pages": 1,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds02-EFTA00003159.pdf",
+      "source_sha256": "c2206cab22a85d33acb0f4b6d84276be2c0e525c796026cb6c15acb632571343",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds02-EFTA00003159.json",
+      "native_extraction_sha256": "b2ea5b5628419849bf3c3c18b612bb7afaeb1102fb95e403abac982da493df17",
+      "page_text_sha256": {
+        "1": "34840e5218406204a7af0487f2577de33df87f460fdaf9ea089381a3e4a55657"
+      },
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "regional_pages": []
+    },
+    {
+      "file_id": "EFTA00003167",
+      "dataset": 2,
+      "pdf_pages": 1,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds02-EFTA00003167.pdf",
+      "source_sha256": "57175786db9054820710adc9aa933566759378c9983cf68f2064e7789c3999a5",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds02-EFTA00003167.json",
+      "native_extraction_sha256": "4f6f09a74966ad1ee507e03730549ea595fabafe2f36b84d33ac86ef64abd667",
+      "page_text_sha256": {
+        "1": "ee24ee17d84bc9ed6b61fb2a5e50d771f9c2db10e307eef11448ac0d3548ffb1"
+      },
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "regional_pages": []
+    },
+    {
+      "file_id": "EFTA00003175",
+      "dataset": 2,
+      "pdf_pages": 1,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds02-EFTA00003175.pdf",
+      "source_sha256": "0ea7039676c188b2a08c57f34905268275d7f0abed0ab9e9acec034ddcf01fac",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds02-EFTA00003175.json",
+      "native_extraction_sha256": "a81b4ebed70dd2f3c206daaa3024f39ea9d1a3f3ad4148fb439b3dc0ae5dacf0",
+      "page_text_sha256": {
+        "1": "95b48f5bf027bbe0e4c14b9451dbe36cc4adeb28755ee724effd920987744f57"
+      },
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "regional_pages": []
+    },
+    {
+      "file_id": "EFTA00003183",
+      "dataset": 2,
+      "pdf_pages": 1,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds02-EFTA00003183.pdf",
+      "source_sha256": "ee1ed7b3424f514cf33f5fb88ddbc01d88ae7a3e6773dd936daceb2f9fe46d91",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds02-EFTA00003183.json",
+      "native_extraction_sha256": "2d1aa41db9df2c9bf49e7ce6941908c1beb2bce91fc07abb370eeb33105f8267",
+      "page_text_sha256": {
+        "1": "5eb34eaa96ecb11311becc535e70b0262bd49a7d2479d5d95fe9520306f9298e"
+      },
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "regional_pages": []
+    },
+    {
+      "file_id": "EFTA00003191",
+      "dataset": 2,
+      "pdf_pages": 1,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds02-EFTA00003191.pdf",
+      "source_sha256": "6d961e6c54e5f08fe8eff5515b608ebb7728b9941b7a70758ecb725f9cc1a99e",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds02-EFTA00003191.json",
+      "native_extraction_sha256": "317196e557ac5dd3c9701a4f6ac28de9c39f2c2a19ac62ae015da9172c806bc8",
+      "page_text_sha256": {
+        "1": "0446dcfa3882ba60237152f54cf2c9abb79a67f1e0c8c7c4e3021ecf310f31a6"
+      },
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "regional_pages": []
+    },
+    {
+      "file_id": "EFTA00003199",
+      "dataset": 2,
+      "pdf_pages": 1,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds02-EFTA00003199.pdf",
+      "source_sha256": "de6cfe9f3c160884f4ab7ff7b50da9ae6b0487b9e360a7e16ee4ebe8f59997c1",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds02-EFTA00003199.json",
+      "native_extraction_sha256": "ddc45c0b56658585f0d9ef8e1a2f6a8e1c706933540efe31f9b08804d0e70e44",
+      "page_text_sha256": {
+        "1": "19713537395cd6fd420bfb75639c719a7e54490a0650355377a04d3f1e13c75a"
+      },
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "regional_pages": []
+    },
+    {
+      "file_id": "EFTA00003207",
+      "dataset": 2,
+      "pdf_pages": 1,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds02-EFTA00003207.pdf",
+      "source_sha256": "448625979be5da8c60fe74868695958cfd5c0ebd284c448c620249b6b15d5440",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds02-EFTA00003207.json",
+      "native_extraction_sha256": "73a37a086fc8d7d14a81ea7a690c0abff2df2997af84c8fa3f5d42a49c5747a7",
+      "page_text_sha256": {
+        "1": "76854b0c4e13ff35ff381fa85429b098389e0a23e8b421ca07e35fa859dc6335"
+      },
+      "visually_inspected_pdf_pages": [
+        1
+      ],
+      "regional_pages": []
+    }
+  ],
+  "scope": "New bounded metadata backup and private consolidated-date snapshot only. Original PDF/native files remain at their existing paths and in prior verified private R2 archives. Not a duplicate registered viewer batch. All seven native page hashes are provenance bindings, not visual-review coverage."
+}

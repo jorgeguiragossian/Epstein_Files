@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "scope": "10 existing published primary dates still unreviewed; seven source-reviewed photograph outcomes removed from prior 17. Not a new acquisition plan or promise of recoverable dates.",
+  "prior_backlog_sha256": "07f11a4d8dad256f4f2daec0e0065175b39b926b543f5356c297457072699066",
+  "consolidated_base_date_reviews_sha256": "18c06c1858d16f80bdba89a0e7e906ef48f98ae7acb132f496b980ca0eb97623",
+  "public_bundle_sha256": "38443fc832ebbe23400f688932b878eccffd47bd97a102c1543653c110ccf4e7",
+  "documents": [
+    {
+      "file_id": "EFTA00003380",
+      "dataset": 3,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%203/EFTA00003380.pdf"
+    },
+    {
+      "file_id": "EFTA00003441",
+      "dataset": 3,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%203/EFTA00003441.pdf"
+    },
+    {
+      "file_id": "EFTA00004105",
+      "dataset": 3,
+      "pages": 52,
+      "url": "https://www.justice.gov/epstein/files/DataSet%203/EFTA00004105.pdf"
+    },
+    {
+      "file_id": "EFTA00004250",
+      "dataset": 3,
+      "pages": 98,
+      "url": "https://www.justice.gov/epstein/files/DataSet%203/EFTA00004250.pdf"
+    },
+    {
+      "file_id": "EFTA00005878",
+      "dataset": 4,
+      "pages": 21,
+      "url": "https://www.justice.gov/epstein/files/DataSet%204/EFTA00005878.pdf"
+    },
+    {
+      "file_id": "EFTA00008425",
+      "dataset": 5,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%205/EFTA00008425.pdf"
+    },
+    {
+      "file_id": "EFTA00008433",
+      "dataset": 5,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%205/EFTA00008433.pdf"
+    },
+    {
+      "file_id": "EFTA00008449",
+      "dataset": 5,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%205/EFTA00008449.pdf"
+    },
+    {
+      "file_id": "EFTA00008457",
+      "dataset": 5,
+      "pages": 1,
+      "url": "https://www.justice.gov/epstein/files/DataSet%205/EFTA00008457.pdf"
+    },
+    {
+      "file_id": "EFTA02731260",
+      "dataset": 12,
+      "pages": 81,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731260.pdf"
+    }
+  ]
+}

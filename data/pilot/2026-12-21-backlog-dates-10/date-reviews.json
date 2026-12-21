@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-21",
+  "scope": "Seven existing single-page photograph PDFs / seven pages hash-bound and fully rendered for date inspection. All seven uncertain; no new acquisition or date propagation.",
+  "reviews": [
+    {
+      "file_id": "EFTA00003159",
+      "dataset": 2,
+      "source_sha256": "c2206cab22a85d33acb0f4b6d84276be2c0e525c796026cb6c15acb632571343",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00003159",
+      "notes": "Single-page photograph showing a person near an outdoor seating area; the full rendered source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Clothing, apparent events, visible locations/signs and file order do not establish a calendar day. No day was imported from another photograph, title sheet, log or external event timeline. Native sparse/garbled text remains unchanged. Embedded-camera metadata and external source-family linkage were not examined; no person was identified from appearance, and location, event, relationship or ownership claims were not authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All seven pages of seven single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00003159",
+          "native_text_sha256": "34840e5218406204a7af0487f2577de33df87f460fdaf9ea089381a3e4a55657"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00003167",
+      "dataset": 2,
+      "source_sha256": "57175786db9054820710adc9aa933566759378c9983cf68f2064e7789c3999a5",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00003167",
+      "notes": "Single-page photograph showing a person at a piano; the full rendered source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Clothing, apparent events, visible locations/signs and file order do not establish a calendar day. No day was imported from another photograph, title sheet, log or external event timeline. Native sparse/garbled text remains unchanged. Embedded-camera metadata and external source-family linkage were not examined; no person was identified from appearance, and location, event, relationship or ownership claims were not authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All seven pages of seven single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00003167",
+          "native_text_sha256": "ee24ee17d84bc9ed6b61fb2a5e50d771f9c2db10e307eef11448ac0d3548ffb1"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00003175",
+      "dataset": 2,
+      "source_sha256": "0ea7039676c188b2a08c57f34905268275d7f0abed0ab9e9acec034ddcf01fac",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00003175",
+      "notes": "Single-page photograph showing a person indoors near a piano; the full rendered source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Clothing, apparent events, visible locations/signs and file order do not establish a calendar day. No day was imported from another photograph, title sheet, log or external event timeline. Native sparse/garbled text remains unchanged. Embedded-camera metadata and external source-family linkage were not examined; no person was identified from appearance, and location, event, relationship or ownership claims were not authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All seven pages of seven single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00003175",
+          "native_text_sha256": "95b48f5bf027bbe0e4c14b9451dbe36cc4adeb28755ee724effd920987744f57"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00003183",
+      "dataset": 2,
+      "source_sha256": "ee1ed7b3424f514cf33f5fb88ddbc01d88ae7a3e6773dd936daceb2f9fe46d91",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00003183",
+      "notes": "Single-page photograph showing a person seated on stairs; the full rendered source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Clothing, apparent events, visible locations/signs and file order do not establish a calendar day. No day was imported from another photograph, title sheet, log or external event timeline. Native sparse/garbled text remains unchanged. Embedded-camera metadata and external source-family linkage were not examined; no person was identified from appearance, and location, event, relationship or ownership claims were not authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All seven pages of seven single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00003183",
+          "native_text_sha256": "5eb34eaa96ecb11311becc535e70b0262bd49a7d2479d5d95fe9520306f9298e"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00003191",
+      "dataset": 2,
+      "source_sha256": "6d961e6c54e5f08fe8eff5515b608ebb7728b9941b7a70758ecb725f9cc1a99e",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00003191",
+      "notes": "Single-page photograph showing a group beside a red carpet; the full rendered source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Clothing, apparent events, visible locations/signs and file order do not establish a calendar day. No day was imported from another photograph, title sheet, log or external event timeline. Native sparse/garbled text remains unchanged. Embedded-camera metadata and external source-family linkage were not examined; no person was identified from appearance, and location, event, relationship or ownership claims were not authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All seven pages of seven single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00003191",
+          "native_text_sha256": "0446dcfa3882ba60237152f54cf2c9abb79a67f1e0c8c7c4e3021ecf310f31a6"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00003199",
+      "dataset": 2,
+      "source_sha256": "de6cfe9f3c160884f4ab7ff7b50da9ae6b0487b9e360a7e16ee4ebe8f59997c1",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00003199",
+      "notes": "Single-page photograph showing a person in an ornate interior; the full rendered source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Clothing, apparent events, visible locations/signs and file order do not establish a calendar day. No day was imported from another photograph, title sheet, log or external event timeline. Native sparse/garbled text remains unchanged. Embedded-camera metadata and external source-family linkage were not examined; no person was identified from appearance, and location, event, relationship or ownership claims were not authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All seven pages of seven single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00003199",
+          "native_text_sha256": "19713537395cd6fd420bfb75639c719a7e54490a0650355377a04d3f1e13c75a"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00003207",
+      "dataset": 2,
+      "source_sha256": "448625979be5da8c60fe74868695958cfd5c0ebd284c448c620249b6b15d5440",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00003207",
+      "notes": "Single-page photograph showing a person on a shopping street; the full rendered source page was inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is an identifier, not a date. Clothing, apparent events, visible locations/signs and file order do not establish a calendar day. No day was imported from another photograph, title sheet, log or external event timeline. Native sparse/garbled text remains unchanged. Embedded-camera metadata and external source-family linkage were not examined; no person was identified from appearance, and location, event, relationship or ownership claims were not authenticated. Primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All seven pages of seven single-page photograph PDFs visually inspected for date evidence. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00003207",
+          "native_text_sha256": "76854b0c4e13ff35ff381fa85429b098389e0a23e8b421ca07e35fa859dc6335"
+        }
+      ]
+    }
+  ]
+}

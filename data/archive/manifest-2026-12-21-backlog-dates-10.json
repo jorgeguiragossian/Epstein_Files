@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "bucket": "epstein-files-archive",
+  "batch": "2026-12-21-backlog-dates-10",
+  "source_revision": "45676a780f50f6a78d6ca2f43515f416f8493635",
+  "scope": "Every current file in the selected batch (or all data/pilot if no batch), including PDFs, native/OCR evidence and metadata. Excludes Downloads, temporary QA sheets, software dependencies, credentials and Git internals.",
+  "files": [
+    {
+      "local_path": "data/pilot/2026-12-21-backlog-dates-10/date-reviews.json",
+      "bytes": 12796,
+      "sha256": "6296b0aa365552c1c818bacbb0057e86d92e693a15c7ee69fc75404745c987db",
+      "object_key": "evidence/sha256/6296b0aa365552c1c818bacbb0057e86d92e693a15c7ee69fc75404745c987db"
+    },
+    {
+      "local_path": "data/pilot/2026-12-21-backlog-dates-10/extractions/base-date-reviews.json",
+      "bytes": 124685,
+      "sha256": "18c06c1858d16f80bdba89a0e7e906ef48f98ae7acb132f496b980ca0eb97623",
+      "object_key": "evidence/sha256/18c06c1858d16f80bdba89a0e7e906ef48f98ae7acb132f496b980ca0eb97623"
+    },
+    {
+      "local_path": "data/pilot/2026-12-21-backlog-dates-10/review-sources.json",
+      "bytes": 5689,
+      "sha256": "c11d20bfc5a7c1501dd5f9cb7dad2662c381257e03bab39ea59717b18e7850a7",
+      "object_key": "evidence/sha256/c11d20bfc5a7c1501dd5f9cb7dad2662c381257e03bab39ea59717b18e7850a7"
+    }
+  ],
+  "file_count": 3,
+  "total_bytes": 143170
+}
