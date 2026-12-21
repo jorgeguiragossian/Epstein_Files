@@ -1,0 +1,14 @@
+{
+  "candidate_occurrences": 0,
+  "reviewed_candidates": 0,
+  "unreviewed_candidates": 0,
+  "body_partitions": 0,
+  "header_status_counts": {},
+  "boundary_status_counts": {},
+  "unique_messages": null,
+  "contact_rankings_ready": false,
+  "public_site_integration": false,
+  "parser_version": "email-pilot-1",
+  "date_parser_version": "email-date-2",
+  "scope": "Zero detected occurrences and zero review annotations/partitions. This does not establish absence of all correspondence or unique content. Financial statements/checklists/public-record bundles remain source assertions; dates unreviewed."
+}

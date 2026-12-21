@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA01296188",
+  "dataset": 10,
+  "source_sha256": "a1d5734477de704ea4f144aa63bfe4bdf70b8151abc4132be43cc3ade26072c1",
+  "native_extraction_sha256": "12652ddb5182001a88a9badcfc2cef8a539c3d62ec1352580a450a90c35caeed",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison,no external service or complete transcript repair.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01296188-page-1-r0.png",
+      "image_sha256": "2091c4fa5f68d9e313180fdb027d3527730a195f60636367699750c5d8e59542",
+      "result_path": "extractions/ocr-review/EFTA01296188-page-1-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "19668b09857501ca47f9a21cf46497dc75ff54885a81d74fec27cb294c91f71c",
+      "recognized_lines": 58,
+      "recognized_characters": 1949,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "aa45bd8a9f27a270679e799d90299d32d6ff06fa03fbe7d0d11512d7cea8cf3d",
+      "finding": "OCR recovers Date06/16/2017 while moving it below displaced table columns; checkbox state/comment alignment remains unreliable and name/label spellings damaged. No literal reading, normalized date field, identity or native replacement accepted; primary-date review remains separate."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA01296188-editorial-readings.json",
+    "sha256": "03a00860a793eee1a9a00fb11ea207bfa24ce9d9057092f2be78e1883583ca5d"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Financial digits/columns, checkbox states, date fields and redactions remain uncertain",
+    "No verified balances,transactions,ownership,identity matches,relationships or exhaustive search outcomes",
+    "Statement periods,preparation/report dates,historical-case dates and copyright need separate role review",
+    "Bounded24of146page acquisition scope; larger compilations not fully reviewed"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private;findings and source hashes only."
+}

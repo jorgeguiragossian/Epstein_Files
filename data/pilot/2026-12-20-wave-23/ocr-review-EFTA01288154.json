@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA01288154",
+  "dataset": 10,
+  "source_sha256": "9435a0a019a443015191883c5c1c281dcd63c988ed431ac920a15f82cdc0536d",
+  "native_extraction_sha256": "aa352a4d10c3a223a1b2dc96711a58e18a5d1015a92933d3e28443745912e64a",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison,no external service or complete transcript repair.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01288154-page-1-r0.png",
+      "image_sha256": "eb98dc0175f4fcae0eb4126a6cb37979e36023578a868049556478f2c8cd3a45",
+      "result_path": "extractions/ocr-review/EFTA01288154-page-1-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "fc554aa5332c97584738fbe0b1e5d9d91562219e28798a172d65aaaaeddb074d",
+      "recognized_lines": 58,
+      "recognized_characters": 1095,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 2,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01288154-page-2-r0.png",
+      "image_sha256": "cc5f498f169d6ffc5293e6242652756c69bded72e7087922cf48554a59da9c62",
+      "result_path": "extractions/ocr-review/EFTA01288154-page-2-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "e1d9609cf78908db469408fb21d2d90143158422cdeac5267579e232f6b07edc",
+      "recognized_lines": 30,
+      "recognized_characters": 1059,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "8f4cb9b8a301a4b836981d7f60de19ab4958e852bc9a6c505d2bdea96414edc4",
+      "finding": "OCR corrupts currency/digits and labels, separates debit/credit/balance columns from rows, drops financial amounts and damages statement-period text. No numerical fields, transaction mapping, literal transcription or native replacement accepted."
+    },
+    {
+      "pdf_page": 2,
+      "native_text_sha256": "befdd0997359f67ce3009a2caaf124dbc419c4491b30d9afd51c58d8a7cb8ee5",
+      "finding": "OCR separates fee/interest labels from numerical values and corrupts yield/interest figures and disclaimer words, including negation. No numerical fields or authoritative disclaimer replacement accepted; native preserved."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA01288154-editorial-readings.json",
+    "sha256": "95a45791f8076b119c69706ce0065605dd66e6eb442379c5ae1118075a015b27"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Financial digits/columns, checkbox states, date fields and redactions remain uncertain",
+    "No verified balances,transactions,ownership,identity matches,relationships or exhaustive search outcomes",
+    "Statement periods,preparation/report dates,historical-case dates and copyright need separate role review",
+    "Bounded24of146page acquisition scope; larger compilations not fully reviewed"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private;findings and source hashes only."
+}

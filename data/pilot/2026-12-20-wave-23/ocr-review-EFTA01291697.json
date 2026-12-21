@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "reviewer": "Codex",
+  "file_id": "EFTA01291697",
+  "dataset": 10,
+  "source_sha256": "5ab7ed4b6ba9358048a050be6a1f1c768fb73f842ff5480d8451f2dfef32f0c8",
+  "native_extraction_sha256": "f742cc9456a7bbc195f29c1bc3ab729e2739a8f9fcb2a66e2fe77c43f681fbfa",
+  "method": "Bounded local Windows.Media.Ocr en-US on listed PDFium scale-3 full-page renders; source/native comparison,no external service or complete transcript repair.",
+  "ocr_attempts": [
+    {
+      "pdf_page": 1,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01291697-page-1-r0.png",
+      "image_sha256": "46cff416f298a8c9240634c4557450429152443b310d0fef872900808821694d",
+      "result_path": "extractions/ocr-review/EFTA01291697-page-1-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "efadbd2e1f8824a20bc85d87d90ab28e5ef87c8caf77c895cbe90effda6d4a54",
+      "recognized_lines": 66,
+      "recognized_characters": 1321,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    },
+    {
+      "pdf_page": 10,
+      "clockwise_rotation_degrees": 0,
+      "render_scale": 3,
+      "image_path": "extractions/ocr-review/EFTA01291697-page-10-r0.png",
+      "image_sha256": "0fbf245b97566e9703e0167c1ab1a3b1160f49be48842b35125c8fbe15163692",
+      "result_path": "extractions/ocr-review/EFTA01291697-page-10-r0.json",
+      "crop_pixels_on_rotated_full_render": null,
+      "result_sha256": "f9924e44012e9f96813fa40d219aef43a0e7493b0fc86ebc6f143ccbcf9a8709",
+      "recognized_lines": 63,
+      "recognized_characters": 1301,
+      "engine": "Windows.Media.Ocr",
+      "language": "en-US"
+    }
+  ],
+  "page_findings": [
+    {
+      "pdf_page": 1,
+      "native_text_sha256": "99dd9127791fdfb9b9972b0dd1b4038656e4ad1dc4025baf45e268d9a6f792fe",
+      "finding": "OCR separates statement-period endpoints and financial columns, omits leading digits/amounts and corrupts names/header words. No verified balances/flows/ownership, row mapping, literal transcription or replacement accepted. Only this listed component page assessed."
+    },
+    {
+      "pdf_page": 10,
+      "native_text_sha256": "bc5b608c3cdb4059f1279fc954cdd86ac0137b9b45daaf2315e10e01146d1c34",
+      "finding": "OCR retains recognizable monthly-period text but scrambles numeric columns, loses portions of amounts and damages row labels. No financial table transcription or replacement accepted; other compilation pages not repaired or fully reviewed."
+    }
+  ],
+  "eligibility": {
+    "primary_date_assignment": false,
+    "verified_transactions": false,
+    "identity_inference": false,
+    "native_text_replacement": false,
+    "verified_media_contents": false
+  },
+  "transcription_layer": {
+    "local_path": "extractions/ocr-review/EFTA01291697-editorial-readings.json",
+    "sha256": "5e8caf351881bb3e8fe1485ccf6c194fb66ef6f2fd97f6b1cb2e8841e9113db6"
+  },
+  "reviewed_fields": [],
+  "ocr_improvement_accepted": false,
+  "independent_verification": false,
+  "remaining_uncertainties": [
+    "Financial digits/columns, checkbox states, date fields and redactions remain uncertain",
+    "No verified balances,transactions,ownership,identity matches,relationships or exhaustive search outcomes",
+    "Statement periods,preparation/report dates,historical-case dates and copyright need separate role review",
+    "Bounded24of146page acquisition scope; larger compilations not fully reviewed"
+  ],
+  "publication": "Raw OCR/images and empty editorial layers remain ignored/private;findings and source hashes only."
+}
