@@ -24,7 +24,7 @@ The final sample contained 21 correspondence pages, 18 legal pages and 14 financ
 | --- | --- | --- |
 | correspondence | Email chain, ordinary letter, or addressed internal agency communication | EFTA00005707; EFTA02212946 |
 | legal | Court filing/order/warrant, transcript, regulation, or prosecution memorandum | EFTA01262895; EFTA00027884 |
-| financial | Bank/portfolio statement, account form, or bank KYC due-diligence report | EFTA01280951; EFTA01294998 |
+| financial | Bank/portfolio statement, account form, or bank Know Your Customer screening report | EFTA01280951; EFTA01294998 |
 
 One example is PDF page 1 only, even when the PDF is a long or mixed packet. The labeling guide uses function for court-directed submissions: an ECF letter to a judge and an indictment-approval memorandum are legal. An email about litigation remains correspondence when its routing/message form is visible. This mixed form/function boundary is an intentional but imperfect annotation choice. Labels describe genre, not the truth of a document, wrongdoing, identities, or legal outcomes.
 
@@ -85,9 +85,9 @@ For context, a simple baseline always chose the most common training category. I
 
 ## 6. Results (continued)
 
-The best Naive Bayes configuration was the cleaned 500-word model (macro-F1 0.560). At 1,000 words, cleaning reduced macro-F1 from 0.508 to 0.452; therefore cleaning did not universally help. Reducing the cleaned vocabulary to 500 improved performance. Adding bigrams to 1,000 cleaned words reduced macro-F1 to 0.351. Adding structure instead improved that 1,000-word baseline to 0.508, while the full combined NB model achieved 0.441. These are observed differences on this sample, not controlled evidence that any feature family is generally beneficial or harmful.
+More information did not automatically lead to better results. The strongest Naive Bayes version used 500 common words after cleaning, with a macro-F1 score of 0.560. Using a larger vocabulary or adding word pairs did not improve on that result. Text-pattern clues helped one version, but combining every type of clue still performed worse than the simpler 500-word version. Extra clues may have added noise in this small sample, although this test does not establish the cause.
 
-One plausible explanation is that sparse extra vocabulary and correlated bigrams add unstable evidence for Naive Bayes, whose conditional-independence assumption is imperfect. The combined SVM achieved 0.796 macro-F1 and 0.811 accuracy versus 0.441 and 0.547 for combined NB on the same feature dictionaries. This supports further investigation of the linear classifier for this bounded task; a larger independent evaluation is needed before choosing a production model. The SVM comparison does not isolate the benefit of structural features within SVM because no SVM ablation was run.
+The SVM performed best overall, correctly classifying 43 of 53 pages, or about 81%. It also beat Naive Bayes when both used exactly the same combined clues: 43 correct pages versus 29. This makes SVM a promising choice for further testing. However, only one SVM version was tested, so the study cannot show which of its clue types contributed most to its success. A larger, separate sample is needed to check whether the advantage holds.
 
 | Class | Precision | Recall | F1 | Support |
 | --- | --- | --- | --- | --- |
@@ -95,7 +95,9 @@ One plausible explanation is that sparse extra vocabulary and correlated bigrams
 | financial | 1.000 | 0.571 | 0.727 | 14 |
 | legal | 0.789 | 0.833 | 0.811 | 18 |
 
-The per-class SVM table shows why accuracy alone is insufficient: financial recall is weaker than correspondence recall. Financial mistakes concentrate in held-out KYC sheets and some bank statements, rather than being spread evenly across genres. Pooled page metrics give large template families more weight than singleton genres; folds are not independent replicates.
+The table shows where the SVM succeeded and struggled. It correctly identified 20 of 21 correspondence pages, 15 of 18 legal pages and only 8 of 14 financial pages. In other words, its overall 81% accuracy hides a weaker result for financial records. "Support" is the number of test pages in each category. Precision measures how often a category prediction was correct; recall measures how many pages in that category were found; F1 balances the two.
+
+The financial mistakes involved three Know Your Customer forms, which banks use to screen customers, and three bank statements. Repeated statement forms also account for a large share of the small financial sample, so these results should not be treated as a broad test of all financial records. The three testing rounds reused training pages and are not three independent studies.
 
 ## 7. Error analysis
 
@@ -105,7 +107,7 @@ Rows are editorial targets and columns predictions, ordered correspondence, fina
 
 | Page-1 source | Target -> SVM prediction | Interpretation |
 | --- | --- | --- |
-| EFTA01294998 / EFTA01296188 / EFTA01297550 | financial -> legal | All held-out bank KYC sheets; legal/compliance language and numbered instructions overlap with legal prose. |
+| EFTA01294998 / EFTA01296188 / EFTA01297550 | financial -> legal | All three bank Know Your Customer forms; legal/compliance language and numbered instructions overlap with legal prose. |
 | EFTA00005707 | correspondence -> legal | Addressed agency communication has investigative prose rather than typical email styling. |
 | EFTA00039826 | legal -> correspondence | Court-directed ECF letter looks like correspondence; exposes the function/form boundary. |
 | EFTA02857524 | legal -> correspondence | Prosecution memorandum has To/From routing; also tests the chosen genre boundary. |
