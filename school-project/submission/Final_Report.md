@@ -114,7 +114,7 @@ Rows are editorial targets and columns predictions, ordered correspondence, fina
 | EFTA00009329 | legal -> correspondence | A transcript continuation lacks the typical court-title opening. |
 | EFTA01285058 / EFTA01285834 / EFTA01288154 | financial -> correspondence | Statement openings contain names/address blocks; their statement family is wholly held out. |
 
-These explanations are qualitative observations from the source forms, not causal feature-attribution tests. Error inspection did not trigger relabeling or re-running alternative seeds. Next steps would separate form from function in a hierarchical taxonomy, add independently labeled examples of the weak subgenres, and run predeclared ablations on a new held-out collection.
+Reviewing the misclassified pages suggests possible reasons for the mistakes, but it does not prove why the classifier made them. I kept the original labels and test groups rather than changing them to improve the scores. Future work could distinguish what a document looks like from what it is used for, add more independently labeled examples of the types the classifier struggled with, and test each type of clue separately on new pages.
 
 ## 8. Reliability, limitations and responsible scope
 
