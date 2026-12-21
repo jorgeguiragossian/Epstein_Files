@@ -1,0 +1,13 @@
+# Wave 23 integration — December 20, 2026
+
+Viewer build includes **265PDFs /3,434pages** after adding five dataset10PDFs/146pages. All five primary dates and statement/report date roles remain unreviewed: **115dated /85uncertain /65unreviewed**. Email counts unchanged at275occurrences/201scoped reviews/130lossless partitions; this batch adds zero detected occurrences. Still22literal name phrases,36source-checked briefs/79date-evidence-only documents and ten reporting-period PDFs; no verified identity or contact rankings.
+
+Registered pinned acquisition/correspondence/OCR metadata includes bounded24of146page source-quality scope and seven local OCR assessments across five PDFs. No literal readings or native replacements accepted. Native financial digits/columns, checklist states and date fields remain unreliable; numerical values are not verified structured data. Larger compilations are not fully visually reviewed. Heavily redacted97550page9 is low-text, not blank. Research database matches/associates/confidence and historical same-name case material are not verified identities/relationships/criminality. Source instructions not executed; raw PDFs/OCR/images/empty editorial layers remain ignored/private.
+
+Preservation checks: all260prior complete document payloads,275email records/groups and prior word/timeframe document entries identical. New five excluded from reviewed-date analysis. Review-needed low-text filter adds one document, now110; all source-quality scope/OCR flags validated.
+
+Validation passed: **105offline tests /398Python-static comparisons /complete HTTP smoke**. Includes new source-quality scopes, zero-email results, rejected replacements, search/date exclusion, input errors, file-route isolation and PDF byte ranges. Temporary owned server stopped. No UI/layout changes or fresh visual browser QA claimed.
+
+Private R2 integration snapshot **46files /22,157,847bytes**: every unique object restored temporarily and SHA-256 checked, complete local inventory revalidated and remote manifest matched byte-for-byte. Manifest `data/archive/manifest-2026-12-20-wave-23-integration.json`, SHA-256 `2b8b1b0ba9d75bfae78affea305e2832c06e0727089012dba8d8c4c6b4eb6583`; receipt pinned alongside. Originals retained.
+
+Source metadata saved to main; allowlisted static publication uses exact committed source revision and live full-bundle byte verification. Phase04all15acquired/integrated,ten date-reviewed and five pending date-role review;zero unacquired,16,969,555sourcebytes. Next: separately review primary dates and statement/report periods, preserving compound-document scope and distinguishing research preparation, historical records, copyright and reporting dates. No extra downloads needed for this frozen phase.
