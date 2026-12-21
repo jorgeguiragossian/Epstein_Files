@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "bucket": "epstein-files-archive",
+  "status": "complete_inventory_restore_verified",
+  "completed_at_utc": "2026-12-21T02:23:40.893086+00:00",
+  "manifest_sha256": "a90e968dc432e59aacc900ce8f230d21532f261cfc11e205a3c0d6fc6ccc20d1",
+  "remote_manifest_key": "manifests/sha256/a90e968dc432e59aacc900ce8f230d21532f261cfc11e205a3c0d6fc6ccc20d1.json",
+  "files": 13,
+  "bytes": 4528874,
+  "unique_objects": 13,
+  "originals_preserved": true,
+  "verification": "Every unique evidence object restored to temporary disk and SHA-256 checked; complete local inventory revalidated after transfer; remote manifest checked byte-for-byte.",
+  "objects": [
+    {
+      "object_key": "evidence/sha256/4f874b591a3de365bc471bd65c612d15595883ad9c5e495a9d3cefb6a1ffb775",
+      "bytes": 4150,
+      "sha256": "4f874b591a3de365bc471bd65c612d15595883ad9c5e495a9d3cefb6a1ffb775"
+    },
+    {
+      "object_key": "evidence/sha256/5f739475755e3044d52eba0d8e18deb124b40cfadeab3493a2d8a314fb735fb9",
+      "bytes": 1641756,
+      "sha256": "5f739475755e3044d52eba0d8e18deb124b40cfadeab3493a2d8a314fb735fb9"
+    },
+    {
+      "object_key": "evidence/sha256/7caba1f2b6329fe5c50f352fd0ddf0380b59dafec5d9db4b636a916e899d63d7",
+      "bytes": 620386,
+      "sha256": "7caba1f2b6329fe5c50f352fd0ddf0380b59dafec5d9db4b636a916e899d63d7"
+    },
+    {
+      "object_key": "evidence/sha256/8a82fbc3be98ea5b8fcc0628cb26f6c82a8eb22d4f50e1b6c03abf09fa12ea2f",
+      "bytes": 8910,
+      "sha256": "8a82fbc3be98ea5b8fcc0628cb26f6c82a8eb22d4f50e1b6c03abf09fa12ea2f"
+    },
+    {
+      "object_key": "evidence/sha256/8ac9c505efab4ae019fd2938b0a3fd3b3b64f4a1170502a4eecfe8efcc925c9e",
+      "bytes": 4102,
+      "sha256": "8ac9c505efab4ae019fd2938b0a3fd3b3b64f4a1170502a4eecfe8efcc925c9e"
+    },
+    {
+      "object_key": "evidence/sha256/90365cb35910a57b80639eb3c413ec17306f212adf42e5a02b41937994579dd8",
+      "bytes": 4966,
+      "sha256": "90365cb35910a57b80639eb3c413ec17306f212adf42e5a02b41937994579dd8"
+    },
+    {
+      "object_key": "evidence/sha256/9855cb401de5b381a49c681e3dd6ff26db08622272cd188902a60ebcc14e45cf",
+      "bytes": 57865,
+      "sha256": "9855cb401de5b381a49c681e3dd6ff26db08622272cd188902a60ebcc14e45cf"
+    },
+    {
+      "object_key": "evidence/sha256/a03e540c07f7f0f7ca10533672a32f626d81d57722907856a22463c4a7098d9f",
+      "bytes": 229299,
+      "sha256": "a03e540c07f7f0f7ca10533672a32f626d81d57722907856a22463c4a7098d9f"
+    },
+    {
+      "object_key": "evidence/sha256/ac5db1d7b6e338d4c705c97008b1cd916db4e953d0f1a513f5c3b0b1895a902d",
+      "bytes": 511922,
+      "sha256": "ac5db1d7b6e338d4c705c97008b1cd916db4e953d0f1a513f5c3b0b1895a902d"
+    },
+    {
+      "object_key": "evidence/sha256/ae13c4c59b7dd29c405df012146d551c03ced8fd3f124c93d97e0e26e8d102ee",
+      "bytes": 2193,
+      "sha256": "ae13c4c59b7dd29c405df012146d551c03ced8fd3f124c93d97e0e26e8d102ee"
+    },
+    {
+      "object_key": "evidence/sha256/b685eb8aab3d150b6617cf0f91db135fcbcc1eccef7ec24deb2072bdf2e420b4",
+      "bytes": 4135,
+      "sha256": "b685eb8aab3d150b6617cf0f91db135fcbcc1eccef7ec24deb2072bdf2e420b4"
+    },
+    {
+      "object_key": "evidence/sha256/c4e3383690e18f3eb50aedc8e9f73bbc7f4451f6cbf4457039882c80c0205477",
+      "bytes": 1435686,
+      "sha256": "c4e3383690e18f3eb50aedc8e9f73bbc7f4451f6cbf4457039882c80c0205477"
+    },
+    {
+      "object_key": "evidence/sha256/db3bbc1321419834e01f4d1f838aeb7f395050d0bede75b558e642ca35a67e44",
+      "bytes": 3504,
+      "sha256": "db3bbc1321419834e01f4d1f838aeb7f395050d0bede75b558e642ca35a67e44"
+    }
+  ]
+}

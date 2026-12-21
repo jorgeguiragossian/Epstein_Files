@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "source_batch": "data/pilot/2026-11-01",
+  "reviewed_on": "2026-12-20",
+  "backlog_checkpoint": "data/pilot/2026-12-20-backlog-dates-02-completion/date-review-backlog.json",
+  "backlog_checkpoint_sha256": "13c5a25d7e87ce0795b909db7d1c2aaf6d2927403013e3f009b8c6fcf00b69c4",
+  "published_baseline_sha256": "2a6c3701c6ee236b0575030f125ac5bed88320f8b02a71a63ed626817996bcfe",
+  "consolidated_base_date_reviews_sha256": "9855cb401de5b381a49c681e3dd6ff26db08622272cd188902a60ebcc14e45cf",
+  "source_files": [
+    {
+      "file_id": "EFTA00003948",
+      "dataset": 3,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds03-EFTA00003948.pdf",
+      "source_sha256": "c4e3383690e18f3eb50aedc8e9f73bbc7f4451f6cbf4457039882c80c0205477",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds03-EFTA00003948.json",
+      "native_extraction_sha256": "db3bbc1321419834e01f4d1f838aeb7f395050d0bede75b558e642ca35a67e44",
+      "inspected_page_text_sha256": {
+        "1": "5479f019aaf0f09cff9940d8697bc880fc31c2c3c5bfb35ca5e50689d379bdde",
+        "2": "9f25099bdb2cc78d7825fa5cf8738bc453f8f6b2bc6d6fd31dba48c657d03162",
+        "3": "3c06b83cd627d187eab4bd9824661c08ce5275109f963e6241e5117af259f4f2"
+      }
+    },
+    {
+      "file_id": "EFTA00004051",
+      "dataset": 3,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds03-EFTA00004051.pdf",
+      "source_sha256": "5f739475755e3044d52eba0d8e18deb124b40cfadeab3493a2d8a314fb735fb9",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds03-EFTA00004051.json",
+      "native_extraction_sha256": "90365cb35910a57b80639eb3c413ec17306f212adf42e5a02b41937994579dd8",
+      "inspected_page_text_sha256": {
+        "1": "504a9331a0c7ac48139dc565429e122340f36b2dd8ecbf9f3d15768a72bb564d",
+        "2": "7e8c46b54f15aed9d5b28db409e9ac55b4b415bbfb1488cecb8cd00959e02357",
+        "3": "b08138530a8feb7a29f6b9b75e2d66d3b4741d140fc4b4cfef41b4e87e7a9ede",
+        "4": "51753d6962a1c9d26a987e1a4e9d0a06ee46576f870273df6514fca890ccb1d5"
+      }
+    },
+    {
+      "file_id": "EFTA00006371",
+      "dataset": 4,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds04-EFTA00006371.pdf",
+      "source_sha256": "a03e540c07f7f0f7ca10533672a32f626d81d57722907856a22463c4a7098d9f",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds04-EFTA00006371.json",
+      "native_extraction_sha256": "8ac9c505efab4ae019fd2938b0a3fd3b3b64f4a1170502a4eecfe8efcc925c9e",
+      "inspected_page_text_sha256": {
+        "1": "4fc1b5832683975c9e952de8f2359bb16b920ae141cf12ef9cf9f6ed9c4af75d",
+        "2": "e3d9d541438d640f40a4256e74ae4a7e9fc3acbf8d1f60c483fbc11e87b8db2a",
+        "3": "e58e885ad7417fe926379bde44877490386fb4b659ce0f3e78a3c3ca77be1fc7"
+      }
+    },
+    {
+      "file_id": "EFTA00008417",
+      "dataset": 5,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds05-EFTA00008417.pdf",
+      "source_sha256": "ac5db1d7b6e338d4c705c97008b1cd916db4e953d0f1a513f5c3b0b1895a902d",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds05-EFTA00008417.json",
+      "native_extraction_sha256": "ae13c4c59b7dd29c405df012146d551c03ced8fd3f124c93d97e0e26e8d102ee",
+      "inspected_page_text_sha256": {
+        "1": "6d2384d588baa2b97c7405dc17b3d78ff7b9e4472dcf9fee01d3a96370324112"
+      }
+    },
+    {
+      "file_id": "EFTA00008441",
+      "dataset": 5,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds05-EFTA00008441.pdf",
+      "source_sha256": "7caba1f2b6329fe5c50f352fd0ddf0380b59dafec5d9db4b636a916e899d63d7",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds05-EFTA00008441.json",
+      "native_extraction_sha256": "4f874b591a3de365bc471bd65c612d15595883ad9c5e495a9d3cefb6a1ffb775",
+      "inspected_page_text_sha256": {
+        "1": "95c8187f4d1a130f94b38c4a82ea8574a29820dbc35478de96204d73514ca8e1"
+      }
+    }
+  ],
+  "scope": "Byte-identical source/native copies for bounded private restore verification;not new acquisition. Original base metadata snapshot retained privately;originals unchanged."
+}

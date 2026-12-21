@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Five existing original-pilot PDFs/12source pages;all five primary dates uncertain. Evidence archive only,not an acquisition or duplicate registered viewer batch.",
+  "reviews": [
+    {
+      "file_id": "EFTA00003948",
+      "dataset": 3,
+      "source_sha256": "c4e3383690e18f3eb50aedc8e9f73bbc7f4451f6cbf4457039882c80c0205477",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "ITEM",
+      "notes": "Three-page item-description placeholder and packaging photographs. Source template footer RevisedJuly27,2020 is a form-version marker,not item creation/acquisition,photo capture or whole-file issue day; native extraction omits footer. No legible primary day. Product/description and packaging do not verify ownership,use,connection to a person,underlying events or missing-item contents. No instructions executed,unseen content reconstructed or native repair.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "ITEM",
+          "native_text_sha256": "5479f019aaf0f09cff9940d8697bc880fc31c2c3c5bfb35ca5e50689d379bdde"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "EFTA00003949",
+          "native_text_sha256": "9f25099bdb2cc78d7825fa5cf8738bc453f8f6b2bc6d6fd31dba48c657d03162"
+        },
+        {
+          "pdf_page": 3,
+          "quote": "EFTA00003950",
+          "native_text_sha256": "3c06b83cd627d187eab4bd9824661c08ce5275109f963e6241e5117af259f4f2"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00004051",
+      "dataset": 3,
+      "source_sha256": "5f739475755e3044d52eba0d8e18deb124b40cfadeab3493a2d8a314fb735fb9",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "1B3-6",
+      "notes": "Four-page cover/envelope/photo-array/form compilation. Case/item/barcode numbers are not dates. Handwritten date/time/signature area on page4is not reliably extracted or normalized and does not establish photo capture or single whole-file issue day. Primary uncertain. No face/person identification,signature authentication,redaction reconstruction,witness outcome or criminality inferred; form instructions not executed. Native artifacts unchanged.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "1B3-6",
+          "native_text_sha256": "504a9331a0c7ac48139dc565429e122340f36b2dd8ecbf9f3d15768a72bb564d"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "EFTA00004052",
+          "native_text_sha256": "7e8c46b54f15aed9d5b28db409e9ac55b4b415bbfb1488cecb8cd00959e02357"
+        },
+        {
+          "pdf_page": 3,
+          "quote": "EFTA00004053",
+          "native_text_sha256": "b08138530a8feb7a29f6b9b75e2d66d3b4741d140fc4b4cfef41b4e87e7a9ede"
+        },
+        {
+          "pdf_page": 4,
+          "quote": "CASE #",
+          "native_text_sha256": "51753d6962a1c9d26a987e1a4e9d0a06ee46576f870273df6514fca890ccb1d5"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00006371",
+      "dataset": 4,
+      "source_sha256": "a03e540c07f7f0f7ca10533672a32f626d81d57722907856a22463c4a7098d9f",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00006371",
+      "notes": "Three-page marked cover,message-pad image and handwritten note. Visible numeric message dates/times are component entries,not a reliably established whole-file issue/assembly day. Handwriting/date digits are corrupted in native extraction; no normalization or replacement accepted. Cover is sparse,not proof of blank underlying content. No note author/recipient identity,contacts,completed calls/meetings or source assertions authenticated; redactions preserved,call instructions not executed.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00006371",
+          "native_text_sha256": "4fc1b5832683975c9e952de8f2359bb16b920ae141cf12ef9cf9f6ed9c4af75d"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "IMPORTANT MESSAGE",
+          "native_text_sha256": "e3d9d541438d640f40a4256e74ae4a7e9fc3acbf8d1f60c483fbc11e87b8db2a"
+        },
+        {
+          "pdf_page": 3,
+          "quote": "EFTA00006373",
+          "native_text_sha256": "e58e885ad7417fe926379bde44877490386fb4b659ce0f3e78a3c3ca77be1fc7"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008417",
+      "dataset": 5,
+      "source_sha256": "ac5db1d7b6e338d4c705c97008b1cd916db4e953d0f1a513f5c3b0b1895a902d",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Request10",
+      "notes": "One-page photograph of packaged evidence/storage media and label. Visible numeric label date is an evidence-processing/request marker with role not established as receipt,photo capture,device creation or PDF issue day. Native date/serial fragments badly corrupted; no primary day or normalized label fields accepted. No device contents,copy completeness,ownership,provenance,forensic integrity or criminality verified; no media opened or identifiers reconstructed.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Request10",
+          "native_text_sha256": "6d2384d588baa2b97c7405dc17b3d78ff7b9e4472dcf9fee01d3a96370324112"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00008417",
+          "native_text_sha256": "6d2384d588baa2b97c7405dc17b3d78ff7b9e4472dcf9fee01d3a96370324112"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008441",
+      "dataset": 5,
+      "source_sha256": "7caba1f2b6329fe5c50f352fd0ddf0380b59dafec5d9db4b636a916e899d63d7",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00008441",
+      "notes": "One-page evidence-envelope photograph. Visible case/item identifier is not a date and native text is mostly image/OCR artifacts despite text volume. No legible issue,capture,receipt or assembly day; primary uncertain. No reconstruction of envelope contents,owner,identity or underlying events; no native replacement or source actions.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00008441",
+          "native_text_sha256": "95c8187f4d1a130f94b38c4a82ea8574a29820dbc35478de96204d73514ca8e1"
+        }
+      ]
+    }
+  ]
+}
