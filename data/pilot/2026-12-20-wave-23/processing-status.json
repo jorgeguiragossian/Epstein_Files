@@ -8,13 +8,14 @@
   "public_search_integration": true,
   "reviewed_candidates": 0,
   "lossless_body_partitions": 0,
-  "document_date_status": "unreviewed",
+  "document_date_status": "one_dated_four_uncertain",
   "remaining_review_items": [
-    "Primary and statement/report date roles unreviewed",
+    "One research preparation day;four uncertain primary dates;13statement intervals across2PDFs use whole-document period selection,not component/transaction dates",
     "Seven local OCR attempts; zero accepted readings/replacements",
     "Bounded24of146page acquisition visual scope; larger compilations not fully reviewed",
     "Financial digits/columns and checkbox states unreliable; no verified numerical fields",
     "Research database matches/associates/confidence labels not verified identities or relationships",
     "Redactions unavailable; low-text97550page9 heavily redacted,not blank; source instructions not executed"
-  ]
+  ],
+  "reviewed_reporting_period_documents": 2
 }

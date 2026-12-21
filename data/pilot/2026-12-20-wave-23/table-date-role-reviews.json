@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "method": "All146native pages hash-bound only; visual scope is original24full acquisition pages plus12statement cover-header regions (seven additional pages) and listed research/statement source anchors. Not full146page visual/content/financial review.",
+  "scope": "20auxiliary observations including13statement periods across two PDFs; whole-PDF period overlap, no verified ledger/transactions/identity or native replacements.",
+  "reviews": [
+    {
+      "file_id": "EFTA01288154",
+      "source_sha256": "9435a0a019a443015191883c5c1c281dcd63c988ed431ac920a15f82cdc0536d",
+      "layout_status": "source_checked_date_roles_native_unchanged",
+      "notes": "December1\u201331,2018 is the displayed statement reporting interval, not a separately stated issue day. Balance-as-of/transaction dates have separate roles. Primary date uncertain; no financial figures,transactions,ownership or identity verified.",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "8f4cb9b8a301a4b836981d7f60de19ab4958e852bc9a6c505d2bdea96414edc4"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "befdd0997359f67ce3009a2caaf124dbc419c4491b30d9afd51c58d8a7cb8ee5"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "c826530c7157ef4459c89156abb5e172f759d95cd7361dddb33f6bc29ba17ecf"
+        }
+      ],
+      "date_observations": [
+        {
+          "pdf_page": 1,
+          "native_quote": "December 1. 2018 to December 31. 2018",
+          "role": "statement_reporting_period",
+          "period_start": "2018-12-01",
+          "period_end": "2018-12-31",
+          "note": "Reporting interval only; overlap selects all three PDF pages, not verified rows or primary issue date."
+        }
+      ],
+      "layout_evidence": [],
+      "eligibility": {
+        "structured_ledger": false,
+        "verified_transactions": false,
+        "identity_inference": false,
+        "primary_date_assignment": false
+      }
+    },
+    {
+      "file_id": "EFTA01291697",
+      "source_sha256": "5ab7ed4b6ba9358048a050be6a1f1c768fb73f842ff5480d8451f2dfef32f0c8",
+      "layout_status": "source_checked_date_roles_native_unchanged",
+      "notes": "Twelve source-visible cover intervals span individual months January\u2013December2015, in reverse month order across this94page compilation. They do not establish a single issue/assembly day. Only header regions of all12covers date-compared, alongside original eight full-page acquisition samples; no full94page or component-content review. Primary day uncertain. Period overlap selects the entire PDF for exploration, not only a month component or individual transactions. No balances/flows/ownership independently verified.",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "99dd9127791fdfb9b9972b0dd1b4038656e4ad1dc4025baf45e268d9a6f792fe"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "2f8442580ea0a7cee212e0886b681f4dd4d6cbe09deb5b1ebf84c0a9c6c31df7"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "f6f9aad12fd56f6ca19faca2a9a308a19d43b873d3d935685b3ab61d432a2c76"
+        },
+        {
+          "pdf_page": 4,
+          "native_text_sha256": "1d58ccddb146cb61e8b787c9608dca17cec48cc8d65fe13d73184ff1fadcc3f2"
+        },
+        {
+          "pdf_page": 5,
+          "native_text_sha256": "70f348109b4302bfa381d890e24cb9d6d6266f9fa22667b099ac6915aa119ce3"
+        },
+        {
+          "pdf_page": 6,
+          "native_text_sha256": "e3aa2682ea03de3c2a218a58396a9e7b6a7e61372a2b9a0a08f7abd6650dfba8"
+        },
+        {
+          "pdf_page": 7,
+          "native_text_sha256": "292bde028665c32337badae0760878e7b895dcd03239f2c16847785973b72f7b"
+        },
+        {
+          "pdf_page": 8,
+          "native_text_sha256": "8f8412dddf033e25c82b5be95ea088d86b0f590901bf4610886f2aa9b4f09ee4"
+        },
+        {
+          "pdf_page": 9,
+          "native_text_sha256": "758a6cd4800eec79e5ee67c9508bc9ec7410ed3a65c584a936ea8844f9703006"
+        },
+        {
+          "pdf_page": 10,
+          "native_text_sha256": "bc5b608c3cdb4059f1279fc954cdd86ac0137b9b45daaf2315e10e01146d1c34"
+        },
+        {
+          "pdf_page": 11,
+          "native_text_sha256": "025e05fcf4f67aa1009cae0f11dc7fc2d704a8e8ffa377ee6eab3aef8fa17d15"
+        },
+        {
+          "pdf_page": 12,
+          "native_text_sha256": "f78c665a17c19a7899a7203b342dfe847043b6143fd2865fbbb373d5cb37606e"
+        },
+        {
+          "pdf_page": 13,
+          "native_text_sha256": "75f4cf3b87797ad632a72c07123d59b141adafde0352c8aa404749a4758453b2"
+        },
+        {
+          "pdf_page": 14,
+          "native_text_sha256": "4a6fd20c7e92550cf863b105dc8f9ca572d0a916fe9e354b116f85e81bc4f393"
+        },
+        {
+          "pdf_page": 15,
+          "native_text_sha256": "dbfb3f2116fee410443aa402fed16d9ebf71e8f224103796af352be9ca8ecda1"
+        },
+        {
+          "pdf_page": 16,
+          "native_text_sha256": "9e4782f0a2bf6ed80582ca436b90ac7501dcae35cd317947726ef3bed8e858d0"
+        },
+        {
+          "pdf_page": 17,
+          "native_text_sha256": "672cee7fe0120f934e57f429bafa0f9ba44f4ea5e74934c93e51d16a37e7557c"
+        },
+        {
+          "pdf_page": 18,
+          "native_text_sha256": "fdc0a86f6f872736fbba051df1d22646372e55d9bd4eb4ab6ffd2d97f60bec71"
+        },
+        {
+          "pdf_page": 19,
+          "native_text_sha256": "c3f2a400a5b3841437ccf32e05f94acd25ebbdbf3ed57e48d0515dc9f9b4caf6"
+        },
+        {
+          "pdf_page": 20,
+          "native_text_sha256": "9f6dd1fd0c82feb99d2b1fc86a726922d5dee628570ae9cd449be4d3c30875f1"
+        },
+        {
+          "pdf_page": 21,
+          "native_text_sha256": "883b90d43a41308c0804a362b556a53ac2c3f8dbab70bcc8b05ddc4851860d39"
+        },
+        {
+          "pdf_page": 22,
+          "native_text_sha256": "6af5ebd48c288c90b246d11e73ec451d5d70aa1b3569b55d2ab1ddfa86ccc7da"
+        },
+        {
+          "pdf_page": 23,
+          "native_text_sha256": "af619c7c3704f55209baf9bc5a75814ab16ca652151043a4399c745afe5543dd"
+        },
+        {
+          "pdf_page": 24,
+          "native_text_sha256": "52a7124ef83aef685452c9b1e44583316f87f296a5aadf5bdfb4a8e93a69b56e"
+        },
+        {
+          "pdf_page": 25,
+          "native_text_sha256": "ce975efefebee5f2fc9306fcfc9b90748716efa37cff9686bd0b65c09505ae18"
+        },
+        {
+          "pdf_page": 26,
+          "native_text_sha256": "e4affe3ab1435514824b2963da9eed10218584bc9db754522417cc62e8c1fa5d"
+        },
+        {
+          "pdf_page": 27,
+          "native_text_sha256": "7339c67de7c243dcc591005734b1e18e1738c75a566b684f33d35418ff21941e"
+        },
+        {
+          "pdf_page": 28,
+          "native_text_sha256": "a84a6a8b1b052344d9d03061129c0ba69a1c8654d247e34d243d1fafba556d4c"
+        },
+        {
+          "pdf_page": 29,
+          "native_text_sha256": "ba913f58b2aa71b210ed38190cb9f1a62ced23ecbf28a7bc04d1d41d3f39f8b7"
+        },
+        {
+          "pdf_page": 30,
+          "native_text_sha256": "3b2a7a79dc5c5a123b4be28662e2b255b5e8c51514a29e8cd03940c3fb8ae164"
+        },
+        {
+          "pdf_page": 31,
+          "native_text_sha256": "8d84fb764a8b0d08089c4a85d73484416d95cef795afa7a2bbb079a64327dfaa"
+        },
+        {
+          "pdf_page": 32,
+          "native_text_sha256": "49994cd97ac840c2c88f9eded433e2bddb2aec4db7878ce1b5b7c555d12b35e8"
+        },
+        {
+          "pdf_page": 33,
+          "native_text_sha256": "e33ef1952bd608ad28da82d8cdee036c109546b3ae1aebd1f8d3fdd423bdfda6"
+        },
+        {
+          "pdf_page": 34,
+          "native_text_sha256": "8f8d57ecedc51ce0744c9bb27d1d435ef58f8fa93ff07a1a45c62d90062aeb62"
+        },
+        {
+          "pdf_page": 35,
+          "native_text_sha256": "cea14a92f3c215a346871a7ea465f897334c7d45102c4a31288a16ae0a44676f"
+        },
+        {
+          "pdf_page": 36,
+          "native_text_sha256": "22bdcdd3b3f536399212466fc51dbaa8828ce4b22bef5fe66fd8cf0398a047c8"
+        },
+        {
+          "pdf_page": 37,
+          "native_text_sha256": "b73c50a0a0ac4a33bf0e83814c402a9652ba4e649ff5285f2a96b33701164bf8"
+        },
+        {
+          "pdf_page": 38,
+          "native_text_sha256": "5a1045d11cdf7326f90602ee09a7bd6a242db33b2e40e60368f4f250b3ef7ee4"
+        },
+        {
+          "pdf_page": 39,
+          "native_text_sha256": "b2964fbfc6acf7f695f1cfdbed535b692268ba552489ec848d6e8ba347fc9a94"
+        },
+        {
+          "pdf_page": 40,
+          "native_text_sha256": "06733ceeea588a194a15b633a488b7836108d6ba17973afe6242b7346d4ccfcb"
+        },
+        {
+          "pdf_page": 41,
+          "native_text_sha256": "354563bddd8395ca5157206b1cb9151176486c2b670f176bbdf5a1e6944f1e0e"
+        },
+        {
+          "pdf_page": 42,
+          "native_text_sha256": "f9005a8ebbd9a6dc3f6f5b9b7e9e07968de1c9ffeb78f9188d8fbe2e3e96290f"
+        },
+        {
+          "pdf_page": 43,
+          "native_text_sha256": "3c3eb72402a1ed564c9751adc7750a47d6cb6af86a0e4768384beecd46227371"
+        },
+        {
+          "pdf_page": 44,
+          "native_text_sha256": "06526dd16a332102846345a03d35e579d2e72a3f42df3246ccf5568259a2c435"
+        },
+        {
+          "pdf_page": 45,
+          "native_text_sha256": "4b9a5c6ba8ca3ad07e68aa6857e402ba06a3785d6b559a4ba270d5cd83d9fa1f"
+        },
+        {
+          "pdf_page": 46,
+          "native_text_sha256": "98e5281e3ac639d255079097700276de78e41e57a2c77c3339fbefbc512a54af"
+        },
+        {
+          "pdf_page": 47,
+          "native_text_sha256": "c4314fbb51adb06e2d0bfa2e25cff442fa83f7336f80ed72bf1e11a9690debd4"
+        },
+        {
+          "pdf_page": 48,
+          "native_text_sha256": "dcbdd0d8e80b896fec7da3f9682d7fa442b0c32108e4e48b10c61b9ffe3380dc"
+        },
+        {
+          "pdf_page": 49,
+          "native_text_sha256": "229b3cd82eb48d6b9202ec080af300e23f16122e48945d2ab74b31d26c60f012"
+        },
+        {
+          "pdf_page": 50,
+          "native_text_sha256": "0760a25459ef0378f514a46fa678ac111b3e9caf9a8f6d1d32e2263e0ffd3d61"
+        },
+        {
+          "pdf_page": 51,
+          "native_text_sha256": "c32fbaeb849fefbe9136b6314f31db60c6a085b7d8c9a80c45a75a406e6493a5"
+        },
+        {
+          "pdf_page": 52,
+          "native_text_sha256": "44db96038669e02f552446c5f80de9bd82a8c37994cb4fd22de38dbba2dfb400"
+        },
+        {
+          "pdf_page": 53,
+          "native_text_sha256": "766fd1ae5d52cf241ae121b46b52fd8e0d27449666b96b5b9c923ca221f4df5d"
+        },
+        {
+          "pdf_page": 54,
+          "native_text_sha256": "ad2584bd628ed39b8450aef1fb70803eb15ff88990987b03a3ab492464e20356"
+        },
+        {
+          "pdf_page": 55,
+          "native_text_sha256": "d28800edeb4591a39a9402f910d800df7c990b44badb3ce0abae8f722c5abc21"
+        },
+        {
+          "pdf_page": 56,
+          "native_text_sha256": "71d1cc6cd7a3d161fda7d02973ea4616b68deb40b43075dd490c78c2f8e4c4ab"
+        },
+        {
+          "pdf_page": 57,
+          "native_text_sha256": "7af52a1b37272ec1d8e8617cc12df6af95656554816dc5845de23b9d6a9024d4"
+        },
+        {
+          "pdf_page": 58,
+          "native_text_sha256": "2ddf9451cc6790e8e7f3abafc182906f702cd90f5d1f2cbbe29992657a095148"
+        },
+        {
+          "pdf_page": 59,
+          "native_text_sha256": "5e3b87aaf7aa404224f323ddf4ee2abc4e2a7589e831e5b808397f95ce739d21"
+        },
+        {
+          "pdf_page": 60,
+          "native_text_sha256": "2dd563fdd363b9054a50488cd076614876683219d538d0a05d7a4a789e2259ca"
+        },
+        {
+          "pdf_page": 61,
+          "native_text_sha256": "15f0fc73819c1195e08a639c380afe52aaeda106219efbd09bc6a6258fe03128"
+        },
+        {
+          "pdf_page": 62,
+          "native_text_sha256": "4575ff6cd7fb09f48c86ae49a702d9114e955934a6d179d937aedc064c19f04c"
+        },
+        {
+          "pdf_page": 63,
+          "native_text_sha256": "aad0fe6929f1af30a8eb99c57d2abf329479005a8625b55e9c04754d194cedff"
+        },
+        {
+          "pdf_page": 64,
+          "native_text_sha256": "6397cc045177bec6d4bb14c62b6fe5171b646fa43aca3dfd70a5715cffdaa795"
+        },
+        {
+          "pdf_page": 65,
+          "native_text_sha256": "e391e6716f4d9b17f8dfaef7ab1b397c26c7627d333f5700927cc38ee9ebaa9c"
+        },
+        {
+          "pdf_page": 66,
+          "native_text_sha256": "c2f9082b90cf373cc0a7ad6613c61e068dcab710146782959b54086326a4cb57"
+        },
+        {
+          "pdf_page": 67,
+          "native_text_sha256": "12435053d40cf51f2df4eaf69fa5717c0acbf17b7a88230a1a0b746117b08ad8"
+        },
+        {
+          "pdf_page": 68,
+          "native_text_sha256": "0494509ab870f83922aa85c704c3ac5be89047f715e0ada84c9855aaf7b54b6a"
+        },
+        {
+          "pdf_page": 69,
+          "native_text_sha256": "149b7ae46fffd7a8b8eaf9feae4e285f8fb43aba6bdfe21a41b0c3ea054a31b4"
+        },
+        {
+          "pdf_page": 70,
+          "native_text_sha256": "cad246f87dbc8d5c23442d1ebbcb546ab304b95b8c0ade17c86b90133d82b470"
+        },
+        {
+          "pdf_page": 71,
+          "native_text_sha256": "aa34c9a63d76be2369ff0aae8aafa576153f0316ce022f53fcc673b3acfa7808"
+        },
+        {
+          "pdf_page": 72,
+          "native_text_sha256": "594d90b64db246a6638b20a6e3d897eed0d0df5a5ec0a26e24cba9a939431daf"
+        },
+        {
+          "pdf_page": 73,
+          "native_text_sha256": "ab08437ba62ad31832888634f324bb249e69fd3a0c4e63c382608fe3e7b419bf"
+        },
+        {
+          "pdf_page": 74,
+          "native_text_sha256": "fe48e689b55e0f6036b4eb1ced4dd0b78a3a547004a08c6fc4b348818fb88667"
+        },
+        {
+          "pdf_page": 75,
+          "native_text_sha256": "4dbd6e60c7c866a86915cefaffd85e1b9e86f01525a32dab62e9d400a3605513"
+        },
+        {
+          "pdf_page": 76,
+          "native_text_sha256": "69011b6953956989dec6109a228a39597f542e1880fcdd664b64053a1ee03f56"
+        },
+        {
+          "pdf_page": 77,
+          "native_text_sha256": "40c9358dae40a1dd842ca261a96b1adc046aea0a9f38fe8f2dcd4e73f972d567"
+        },
+        {
+          "pdf_page": 78,
+          "native_text_sha256": "3550bcc123f8323d869563e6b967d526c84613c1b2cb9ed5953a428d79b1ed1c"
+        },
+        {
+          "pdf_page": 79,
+          "native_text_sha256": "64b19536ff8ef1a59dbcd18eabc0b8a729a94cc7dd83b9903603be2e3ee6a75d"
+        },
+        {
+          "pdf_page": 80,
+          "native_text_sha256": "2ade840dbdf7b549642b10409911869fde2bddbcca35a98e132a4f8101a64fa1"
+        },
+        {
+          "pdf_page": 81,
+          "native_text_sha256": "5c12608513546f543dba7a9690002b4f099dcf3f98a3fb328523d5d51070270e"
+        },
+        {
+          "pdf_page": 82,
+          "native_text_sha256": "b74cf5a7b2e52222713861446500baf62fcc93d61d5dc12041df42c7a4780154"
+        },
+        {
+          "pdf_page": 83,
+          "native_text_sha256": "529359c3d932ddf0a33b01cdb2429e54f8bfcc7860cd7e75173bd925aabbbc02"
+        },
+        {
+          "pdf_page": 84,
+          "native_text_sha256": "09d43a6cc983780a962962942dc0970cc5d5a34682c29f05a79162d167d807ed"
+        },
+        {
+          "pdf_page": 85,
+          "native_text_sha256": "7f03b1376c4b084340cffcfa2a07e35eba6b996bb54d303e452adee9c1fb32ae"
+        },
+        {
+          "pdf_page": 86,
+          "native_text_sha256": "857de630922b7151083f4ff868a384d20a5b3fa8076826f1320d32745633d6bf"
+        },
+        {
+          "pdf_page": 87,
+          "native_text_sha256": "9bb3faf9c0c9a2a8e58604252c0d270f9f85985122e1d8c59ab8648aed58dff1"
+        },
+        {
+          "pdf_page": 88,
+          "native_text_sha256": "64372d6bf7c3ad20e1cbc4d90202166b6c8cbebc87356846ef3f23aa2018e739"
+        },
+        {
+          "pdf_page": 89,
+          "native_text_sha256": "4505ec36e18b2cc31b4ea34d8a3935898e9e548ef953c070a0d943c8bbd0a37d"
+        },
+        {
+          "pdf_page": 90,
+          "native_text_sha256": "2325546f13d9112ec525b0e2f37fdac449835e1f8b30a8dbfe54cc9917ccaeeb"
+        },
+        {
+          "pdf_page": 91,
+          "native_text_sha256": "956b06a0d4f8dece170d7ebbc5779ba9df6f3c5f7c43d4f44b2c10e919c8d828"
+        },
+        {
+          "pdf_page": 92,
+          "native_text_sha256": "30bd086ce89b8edbe2107cdf0f193a6858076d03ca67022ddfac1481f12d3836"
+        },
+        {
+          "pdf_page": 93,
+          "native_text_sha256": "9adf60a00d6b536de4e950430a0fa3b611bd63fb98fe8ba63b784ff3106c6753"
+        },
+        {
+          "pdf_page": 94,
+          "native_text_sha256": "dfd82f062fee9f23e3712308ae5141f638994ab1da979b2d0c3fe72a00580548"
+        }
+      ],
+      "date_observations": [
+        {
+          "pdf_page": 1,
+          "native_quote": "Statement Period:12/01/2015 - 12/31/2015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-12-01",
+          "period_end": "2015-12-31",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 10,
+          "native_quote": "Statement Period: 11101/2015 - 11/3012015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-11-01",
+          "period_end": "2015-11-30",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 18,
+          "native_quote": "Statement Period: 10/01/2015 - 10/31/2015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-10-01",
+          "period_end": "2015-10-31",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 26,
+          "native_quote": "Statement Period: 09/01/2015 - 09/30/2015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-09-01",
+          "period_end": "2015-09-30",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 35,
+          "native_quote": "Statement Period: 0110112015 - 08/31/2015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-08-01",
+          "period_end": "2015-08-31",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 43,
+          "native_quote": "Statement Period: 07/0112015 - 07/31/2015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-07-01",
+          "period_end": "2015-07-31",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 50,
+          "native_quote": "Statement Period: 06/0112015 - 06/3012015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-06-01",
+          "period_end": "2015-06-30",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 59,
+          "native_quote": "Statement Period: 05/0112015 - 05/3112015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-05-01",
+          "period_end": "2015-05-31",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 66,
+          "native_quote": "Statement Period: 04/01/2015 - 04/30/2015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-04-01",
+          "period_end": "2015-04-30",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 73,
+          "native_quote": "Statement Period: 0310112015 - 03/31/2015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-03-01",
+          "period_end": "2015-03-31",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 81,
+          "native_quote": "Statement Period: 02/0112015 - 02/28/2015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-02-01",
+          "period_end": "2015-02-28",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        },
+        {
+          "pdf_page": 88,
+          "native_quote": "Statement Period: 01/0112015 - 01/31/2015",
+          "role": "statement_reporting_period",
+          "period_start": "2015-01-01",
+          "period_end": "2015-01-31",
+          "note": "Source-checked cover interval; damaged native punctuation/digits preserved. Document-level overlap selects whole94page PDF, not only component pages. No full component-content or row/financial verification."
+        }
+      ],
+      "layout_evidence": [],
+      "eligibility": {
+        "structured_ledger": false,
+        "verified_transactions": false,
+        "identity_inference": false,
+        "primary_date_assignment": false
+      }
+    },
+    {
+      "file_id": "EFTA01294998",
+      "source_sha256": "404bd258ee54cff22e834239fa7d2ec1cc24d4c67baa39da2f284b028b2f5b31",
+      "layout_status": "source_checked_date_roles_native_unchanged",
+      "notes": "Cover Date02/11/2015 and attached PCR11/02/2015 have unresolved format/role differences. Do not silently choose February11 versus November2 or equate preparation and attached result dates. Primary day uncertain; no database-search completeness,compliance,identity or no-hit conclusion verified.",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "58f4cbd674980c08cb4215387a591bc51523e7556d1386a1bf9df9f1f26ececb"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "f9252dbf3cb6b0b7f441d7998316d66fb05de84bee92a94a4493b7f1233124f6"
+        }
+      ],
+      "date_observations": [
+        {
+          "pdf_page": 1,
+          "native_quote": "Date:02/11/2015",
+          "role": "report_generation_date",
+          "note": "Literal cover date; format unresolved, no normalized day accepted."
+        },
+        {
+          "pdf_page": 2,
+          "native_quote": "11/02/2015",
+          "role": "report_generation_date",
+          "note": "Attached PCR result date; format/role difference not reconciled."
+        }
+      ],
+      "layout_evidence": [],
+      "eligibility": {
+        "structured_ledger": false,
+        "verified_transactions": false,
+        "identity_inference": false,
+        "primary_date_assignment": false
+      }
+    },
+    {
+      "file_id": "EFTA01296188",
+      "source_sha256": "a1d5734477de704ea4f144aa63bfe4bdf70b8151abc4132be43cc3ade26072c1",
+      "layout_status": "source_checked_date_roles_native_unchanged",
+      "notes": "Cover Date06/16/2017 establishes June16,2017 research report preparation day, corroborated by page2Date6/16/2017. Native cover date is retained below instructions out of visual order; earlier acquisition shorthand about omission is refined to displacement, without modifying immutable quality/OCR evidence. Historical records and2017copyright are separate. No database match,associate,confidence,identity,criminality or relationships verified; only cover/report day assigned.",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "aa45bd8a9f27a270679e799d90299d32d6ff06fa03fbe7d0d11512d7cea8cf3d"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "94d94e79c673ce08884c75b33266977fce683cd4a452caf9a88629bc537d517f"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "71432c8cee188201a265372ec6b6bedb7a69d8412ede18d2245cb4477ae49a8d"
+        },
+        {
+          "pdf_page": 4,
+          "native_text_sha256": "0cbe2683b22d31a92625cc3ae1569c226593c9586821bcde9d9d6ae0ef36a3b1"
+        },
+        {
+          "pdf_page": 5,
+          "native_text_sha256": "4fce2040eec18c2c65cad406a3f9474117276b3186056ba8935ab8f8444fe440"
+        },
+        {
+          "pdf_page": 6,
+          "native_text_sha256": "5a6387ae3369b6a056eb7f2948c73ebfc2edb9ae68d47e8a00b3af39da0ca429"
+        },
+        {
+          "pdf_page": 7,
+          "native_text_sha256": "8d681614f5ef5e09439cdd6b087243efba82016e2776b1eb4b6546ecb7648dfa"
+        },
+        {
+          "pdf_page": 8,
+          "native_text_sha256": "32d5760a9592abf930d495a26b625bc5309833656487046574a32ff440fb114a"
+        },
+        {
+          "pdf_page": 9,
+          "native_text_sha256": "aaa16190c311f7175ad1a4213df5adc1b3ae4a3a0428e2946b6209c85ddfd385"
+        },
+        {
+          "pdf_page": 10,
+          "native_text_sha256": "fa6f8884d7cd01ef1608a7e99ad83331e29b501cbc0bb5516c487c5388b0c2a0"
+        },
+        {
+          "pdf_page": 11,
+          "native_text_sha256": "d8a32c785eed52f6e7a482cbd0103f2ef033c7ef37f6f973c3c5f209d73a4b26"
+        },
+        {
+          "pdf_page": 12,
+          "native_text_sha256": "ae79cf3898ddd12437a76d0db247ce64d02069847f75e6f72ba5f3ad80b907fc"
+        },
+        {
+          "pdf_page": 13,
+          "native_text_sha256": "1df6119663c8f974e02ca050c5c76f009ef6ba27650f1649529c431ef2981d10"
+        },
+        {
+          "pdf_page": 14,
+          "native_text_sha256": "904f5c9308b7a8b6bf6e0d3f987d01c6a566260a50c89337fe38cf3b343b7ac1"
+        },
+        {
+          "pdf_page": 15,
+          "native_text_sha256": "9150ded29646c1a69c1f8a47830cfd7d4eb80cdc7e916d763d8c2c64bc0d5f86"
+        },
+        {
+          "pdf_page": 16,
+          "native_text_sha256": "9742541a89739bc5f852168db3345d38e3480dac68c432d45b4df1cb2f97ec76"
+        },
+        {
+          "pdf_page": 17,
+          "native_text_sha256": "1515009e627db334efaa355dfc04bdcaa2c8adc47b416f0a0523a3a52b1f8a52"
+        },
+        {
+          "pdf_page": 18,
+          "native_text_sha256": "a743e3ee20d09915ff034cd052a4e0b557f2809ce45eecb4a2ec20a5c46a0a89"
+        },
+        {
+          "pdf_page": 19,
+          "native_text_sha256": "e3fb4b14b2f28ca9b5e3b2273ff60ad07da270cfc361ffa4881a096a8b88c7d1"
+        },
+        {
+          "pdf_page": 20,
+          "native_text_sha256": "3daaff6189decd7802a6aea000b39a1ab9838b89df7d6f9cb66e2c73e852632b"
+        },
+        {
+          "pdf_page": 21,
+          "native_text_sha256": "8dfdd9c8c9a0de189e81255d6c36f01edeebc51bc7970a8c505e00448da8a737"
+        },
+        {
+          "pdf_page": 22,
+          "native_text_sha256": "f7f1c5a072b9557b25b19621bd2130083cd05ad8dc2431e5a5fca8e063fe407b"
+        },
+        {
+          "pdf_page": 23,
+          "native_text_sha256": "5bf51294660757eded82ee587d7372bd3b555b7e1fc06ca4a6f408ad4f5d2551"
+        },
+        {
+          "pdf_page": 24,
+          "native_text_sha256": "0c684203727a20ab184da405e0452ac2c2317124a338fe44057fb2b5d0b85849"
+        },
+        {
+          "pdf_page": 25,
+          "native_text_sha256": "84bb8fa339239cb2b20b116232aeef6e6ddf1ebd34f99264c6b377cb7fba9045"
+        },
+        {
+          "pdf_page": 26,
+          "native_text_sha256": "ce3332c1aff6db4d68bdeab7601e5c547c3f0fbf755c8d8d07e3d68ea1f0a33a"
+        },
+        {
+          "pdf_page": 27,
+          "native_text_sha256": "e9797abce9454776da7b8d3e329c7437a9fa8a6d2c1d9d51172a83c87c0fef02"
+        },
+        {
+          "pdf_page": 28,
+          "native_text_sha256": "e3079fd26b003181e12967659d2195a59bb927547e7e09b850b893f5b5b0f33b"
+        },
+        {
+          "pdf_page": 29,
+          "native_text_sha256": "6102fcbe769421fab9bfc28fc2f464209d90c29991b414de7b131d02fc9f125d"
+        },
+        {
+          "pdf_page": 30,
+          "native_text_sha256": "02fc3c1c67f3a9c68f76a588e6f5c08b5a503fe255536920478dc45e30c96926"
+        },
+        {
+          "pdf_page": 31,
+          "native_text_sha256": "1c792d7a2d4f6cfdfef05e5e8e836c9d0180899bcb7e334d8776f754bc3daa7f"
+        },
+        {
+          "pdf_page": 32,
+          "native_text_sha256": "438a28846fd5609a480c8eabf804f2804e714443d8621c71db2574c898bcc4c5"
+        }
+      ],
+      "date_observations": [
+        {
+          "pdf_page": 1,
+          "native_quote": "Date:06/16/2017",
+          "role": "report_generation_date",
+          "normalized_day": "2017-06-16",
+          "note": "Source preparation date; primary assignment made only by separate date review."
+        },
+        {
+          "pdf_page": 2,
+          "native_quote": "Date:6/16/2017",
+          "role": "report_generation_date",
+          "normalized_day": "2017-06-16",
+          "note": "Corroborating attached report date, not historical-record dates."
+        }
+      ],
+      "layout_evidence": [],
+      "eligibility": {
+        "structured_ledger": false,
+        "verified_transactions": false,
+        "identity_inference": false,
+        "primary_date_assignment": false
+      }
+    },
+    {
+      "file_id": "EFTA01297550",
+      "source_sha256": "49b32af664837e76422bc5cdfc2a2b0c5b04aa2339632d485c453af65cc133ff",
+      "layout_status": "source_checked_date_roles_native_unchanged",
+      "notes": "Cover02/12/2018 and report2/12/2018 do not independently resolve February12 versus December2 date format here; appended1950case has separate submission/decision days and is not a verified identity match. Compound-file issue/assembly day uncertain. Redacted pages not blank; no records absence,identity,criminality or relationships verified.",
+      "reviewer": "Codex",
+      "reviewed_on": "2026-12-20",
+      "page_evidence": [
+        {
+          "pdf_page": 1,
+          "native_text_sha256": "c7fc1fcb491643c9af6e245e9e3b1b2f4d72966be088e202dd69f70a00d218da"
+        },
+        {
+          "pdf_page": 2,
+          "native_text_sha256": "48f95274908bde08b4411102f543dfda533d171a251a5e676bcb5c3bd0104a9c"
+        },
+        {
+          "pdf_page": 3,
+          "native_text_sha256": "2cc4034333f1fd0ab31321cab58adf37f3446bdee6907a2cbd16386e52ff0b30"
+        },
+        {
+          "pdf_page": 4,
+          "native_text_sha256": "7115eed18c2eddb7a6cf4cf9f93e4e57b03010d60e301458dc2f7ea2c86bd81b"
+        },
+        {
+          "pdf_page": 5,
+          "native_text_sha256": "355df2f905d0660edd054c565c55cf0c4db720c17974627d83f71330deb929a9"
+        },
+        {
+          "pdf_page": 6,
+          "native_text_sha256": "5b36c1a0d9e5567c4541ed33874aefb9e84730315245b2d21b66b94006577232"
+        },
+        {
+          "pdf_page": 7,
+          "native_text_sha256": "3eb2a7fab316637c71443180146d031b455c7e164bf48f78ae085d85bdf9b30e"
+        },
+        {
+          "pdf_page": 8,
+          "native_text_sha256": "add1179f49d5a2e836c996dfeeee65f133f8271dd8758ad64ff24914f0dcd5b7"
+        },
+        {
+          "pdf_page": 9,
+          "native_text_sha256": "441d4465ba444b32c4044eeaca3c166ee5db0cdc34a1ce06d0867326bbac6ebe"
+        },
+        {
+          "pdf_page": 10,
+          "native_text_sha256": "967658f51f2dc18aebc84dca992814d63533adc6ec452a092e85acdfde4959ef"
+        },
+        {
+          "pdf_page": 11,
+          "native_text_sha256": "fef82815951bff7a704e857175bbfebc2b2c040ca413e1e23c4cc5d7ca5f5ceb"
+        },
+        {
+          "pdf_page": 12,
+          "native_text_sha256": "7948c45815e6ec63df77a53b988faed63637db2eaa8a3e64c4b12438f9a59440"
+        },
+        {
+          "pdf_page": 13,
+          "native_text_sha256": "a4d5a7a8f794b018bf403889d69628b02571b8bc1fe5d4c07e16ee30c0e01f89"
+        },
+        {
+          "pdf_page": 14,
+          "native_text_sha256": "70c9155f69400515cf4359b8c4b3b84912333fde3454e092abf322d9eefa24c9"
+        },
+        {
+          "pdf_page": 15,
+          "native_text_sha256": "9881ef32a5d7b26388eadb4800cfdce8da047fa3ce2f32b69609c754bcbebdff"
+        }
+      ],
+      "date_observations": [
+        {
+          "pdf_page": 1,
+          "native_quote": "Date: 02/12/2018",
+          "role": "report_generation_date",
+          "note": "Literal cover date; format not normalized."
+        },
+        {
+          "pdf_page": 2,
+          "native_quote": "Date:2/12/2018",
+          "role": "report_generation_date",
+          "note": "Report literal date; no format inferred."
+        },
+        {
+          "pdf_page": 14,
+          "native_quote": "February 23, 1950, decided",
+          "role": "document_year",
+          "excluded_from_primary_assignment": true,
+          "note": "Historical court extract decision day, not research preparation/whole-file primary day or verified subject identity."
+        }
+      ],
+      "layout_evidence": [],
+      "eligibility": {
+        "structured_ledger": false,
+        "verified_transactions": false,
+        "identity_inference": false,
+        "primary_date_assignment": false
+      }
+    }
+  ]
+}

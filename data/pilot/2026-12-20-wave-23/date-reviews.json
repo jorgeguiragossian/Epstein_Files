@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "One research report preparation day; four uncertain primary dates. Two PDFs with thirteen source-checked reporting intervals; whole-PDF period selection, no component filtering. No native repair/new briefs.",
+  "reviews": [
+    {
+      "file_id": "EFTA01288154",
+      "dataset": 10,
+      "source_sha256": "9435a0a019a443015191883c5c1c281dcd63c988ed431ac920a15f82cdc0536d",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "December 1. 2018 to December 31. 2018",
+      "notes": "December1\u201331,2018 is the displayed statement reporting interval, not a separately stated issue day. Balance-as-of/transaction dates have separate roles. Primary date uncertain; no financial figures,transactions,ownership or identity verified.",
+      "review_method": "Codex source-render/native date-role comparison. Listed source pages/header regions inspected; editorial overlay only, no native repair, independent authentication or verified financial/identity conclusions.",
+      "timezone_policy": "Displayed source calendar days/intervals only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "December 1. 2018 to December 31. 2018",
+          "native_text_sha256": "8f4cb9b8a301a4b836981d7f60de19ab4958e852bc9a6c505d2bdea96414edc4"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01291697",
+      "dataset": 10,
+      "source_sha256": "5ab7ed4b6ba9358048a050be6a1f1c768fb73f842ff5480d8451f2dfef32f0c8",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Statement Period:12/01/2015 - 12/31/2015",
+      "notes": "Twelve source-visible cover intervals span individual months January\u2013December2015, in reverse month order across this94page compilation. They do not establish a single issue/assembly day. Only header regions of all12covers date-compared, alongside original eight full-page acquisition samples; no full94page or component-content review. Primary day uncertain. Period overlap selects the entire PDF for exploration, not only a month component or individual transactions. No balances/flows/ownership independently verified.",
+      "review_method": "Codex source-render/native date-role comparison. Listed source pages/header regions inspected; editorial overlay only, no native repair, independent authentication or verified financial/identity conclusions.",
+      "timezone_policy": "Displayed source calendar days/intervals only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1,
+        10,
+        18,
+        26,
+        35,
+        43,
+        50,
+        59,
+        66,
+        73,
+        81,
+        88
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Statement Period:12/01/2015 - 12/31/2015",
+          "native_text_sha256": "99dd9127791fdfb9b9972b0dd1b4038656e4ad1dc4025baf45e268d9a6f792fe"
+        },
+        {
+          "pdf_page": 10,
+          "quote": "Statement Period: 11101/2015 - 11/3012015",
+          "native_text_sha256": "bc5b608c3cdb4059f1279fc954cdd86ac0137b9b45daaf2315e10e01146d1c34"
+        },
+        {
+          "pdf_page": 18,
+          "quote": "Statement Period: 10/01/2015 - 10/31/2015",
+          "native_text_sha256": "fdc0a86f6f872736fbba051df1d22646372e55d9bd4eb4ab6ffd2d97f60bec71"
+        },
+        {
+          "pdf_page": 26,
+          "quote": "Statement Period: 09/01/2015 - 09/30/2015",
+          "native_text_sha256": "e4affe3ab1435514824b2963da9eed10218584bc9db754522417cc62e8c1fa5d"
+        },
+        {
+          "pdf_page": 35,
+          "quote": "Statement Period: 0110112015 - 08/31/2015",
+          "native_text_sha256": "cea14a92f3c215a346871a7ea465f897334c7d45102c4a31288a16ae0a44676f"
+        },
+        {
+          "pdf_page": 43,
+          "quote": "Statement Period: 07/0112015 - 07/31/2015",
+          "native_text_sha256": "3c3eb72402a1ed564c9751adc7750a47d6cb6af86a0e4768384beecd46227371"
+        },
+        {
+          "pdf_page": 50,
+          "quote": "Statement Period: 06/0112015 - 06/3012015",
+          "native_text_sha256": "0760a25459ef0378f514a46fa678ac111b3e9caf9a8f6d1d32e2263e0ffd3d61"
+        },
+        {
+          "pdf_page": 59,
+          "quote": "Statement Period: 05/0112015 - 05/3112015",
+          "native_text_sha256": "5e3b87aaf7aa404224f323ddf4ee2abc4e2a7589e831e5b808397f95ce739d21"
+        },
+        {
+          "pdf_page": 66,
+          "quote": "Statement Period: 04/01/2015 - 04/30/2015",
+          "native_text_sha256": "c2f9082b90cf373cc0a7ad6613c61e068dcab710146782959b54086326a4cb57"
+        },
+        {
+          "pdf_page": 73,
+          "quote": "Statement Period: 0310112015 - 03/31/2015",
+          "native_text_sha256": "ab08437ba62ad31832888634f324bb249e69fd3a0c4e63c382608fe3e7b419bf"
+        },
+        {
+          "pdf_page": 81,
+          "quote": "Statement Period: 02/0112015 - 02/28/2015",
+          "native_text_sha256": "5c12608513546f543dba7a9690002b4f099dcf3f98a3fb328523d5d51070270e"
+        },
+        {
+          "pdf_page": 88,
+          "quote": "Statement Period: 01/0112015 - 01/31/2015",
+          "native_text_sha256": "64372d6bf7c3ad20e1cbc4d90202166b6c8cbebc87356846ef3f23aa2018e739"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01294998",
+      "dataset": 10,
+      "source_sha256": "404bd258ee54cff22e834239fa7d2ec1cc24d4c67baa39da2f284b028b2f5b31",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Date:02/11/2015",
+      "notes": "Cover Date02/11/2015 and attached PCR11/02/2015 have unresolved format/role differences. Do not silently choose February11 versus November2 or equate preparation and attached result dates. Primary day uncertain; no database-search completeness,compliance,identity or no-hit conclusion verified.",
+      "review_method": "Codex source-render/native date-role comparison. Listed source pages/header regions inspected; editorial overlay only, no native repair, independent authentication or verified financial/identity conclusions.",
+      "timezone_policy": "Displayed source calendar days/intervals only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date:02/11/2015",
+          "native_text_sha256": "58f4cbd674980c08cb4215387a591bc51523e7556d1386a1bf9df9f1f26ececb"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "11/02/2015",
+          "native_text_sha256": "f9252dbf3cb6b0b7f441d7998316d66fb05de84bee92a94a4493b7f1233124f6"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01296188",
+      "dataset": 10,
+      "source_sha256": "a1d5734477de704ea4f144aa63bfe4bdf70b8151abc4132be43cc3ade26072c1",
+      "status": "dated",
+      "primary_date": "2017-06-16",
+      "date_type": "report",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Date:06/16/2017",
+      "notes": "Cover Date06/16/2017 establishes June16,2017 research report preparation day, corroborated by page2Date6/16/2017. Native cover date is retained below instructions out of visual order; earlier acquisition shorthand about omission is refined to displacement, without modifying immutable quality/OCR evidence. Historical records and2017copyright are separate. No database match,associate,confidence,identity,criminality or relationships verified; only cover/report day assigned.",
+      "review_method": "Codex source-render/native date-role comparison. Listed source pages/header regions inspected; editorial overlay only, no native repair, independent authentication or verified financial/identity conclusions.",
+      "timezone_policy": "Displayed source calendar days/intervals only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date:06/16/2017",
+          "native_text_sha256": "aa45bd8a9f27a270679e799d90299d32d6ff06fa03fbe7d0d11512d7cea8cf3d"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "Date:6/16/2017",
+          "native_text_sha256": "94d94e79c673ce08884c75b33266977fce683cd4a452caf9a88629bc537d517f"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01297550",
+      "dataset": 10,
+      "source_sha256": "49b32af664837e76422bc5cdfc2a2b0c5b04aa2339632d485c453af65cc133ff",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Date: 02/12/2018",
+      "notes": "Cover02/12/2018 and report2/12/2018 do not independently resolve February12 versus December2 date format here; appended1950case has separate submission/decision days and is not a verified identity match. Compound-file issue/assembly day uncertain. Redacted pages not blank; no records absence,identity,criminality or relationships verified.",
+      "review_method": "Codex source-render/native date-role comparison. Listed source pages/header regions inspected; editorial overlay only, no native repair, independent authentication or verified financial/identity conclusions.",
+      "timezone_policy": "Displayed source calendar days/intervals only; no timezone inference or conversion.",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        14
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date: 02/12/2018",
+          "native_text_sha256": "c7fc1fcb491643c9af6e245e9e3b1b2f4d72966be088e202dd69f70a00d218da"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "Date:2/12/2018",
+          "native_text_sha256": "48f95274908bde08b4411102f543dfda533d171a251a5e676bcb5c3bd0104a9c"
+        },
+        {
+          "pdf_page": 14,
+          "quote": "February 23, 1950, decided",
+          "native_text_sha256": "70c9155f69400515cf4359b8c4b3b84912333fde3454e092abf322d9eefa24c9"
+        }
+      ]
+    }
+  ]
+}
