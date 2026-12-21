@@ -128,6 +128,17 @@ for fid,day in [('EFTA00006055','2019-10-15'),('EFTA00009676','2008-04-01'),
 for day in ['2007-05-08','2008-01-24','2023-07-24']:
     paths.extend([f'/api/timeframes?date_from={day}&date_to={day}',f'/api/words?date_from={day}&date_to={day}'])
 paths.append('/api/search?person=jeffrey-epstein&dataset=12&date_from=2023-07-24&date_to=2023-07-24')
+for fid,page in [('EFTA00009016',100),('EFTA00009116',113),('EFTA00009329',99),('EFTA00009428',2),('EFTA00009622',10)]:
+    paths.extend([f'/api/documents/{fid}?page={page}',f'/api/search?q={fid}&date_status={"dated" if fid=="EFTA00009428" else "uncertain"}'])
+for fid,day in [('EFTA00009116','2020-04-30'),('EFTA00009016','2019-10-18'),
+                ('EFTA00009116','2019-10-18'),('EFTA00009329','2019-10-18'),
+                ('EFTA00009428','2006-04-25'),('EFTA00009622','2006-07-19')]:
+    paths.append(f'/api/search?q={fid}&date_from={day}&date_to={day}')
+    assert catalog.search(q=fid,date_from=day,date_to=day)['total_documents']==0
+paths+=['/api/search?q=EFTA00009428&date_from=2006-07-19&date_to=2006-07-19',
+        '/api/words?date_from=2006-07-19&date_to=2006-07-19',
+        '/api/timeframes?date_from=2006-07-19&date_to=2006-07-19']
+assert catalog.search(q='EFTA00009428',date_from='2006-07-19',date_to='2006-07-19')['total_documents']==1
 for path in paths:
     url=urlsplit(path);q={k:v[0] for k,v in parse_qs(url.query).items()}
     if url.path=='/api/overview':result=catalog.overview()

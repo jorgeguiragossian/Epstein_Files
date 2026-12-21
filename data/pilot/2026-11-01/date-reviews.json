@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_on": "2026-11-02",
-  "scope": "Consolidated original-pilot primary-date reviews; prior entries preserved. Five additional scoped cover/closing-page reviews on 2026-12-21; dated entries alone participate in primary-date filters.",
+  "scope": "Consolidated original-pilot primary-date reviews; prior entries preserved. Five additional source-bound reviews with explicit page coverage on 2026-12-21; dated entries alone participate in primary-date filters.",
   "reviews": [
     {
       "file_id": "EFTA00008529",
@@ -1571,6 +1571,210 @@
           "pdf_page": 16,
           "quote": "Sincerely,",
           "native_text_sha256": "4b23e3b32e7bc79d79ca93a275095d49720869683b4e11eca682746b7b6db101"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00009016",
+      "dataset": 7,
+      "source_sha256": "96c34df552b30a4dd46176c1818468e9bbddb64bb0a5c9dd7d56bbdc5c444465",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Page 200",
+      "notes": "This PDF is a mid-transcript fragment carrying printed pages 200–299. Inspected PDF pages 1, 2, 99 and 100 do not establish a session or creation day. Dates mentioned in testimony concern other events; no day imported from neighboring file IDs or another transcript cover. Other 96 pages were not visually reviewed. Primary date uncertain; not an assessment of testimony truth, identity, completeness or legal outcome.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Thirty-four selected full source pages across five PDFs: twelve sampled transcript-fragment pages and all twenty-two log/notebook pages; all other pages outside visual scope. Not full 334-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        99,
+        100
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Page 200",
+          "native_text_sha256": "0a64c4169f1de7905425419c451c4c2af874f15c75a502e13dc891edc6913897"
+        },
+        {
+          "pdf_page": 100,
+          "quote": "Page 299",
+          "native_text_sha256": "72ea0fefdf7798edf8336fa141da3ba129c8e8dca8f47a4a380f4c6c0dc11765"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00009116",
+      "dataset": 7,
+      "source_sha256": "584b092789c3718a1e2081aedeb69f3febcf5f370eaaac79f870ae741a559926",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 113,
+      "evidence_quote": "My commission expires:",
+      "notes": "This fragment carries printed pages 300–412. On the inspected closing certificate, April 30, 2020 is explicitly the notary commission expiry, not the interview or certification day. October 18 on PDF page 9 refers to an email exhibit being discussed, not the session date. The 8:38 p.m. closing time on page 112 supplies no calendar day or timezone. Only pages 1, 9, 112 and 113 visually reviewed; no date borrowed from adjacent PDFs, external timelines or another cover. Primary uncertain.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Thirty-four selected full source pages across five PDFs: twelve sampled transcript-fragment pages and all twenty-two log/notebook pages; all other pages outside visual scope. Not full 334-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        9,
+        112,
+        113
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Page 300",
+          "native_text_sha256": "814342dfda469d1b815c4fcbbb07c870c7f0ea20077b6e1b756135ca8dc289db"
+        },
+        {
+          "pdf_page": 9,
+          "quote": "This is dated October 18",
+          "native_text_sha256": "97d121aad176340a261d8ab0c27dcb296905df5139a340c505f22af947acdd52"
+        },
+        {
+          "pdf_page": 112,
+          "quote": "at 8:38 p.m.",
+          "native_text_sha256": "460720ceeb01457e875e6dc06c62e26e2971358083c074ddb87910556ab37df2"
+        },
+        {
+          "pdf_page": 113,
+          "quote": "My commission expires:",
+          "native_text_sha256": "5d0ea546d9391ce1b4e85909cbb01cbe12b64afa33fd55b0e9db6191148dd0af"
+        },
+        {
+          "pdf_page": 113,
+          "quote": "April 30, 2020",
+          "native_text_sha256": "5d0ea546d9391ce1b4e85909cbb01cbe12b64afa33fd55b0e9db6191148dd0af"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00009329",
+      "dataset": 7,
+      "source_sha256": "7f113fabbb5f76cde9e5addee29a0f6b8c0eb785dc7357b5b1128c12e143229e",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Page 101",
+      "notes": "This PDF is a mid-transcript fragment carrying printed pages 101–199. Inspected pages 1, 2, 98 and 99 provide no supported session or creation day. October 26th on page 98 is part of historical testimony context and lacks a session-date role. Page numbers, case history and neighboring file order do not date this fragment. Other 95 pages were not visually reviewed; primary uncertain.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Thirty-four selected full source pages across five PDFs: twelve sampled transcript-fragment pages and all twenty-two log/notebook pages; all other pages outside visual scope. Not full 334-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        98,
+        99
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Page 101",
+          "native_text_sha256": "3263156a0d701061086307200d0fd542297a72ed26dd0dec16dcf7c664f204e3"
+        },
+        {
+          "pdf_page": 98,
+          "quote": "October 26th",
+          "native_text_sha256": "fec338d5dd0d1b9361ea3917e02f47dac9c8ec749b198b8a553b39b9d7b4d2af"
+        },
+        {
+          "pdf_page": 99,
+          "quote": "Page 199",
+          "native_text_sha256": "2af95ad2b4ebb4654d4ac0a7e1dd346ab6a9d92507f6a46ad071b5dabb9b115f"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00009428",
+      "dataset": 7,
+      "source_sha256": "fe3a6cbf26281fb875daf3b9ccb91e5278f591082dd4a71f87c786796a3033d5",
+      "status": "dated",
+      "primary_date": "2006-07-19",
+      "date_type": "report",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "DATE",
+      "notes": "All 12 PDF pages inspected: an electronic court-reporting witness log, ten numbered handwritten note pages and a sparse reverse. Repeated source-visible 7/19/06 in the witness-log rows and note headings supports July 19, 2006 as the recorded-proceedings/log date, used here as a report date. This is a log/notes packet, not a verbatim transcript; no creation, assembly or filing day inferred. The 2005 form marker and 2005/2006 historical references are separate; source context supports the 2000s year interpretation. Earlier grand-jury instructions referenced as 4/25/06 do not change the log date. Native DATE/footer quotes only anchor the inspected pages because handwriting recognition is unreliable; no native replacement, identities, testimony assertions or signature authenticity verified.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Thirty-four selected full source pages across five PDFs: twelve sampled transcript-fragment pages and all twenty-two log/notebook pages; all other pages outside visual scope. Not full 334-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "DATE",
+          "native_text_sha256": "36084e49f9c8afe7f73bcaddafd001675a1aa1360e702de942045facce3ae198"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "Page 2 of 11",
+          "native_text_sha256": "a6755298e3cdc61c9ea7df61b4184dad82b752495a9155519a200e1fff925546"
+        },
+        {
+          "pdf_page": 11,
+          "quote": "Pagc I I of I I",
+          "native_text_sha256": "da99d5bc0f1b1a43c3408edbef2228e179d77353dad48e9eeaf950559ab11464"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00009622",
+      "dataset": 7,
+      "source_sha256": "b2b0ceb43c7616c63f09623389e32390dae416d1f7dfbbc7a2ecb7e18ea21383",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "MM03-TABLET 08-000007",
+      "notes": "All ten handwritten pages inspected. The first heading visibly labels GJ Test. with 7/19/2006, while page 10 contains a separate Control Call entry dated in 2005. These are component/event dates in a mixed notebook, not one established issue or assembly day for the complete PDF. Native handwriting/date omissions remain unchanged, with no recovered names, identifiers, complete transcription or verified call/relationship claims. Primary date uncertain.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Thirty-four selected full source pages across five PDFs: twelve sampled transcript-fragment pages and all twenty-two log/notebook pages; all other pages outside visual scope. Not full 334-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "MM03-TABLET 08-000007",
+          "native_text_sha256": "2a3d95bdde514fa94fae4bf01044c20016d3fe83a9d3ce7e09c5b49b65ad7c0d"
+        },
+        {
+          "pdf_page": 10,
+          "quote": "MM03-TABLET 08-000016",
+          "native_text_sha256": "b9826d85104b8075fdd35b3aab08d1a33ead7807cdc99256a51fdc988f9585ac"
         }
       ]
     }
