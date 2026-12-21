@@ -148,7 +148,7 @@ This study compared seven approaches to sorting 53 opening pages into correspond
 
 The main challenges were unreadable text, repeated document formats and pages that could fit more than one category. Future work should use a larger, more varied sample, have people check the labels, and test the strongest approach on new documents. Financial records need particular attention because they were the hardest category to identify.
 
-Separately, the Epstein Files viewer uses NLP techniques to process and organize the 265-PDF sample for exploration: [Open the viewer](https://jorgeguiragossian.github.io/Epstein_Files/).
+Separately, the Epstein Files viewer, which I built to help users explore the collection, uses NLP techniques to process and organize the 265-PDF sample: [Open the viewer](https://jorgeguiragossian.github.io/Epstein_Files/).
 
 ## References and assistance disclosure
 

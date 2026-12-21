@@ -120,7 +120,7 @@ def main():
     para('This study compared seven approaches to sorting 53 opening pages into correspondence, legal and financial records. The SVM performed best, correctly classifying 43 pages, or about 81%. The strongest Naive Bayes version used 500 common words after cleaning. Adding more words or clues did not always improve results, showing why simpler and more complex approaches both need testing.')
     para('The main challenges were unreadable text, repeated document formats and pages that could fit more than one category. Future work should use a larger, more varied sample, have people check the labels, and test the strongest approach on new documents. Financial records need particular attention because they were the hardest category to identify.')
     viewer_url='https://jorgeguiragossian.github.io/Epstein_Files/'
-    viewer_text='Separately, the Epstein Files viewer uses NLP techniques to process and organize the 265-PDF sample for exploration: '
+    viewer_text='Separately, the Epstein Files viewer, which I built to help users explore the collection, uses NLP techniques to process and organize the 265-PDF sample: '
     md.append(viewer_text+f'[Open the viewer]({viewer_url}).\n')
     story.append(Paragraph(html.escape(viewer_text)+f'<link href="{viewer_url}" color="#176a9b"><u>Open the viewer</u></link>.',styles['BodyStudy']))
     newpage()
