@@ -115,6 +115,19 @@ for day in ['2019-06-18','2020-06-29','2020-07-30']:
 paths+=['/api/search?q=EFTA00008599&date_from=2004-09-16&date_to=2004-09-16',
         '/api/search?q=EFTA00009664&date_from=2020-07-29&date_to=2020-07-29',
         '/api/search?person=ghislaine-maxwell&dataset=6&date_from=2020-06-29&date_to=2020-06-29']
+for fid,day,page in [('EFTA00006055',None,11),('EFTA00009550','2007-05-08',35),
+                     ('EFTA00009676',None,37),('EFTA00039295','2008-01-24',1),('EFTA02731023','2023-07-24',13)]:
+    paths.extend([f'/api/documents/{fid}?page={page}',f'/api/search?q={fid}&date_status={"dated" if day else "uncertain"}'])
+    if day:
+        paths.append(f'/api/search?q={fid}&date_from={day}&date_to={day}')
+        assert catalog.search(q=fid,date_from=day,date_to=day)['total_documents']==1
+for fid,day in [('EFTA00006055','2019-10-15'),('EFTA00009676','2008-04-01'),
+                ('EFTA00009550','2007-05-23'),('EFTA00039295','2008-02-11'),('EFTA02731023','2023-09-01')]:
+    paths.append(f'/api/search?q={fid}&date_from={day}&date_to={day}')
+    assert catalog.search(q=fid,date_from=day,date_to=day)['total_documents']==0
+for day in ['2007-05-08','2008-01-24','2023-07-24']:
+    paths.extend([f'/api/timeframes?date_from={day}&date_to={day}',f'/api/words?date_from={day}&date_to={day}'])
+paths.append('/api/search?person=jeffrey-epstein&dataset=12&date_from=2023-07-24&date_to=2023-07-24')
 for path in paths:
     url=urlsplit(path);q={k:v[0] for k,v in parse_qs(url.query).items()}
     if url.path=='/api/overview':result=catalog.overview()

@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-21",
+  "scope": "Five existing PDFs / 117 pages hash-bound. Nineteen selected source pages visually inspected, not complete-document review. Three dated and two uncertain; no new acquisition.",
+  "reviews": [
+    {
+      "file_id": "EFTA00006055",
+      "dataset": 4,
+      "source_sha256": "f424571bab2377e6bb0c5a6784d1b3c6b1a352cd271c85f48293ddde636d80c8",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 11,
+      "evidence_quote": "Signature: Date.",
+      "notes": "The inspected brochure pages and application pages 10–11 do not establish one issue or assembly day for this mixed packet. A source-visible handwritten 10/15/19 in the application signature/date field is a component entry, not a date for the brochure or whole PDF; the native text omits it and remains unchanged. Printed form/revision markers, deadlines and time limits are separate. Only pages 1, 2, 10 and 11 were visually reviewed; remaining pages were not. Primary date uncertain; no signature, identity, eligibility, application submission or service outcome verified.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Nineteen selected full source pages across five PDFs; all other pages outside visual scope. Not full 117-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Mission Statement",
+          "native_text_sha256": "86cd9592e7025cd593fea4fa2abea336838d9cff8a412e925561fd2c1e5a61d5"
+        },
+        {
+          "pdf_page": 10,
+          "quote": "BVC 100 (7/15)",
+          "native_text_sha256": "0d54a8eca8055f532bb7b22892b2362eff8f6799aa09ff8c3ecf237b2a8fb6ed"
+        },
+        {
+          "pdf_page": 11,
+          "quote": "Signature: Date.",
+          "native_text_sha256": "fb949135e92b729991a674382c6844bcbae8bd4a23fc7410ea1c66cf74bf45f2"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00009550",
+      "dataset": 7,
+      "source_sha256": "751573fd06937a3dc1629429327272d54963de0c30170f2f543d74922d74e848",
+      "status": "dated",
+      "primary_date": "2007-05-08",
+      "date_type": "transcript_session",
+      "precision": "day",
+      "evidence_page": 2,
+      "evidence_quote": "on the 8th day of may, 2007.",
+      "notes": "The source cover and introductory testimony page establish the May 8, 2007 session; the reporter certificate on page 35 repeats that session day. The certificate is separately dated May 23, 2007, not the testimony date. Native cover text reads Nay rather than May and is preserved. Only pages 1, 2 and 34–36 were visually inspected; page 36 is sparse. No complete testimony review, identity resolution, signature authentication or verification of assertions.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Nineteen selected full source pages across five PDFs; all other pages outside visual scope. Not full 117-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        34,
+        35,
+        36
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Nay 8, 2007",
+          "native_text_sha256": "6c751b65b35b71055b361a8acba8e19e424c7fd67bce800ac4842e2e089680c4"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "on the 8th day of may, 2007.",
+          "native_text_sha256": "ff8bd4539c55995f39983b25100105c3ec8037eab17e7c5bd571dc8c7725afff"
+        },
+        {
+          "pdf_page": 35,
+          "quote": "on the 8th day of May, 2007.",
+          "native_text_sha256": "d8b682fa08dbbe55016732ad406d8600e12a8b201b88a68d639731b2bf27bcef"
+        },
+        {
+          "pdf_page": 35,
+          "quote": "Dated at West Palm Beach, Florida this 23rd day",
+          "native_text_sha256": "d8b682fa08dbbe55016732ad406d8600e12a8b201b88a68d639731b2bf27bcef"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00009676",
+      "dataset": 8,
+      "source_sha256": "13ea95a6dd000f649397ae98de5d2aad715beb3f0af3c74527b77437151a3dcc",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "APRIL 2008",
+      "notes": "The cover gives April 2008 at month precision only. No day is inferred, including April 1. The inspected attachment form has a separate older version marker and unfilled date fields; these do not establish a guide issue day. Only pages 1, 2, 36 and 37 visually inspected, not the full guide. Primary day remains uncertain; no current policy, access permission or release authorization assessed, and source instructions were not executed.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Nineteen selected full source pages across five PDFs; all other pages outside visual scope. Not full 117-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        36,
+        37
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "APRIL 2008",
+          "native_text_sha256": "fea6715c4011ec1fd7314bd0ad4f79a7a33a8804cc7cfa8aff60534537b6a448"
+        },
+        {
+          "pdf_page": 36,
+          "quote": "ATTACHMENT B",
+          "native_text_sha256": "01a4632dfefaa332b2520000439baf8daee068ca2be48f4f31989a43a49d440d"
+        },
+        {
+          "pdf_page": 37,
+          "quote": "10a. Date",
+          "native_text_sha256": "35c1ac9f59f983e67be6cf1c93066c316d1b87782e5fd1a57f4b43bfdc8a6e91"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00039295",
+      "dataset": 9,
+      "source_sha256": "e9a6701ebf0d0cea5cba87f762bfd799121ab80034f4002e1e2f09eebcceb646",
+      "status": "dated",
+      "primary_date": "2008-01-24",
+      "date_type": "report",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "DATE: 1/24/2008",
+      "notes": "The primary date uses the Program Statement DATE field January 24, 2008, also printed in the inspected page 2 and 17 headers. The separate CORRECTED COPY 2/11/2008 marker identifies a correction/version day and is not substituted for that statement date. P5264.08 is an identifier, not a date. Only pages 1, 2 and 17 visually inspected; no full policy review, current-law assessment, implementation or compliance claim.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Nineteen selected full source pages across five PDFs; all other pages outside visual scope. Not full 117-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        17
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "DATE: 1/24/2008",
+          "native_text_sha256": "da65f063b939f6fdd4816175a653596f0dd531a0f8e03da61fa584b00dfa2d55"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "CORRECTED COPY 2/11/2008",
+          "native_text_sha256": "da65f063b939f6fdd4816175a653596f0dd531a0f8e03da61fa584b00dfa2d55"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "1/24/2008",
+          "native_text_sha256": "ee3a8277aa7c1d2647538ba9bfd87d6503be7ea834a5938b546d013f1e7c8d39"
+        },
+        {
+          "pdf_page": 17,
+          "quote": "1/24/2008",
+          "native_text_sha256": "80a2d5e17fbebdb25001f6a1decdd20fbeae49efeafe0ecd2917e86872bfcac3"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731023",
+      "dataset": 12,
+      "source_sha256": "eb21e327d83f3130a7dec8706d6dcc5cacc432854aa40b9edde47220fb54cac3",
+      "status": "dated",
+      "primary_date": "2023-07-24",
+      "date_type": "letter",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "July 24, 2023",
+      "notes": "The letter date is explicitly July 24, 2023 on page 1. The September 1, 2023 response deadline on page 13 and earlier referenced events/correspondence are separate roles. Native deadline text uses I rather than 1 and remains unchanged. Closing page 16 completes the letter context without establishing delivery or a response. Only pages 1, 13 and 16 visually inspected; financial/tax assertions, amounts, signatures, identities and outcomes were not independently verified; questions and source instructions were not acted upon.",
+      "review_method": "Codex source-render/native-text comparison at PDFium scale 1.8. Nineteen selected full source pages across five PDFs; all other pages outside visual scope. Not full 117-page visual/content review, independent authentication or transcript repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        13,
+        16
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "July 24, 2023",
+          "native_text_sha256": "9cfdb6abcb30f5ac0af9370ebbc0e84829a2959b7af4ae1e88f2c60b07ec5040"
+        },
+        {
+          "pdf_page": 13,
+          "quote": "questions no later than September I, 2023:",
+          "native_text_sha256": "3f865334a34c7fba08344cf587812390c5ac1a1cbf328bff92d1f4ad31d43ac8"
+        },
+        {
+          "pdf_page": 16,
+          "quote": "Sincerely,",
+          "native_text_sha256": "4b23e3b32e7bc79d79ca93a275095d49720869683b4e11eca682746b7b6db101"
+        }
+      ]
+    }
+  ]
+}
