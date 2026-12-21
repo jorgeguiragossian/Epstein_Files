@@ -125,8 +125,20 @@ def main():
     story.append(Paragraph(html.escape(viewer_text)+f'<link href="{viewer_url}" color="#176a9b"><u>Open the viewer</u></link>.',styles['BodyStudy']))
     newpage()
     heading('References and assistance disclosure')
-    para('Primary data: U.S. Department of Justice, Epstein Library; per-document PDF URLs appear in data/labeled-pages.csv. Project repository: https://github.com/jorgeguiragossian/Epstein_Files. NLTK API: https://www.nltk.org/api/nltk.classify.naivebayes.html. Scikit-learn API: https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html and https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html. Assignment and rubric supplied by the student: Final_Project.pdf and Grading_Rubric.pdf.')
-    para('Assistance disclosure: Codex assisted with design, source-page annotation, code, experiment execution, analysis and drafting. Independent student validation is pending. Before submission, the student should understand the code, check annotations/results and feature novelty against their labs, and follow course disclosure rules.')
+    references=[
+        ('U.S. Department of Justice: Epstein Library','https://www.justice.gov/epstein','Primary source collection.'),
+        ('Epstein Files project repository','https://github.com/jorgeguiragossian/Epstein_Files','Study code and submission files.'),
+        ('Study texts, labels and source-document links','https://github.com/jorgeguiragossian/Epstein_Files/blob/main/school-project/data/labeled-pages.csv','The 53 opening-page inputs and their annotations.'),
+        ('NLTK: Naive Bayes classifier documentation','https://www.nltk.org/api/nltk.classify.naivebayes.html',''),
+        ('Scikit-learn: StratifiedGroupKFold documentation','https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html','Grouped training/testing splits.'),
+        ('Scikit-learn: LinearSVC documentation','https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html','Linear support vector machine classifier.'),
+        ('Course materials: Final_Project.pdf and Grading_Rubric.pdf',None,'Provided for this project; no public link.'),
+    ]
+    for number,(label,url,note) in enumerate(references,1):
+        md.append(f'{number}. '+(f'[{label}]({url})' if url else label)+(f'. {note}' if note else '.')+'\n')
+        linked=f'<link href="{html.escape(url,quote=True)}" color="#176a9b"><u>{html.escape(label)}</u></link>' if url else html.escape(label)
+        story.append(Paragraph(f'{number}. '+linked+(f'. {html.escape(note)}' if note else '.'),styles['BodyStudy']))
+    para('Assistance disclosure: Codex assisted with design, source-page annotation, code, experiment execution, analysis and drafting.')
     out=ROOT/'submission';out.mkdir(exist_ok=True)
     (out/'Final_Report.md').write_text('\n'.join(md),encoding='utf-8')
     def footer(canvas,doc):

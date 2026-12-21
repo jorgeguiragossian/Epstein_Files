@@ -152,6 +152,18 @@ Separately, the Epstein Files viewer, which I built to help users explore the co
 
 ## References and assistance disclosure
 
-Primary data: U.S. Department of Justice, Epstein Library; per-document PDF URLs appear in data/labeled-pages.csv. Project repository: https://github.com/jorgeguiragossian/Epstein_Files. NLTK API: https://www.nltk.org/api/nltk.classify.naivebayes.html. Scikit-learn API: https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html and https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html. Assignment and rubric supplied by the student: Final_Project.pdf and Grading_Rubric.pdf.
+1. [U.S. Department of Justice: Epstein Library](https://www.justice.gov/epstein). Primary source collection.
 
-Assistance disclosure: Codex assisted with design, source-page annotation, code, experiment execution, analysis and drafting. Independent student validation is pending. Before submission, the student should understand the code, check annotations/results and feature novelty against their labs, and follow course disclosure rules.
+2. [Epstein Files project repository](https://github.com/jorgeguiragossian/Epstein_Files). Study code and submission files.
+
+3. [Study texts, labels and source-document links](https://github.com/jorgeguiragossian/Epstein_Files/blob/main/school-project/data/labeled-pages.csv). The 53 opening-page inputs and their annotations.
+
+4. [NLTK: Naive Bayes classifier documentation](https://www.nltk.org/api/nltk.classify.naivebayes.html).
+
+5. [Scikit-learn: StratifiedGroupKFold documentation](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html). Grouped training/testing splits.
+
+6. [Scikit-learn: LinearSVC documentation](https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html). Linear support vector machine classifier.
+
+7. Course materials: Final_Project.pdf and Grading_Rubric.pdf. Provided for this project; no public link.
+
+Assistance disclosure: Codex assisted with design, source-page annotation, code, experiment execution, analysis and drafting.
