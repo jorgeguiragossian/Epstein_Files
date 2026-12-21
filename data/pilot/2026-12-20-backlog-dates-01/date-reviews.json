@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Five existing original-pilot PDFs/seven source pages;two dated/three uncertain. Evidence archive only,not an acquisition or duplicate registered viewer batch.",
+  "reviews": [
+    {
+      "file_id": "EFTA00009794",
+      "dataset": 8,
+      "source_sha256": "5fa7b64301c26aaa935228833e048ebdeb5da2abe83c09992ac497c4effe3973",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 2,
+      "evidence_quote": "Current through Nov. 14, 2022",
+      "notes": "Two-page regulation extract: current-through cutoff,1992/1997source citations,1989/1990authorities and2022copyright are separate version/history markers,not issue/download/assembly day. Primary date uncertain. No current legal-status assessment,legal advice or finding of misconduct. Source instructions/links not executed.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Currentness",
+          "native_text_sha256": "fd9906c1eb5f59424e564cc7b3874e055060ef30cb2a5b96e74c0182a06bdaaf"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "Current through Nov. 14, 2022",
+          "native_text_sha256": "c081944c20d6367cbf75c6100756a5e0878affaa4aeea8d232cfd9f514a1a417"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01262782",
+      "dataset": 10,
+      "source_sha256": "bb9ad42fde1cd0b39675efacea60b045fb80645886255de7c3eadf4f0f50ae36",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Received: 07/08/2020 14:21:17",
+      "notes": "Booking-system printout distinguishes displayed arrest/received event07/02/2020,package received07/08/2020 and browser-print footer7/22/2020. None explicitly establishes original report creation/issue day here; primary uncertain. Status,charge,identity/photo and event assertions are not independently authenticated or findings of guilt. Native layout errors/redactions retained; no biometric matching,identifier reconstruction or source URL action.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "07/02/2020",
+          "native_text_sha256": "70dabbba441f017559bfef30ef352b9b7cfb7d57bfd0fa37b32c876ef57889c6"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "Received: 07/08/2020 14:21:17",
+          "native_text_sha256": "70dabbba441f017559bfef30ef352b9b7cfb7d57bfd0fa37b32c876ef57889c6"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "7/22/2020",
+          "native_text_sha256": "70dabbba441f017559bfef30ef352b9b7cfb7d57bfd0fa37b32c876ef57889c6"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "7/22/2020",
+          "native_text_sha256": "f1613a09a05f598587963a0071b42d8ec376318cdf9fcfdc44aa62de07e9131d"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01263329",
+      "dataset": 10,
+      "source_sha256": "eca7fd34718c8ab52de21d2250a6f6493a2a52f244a685b52365d245961f346a",
+      "status": "dated",
+      "primary_date": "2019-01-08",
+      "date_type": "communication",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "DATED: January 8, 2019",
+      "notes": "Source DATED line establishes January8,2019 for the custodian certification/declaration. Stated production same day and subpoena service December31,2018 are separate asserted events. No signature/custodian authority/record authenticity,actual production/service,legal admissibility or completeness independently verified; referenced produced records not separately acquired.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "DATED: January 8, 2019",
+          "native_text_sha256": "decd55a9aba79dd90761a942da993f388036b666436d15a6e9f959d47f413636"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "served on December 31, 2018",
+          "native_text_sha256": "decd55a9aba79dd90761a942da993f388036b666436d15a6e9f959d47f413636"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01264396",
+      "dataset": 10,
+      "source_sha256": "8cb24c3694f7faaee08b2c08648f78316c02ee7063d86d762903eb2d9824ea25",
+      "status": "dated",
+      "primary_date": "2019-06-18",
+      "date_type": "report",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Creation Date: 06/18/2019",
+      "notes": "Explicit Creation Date establishes June18,2019,corroborated by Run Date. Query interval2002\u20132006,individual2005/2006connection rows and laterprint/export footer are separate roles. Query basis Eastern versus source rowsUTC retained without converting dates/times. No subscriber identity,verified contacts,end-to-end calls,location/travel or actual conversation inferred; source says provider may have handled only a leg. No numeric/contact fields promoted or links/actions executed.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Creation Date: 06/18/2019",
+          "native_text_sha256": "cd83f525f41f27e9490e8ec134b0f67b8f77e12485a504e9c600ba5e74f9bef7"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "Run Date: 06/18/19",
+          "native_text_sha256": "cd83f525f41f27e9490e8ec134b0f67b8f77e12485a504e9c600ba5e74f9bef7"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "01/01/2002 12:00:00am to 12/31/2006 11:59:59pm",
+          "native_text_sha256": "cd83f525f41f27e9490e8ec134b0f67b8f77e12485a504e9c600ba5e74f9bef7"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731414",
+      "dataset": 12,
+      "source_sha256": "1d3c33236bc5f915b4085ebe0f7fb0085d118f2b3cef8d5dd185bfb3424a1e43",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA02731414",
+      "notes": "One-page photo-editing screenshot contains a redacted image and interface controls,with no legible date/time establishing capture,event,editing or PDF issue day. Native text is only the EFTA stamp,used as source-page anchor,not a date. Primary uncertain. No person/object/vessel/location identification,redaction reconstruction,metadata inference or image authenticity verification.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA02731414",
+          "native_text_sha256": "085172dade043b460a1dacaf425f17fb8bce46c2b902f1bdab74093a866216f2"
+        }
+      ]
+    }
+  ]
+}

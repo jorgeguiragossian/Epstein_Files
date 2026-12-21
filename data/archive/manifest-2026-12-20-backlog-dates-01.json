@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "bucket": "epstein-files-archive",
+  "batch": "2026-12-20-backlog-dates-01",
+  "source_revision": "25df1774b494a48d792b3142e1cc7174526adc19",
+  "scope": "Every current file in the selected batch (or all data/pilot if no batch), including PDFs, native/OCR evidence and metadata. Excludes Downloads, temporary QA sheets, software dependencies, credentials and Git internals.",
+  "files": [
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/cache/ds08-EFTA00009794.pdf",
+      "bytes": 146334,
+      "sha256": "5fa7b64301c26aaa935228833e048ebdeb5da2abe83c09992ac497c4effe3973",
+      "object_key": "evidence/sha256/5fa7b64301c26aaa935228833e048ebdeb5da2abe83c09992ac497c4effe3973"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/cache/ds10-EFTA01262782.pdf",
+      "bytes": 110213,
+      "sha256": "bb9ad42fde1cd0b39675efacea60b045fb80645886255de7c3eadf4f0f50ae36",
+      "object_key": "evidence/sha256/bb9ad42fde1cd0b39675efacea60b045fb80645886255de7c3eadf4f0f50ae36"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/cache/ds10-EFTA01263329.pdf",
+      "bytes": 48490,
+      "sha256": "eca7fd34718c8ab52de21d2250a6f6493a2a52f244a685b52365d245961f346a",
+      "object_key": "evidence/sha256/eca7fd34718c8ab52de21d2250a6f6493a2a52f244a685b52365d245961f346a"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/cache/ds10-EFTA01264396.pdf",
+      "bytes": 49376,
+      "sha256": "8cb24c3694f7faaee08b2c08648f78316c02ee7063d86d762903eb2d9824ea25",
+      "object_key": "evidence/sha256/8cb24c3694f7faaee08b2c08648f78316c02ee7063d86d762903eb2d9824ea25"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/cache/ds12-EFTA02731414.pdf",
+      "bytes": 326640,
+      "sha256": "1d3c33236bc5f915b4085ebe0f7fb0085d118f2b3cef8d5dd185bfb3424a1e43",
+      "object_key": "evidence/sha256/1d3c33236bc5f915b4085ebe0f7fb0085d118f2b3cef8d5dd185bfb3424a1e43"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/date-reviews.json",
+      "bytes": 8704,
+      "sha256": "4fa200066cc480547cb1a7666da650c4d6f7c7b0da1c8fc559099b75dcf84d01",
+      "object_key": "evidence/sha256/4fa200066cc480547cb1a7666da650c4d6f7c7b0da1c8fc559099b75dcf84d01"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/extractions/base-date-reviews.json",
+      "bytes": 39516,
+      "sha256": "381f568166b807c1f83305d45a87e663c78844f5ab06b0527ce1aa7b98c5dc24",
+      "object_key": "evidence/sha256/381f568166b807c1f83305d45a87e663c78844f5ab06b0527ce1aa7b98c5dc24"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/extractions/ds08-EFTA00009794.json",
+      "bytes": 13442,
+      "sha256": "78ba1b80e81903b0b85f7777c06c1c526ce1bf6d1b89bdee70de582e15dc0571",
+      "object_key": "evidence/sha256/78ba1b80e81903b0b85f7777c06c1c526ce1bf6d1b89bdee70de582e15dc0571"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/extractions/ds10-EFTA01262782.json",
+      "bytes": 11994,
+      "sha256": "ae695f4b3aef3e56069dda2e81042e5f646b063726ab5a1c6ef0df6e3f4d41c0",
+      "object_key": "evidence/sha256/ae695f4b3aef3e56069dda2e81042e5f646b063726ab5a1c6ef0df6e3f4d41c0"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/extractions/ds10-EFTA01263329.json",
+      "bytes": 5073,
+      "sha256": "0999ab801419ec2154348820842b4ad66d114fef06ef4355b0d32b4996f7afa9",
+      "object_key": "evidence/sha256/0999ab801419ec2154348820842b4ad66d114fef06ef4355b0d32b4996f7afa9"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/extractions/ds10-EFTA01264396.json",
+      "bytes": 7178,
+      "sha256": "ec56565df1763f14b497723fb8a7c6f8df010cbb4c52fda0ec90d09aa8ae1aff",
+      "object_key": "evidence/sha256/ec56565df1763f14b497723fb8a7c6f8df010cbb4c52fda0ec90d09aa8ae1aff"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/extractions/ds12-EFTA02731414.json",
+      "bytes": 1396,
+      "sha256": "6cc843879e437b00935ffb5a984316ba5cdec677cd73eb6e1b6329d991fb4937",
+      "object_key": "evidence/sha256/6cc843879e437b00935ffb5a984316ba5cdec677cd73eb6e1b6329d991fb4937"
+    },
+    {
+      "local_path": "data/pilot/2026-12-20-backlog-dates-01/review-sources.json",
+      "bytes": 3721,
+      "sha256": "e7f557c50f355fb1193fd4ca27ede2d99b4940a3d97bd0e70e7abddc523c3752",
+      "object_key": "evidence/sha256/e7f557c50f355fb1193fd4ca27ede2d99b4940a3d97bd0e70e7abddc523c3752"
+    }
+  ],
+  "file_count": 13,
+  "total_bytes": 772077
+}
