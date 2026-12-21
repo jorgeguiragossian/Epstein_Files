@@ -163,6 +163,12 @@ for fid in ['EFTA00003159','EFTA00003167','EFTA00003175','EFTA00003183','EFTA000
     review=catalog.document(fid)['date_review']
     assert review['status']=='uncertain' and review['primary_date'] is None
     assert catalog.search(q=fid,date_from='2019-07-06',date_to='2019-07-06')['total_documents']==0
+for fid in ['EFTA00003380','EFTA00003441','EFTA00008425','EFTA00008433','EFTA00008449','EFTA00008457']:
+    paths.extend([f'/api/documents/{fid}',f'/api/search?q={fid}&date_status=uncertain',
+                  f'/api/search?q={fid}&date_status=unreviewed',f'/api/search?q={fid}&date_from=2025-03-11&date_to=2025-03-11'])
+    review=catalog.document(fid)['date_review']
+    assert review['status']=='uncertain' and review['primary_date'] is None
+    assert catalog.search(q=fid,date_from='2025-03-11',date_to='2025-03-11')['total_documents']==0
 for path in paths:
     url=urlsplit(path);q={k:v[0] for k,v in parse_qs(url.query).items()}
     if url.path=='/api/overview':result=catalog.overview()

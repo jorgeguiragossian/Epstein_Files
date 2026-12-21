@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "scope": "Four existing published primary dates still unreviewed; six source-reviewed single-page photograph outcomes removed from prior 10. Not a new acquisition plan or promise of recoverable dates.",
+  "prior_backlog_sha256": "7add69bf8625650d32dc5ca8ee3e9779a05814fbd7923ee1114e1c9003eb1666",
+  "consolidated_base_date_reviews_sha256": "617f942af951bb9515679c608f1e97e1fc63d1abcb83386a634cd1fbcaf5a202",
+  "public_bundle_sha256": "41c7542bf9f8eed9cbb71bbec7131b99d971925e44b07d3fac5da6d39f3b0701",
+  "documents": [
+    {
+      "file_id": "EFTA00004105",
+      "dataset": 3,
+      "pages": 52,
+      "url": "https://www.justice.gov/epstein/files/DataSet%203/EFTA00004105.pdf"
+    },
+    {
+      "file_id": "EFTA00004250",
+      "dataset": 3,
+      "pages": 98,
+      "url": "https://www.justice.gov/epstein/files/DataSet%203/EFTA00004250.pdf"
+    },
+    {
+      "file_id": "EFTA00005878",
+      "dataset": 4,
+      "pages": 21,
+      "url": "https://www.justice.gov/epstein/files/DataSet%204/EFTA00005878.pdf"
+    },
+    {
+      "file_id": "EFTA02731260",
+      "dataset": 12,
+      "pages": 81,
+      "url": "https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731260.pdf"
+    }
+  ]
+}

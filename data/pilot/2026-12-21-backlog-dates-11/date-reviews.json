@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-21",
+  "scope": "Six existing single-page photograph PDFs / six pages hash-bound and fully rendered for date inspection. All six uncertain; no new acquisition or date propagation.",
+  "reviews": [
+    {
+      "file_id": "EFTA00003380",
+      "dataset": 3,
+      "source_sha256": "fe4b320ec77b2d0827741ef55944c6e9bf7481dbc5c5581b41c99166f49a2c41",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00003380",
+      "notes": "Single-page PDF containing a redacted group photograph; full rendered page inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is a page identifier, not a date. No person identified from appearance or hidden/redacted content reconstructed; no event, relationship, location or ownership claims authenticated. No day imported from a nearby file, external event timeline or another photograph. Embedded-camera metadata and external source-family linkage were not examined. Native text and redactions remain unchanged; primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. Magnified packaging-label crops also inspected for EFTA00008425 and EFTA00008449. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00003380",
+          "native_text_sha256": "b9120a1072b0cdc23a1b99d08f18ee1441a5418925a1e508ac232f3b15c9e676"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00003441",
+      "dataset": 3,
+      "source_sha256": "7d90dcff5798d360cb3db79519eeeb8c2bb0930fe6bd28faa1a7975564bac717",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00003441",
+      "notes": "Single-page PDF containing a redacted photograph; full rendered page inspected at PDFium scale 1.8 for explicit date evidence. No supported capture, creation or source-record day was established. The EFTA footer is a page identifier, not a date. No person identified from appearance or hidden/redacted content reconstructed; no event, relationship, location or ownership claims authenticated. No day imported from a nearby file, external event timeline or another photograph. Embedded-camera metadata and external source-family linkage were not examined. Native text and redactions remain unchanged; primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. Magnified packaging-label crops also inspected for EFTA00008425 and EFTA00008449. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00003441",
+          "native_text_sha256": "cc5f648805c57295178475f7f6be4b5d5d8f241f0ee12823a14047807b594663"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008425",
+      "dataset": 5,
+      "source_sha256": "679599aa965b08758af8b5b0eb0279ae480cfeb0b3759184b358326600246553",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00008425",
+      "notes": "Single-page photograph showing stacked envelopes and a taped evidence package; full rendered page inspected at PDFium scale 1.8 for explicit date evidence. A magnified packaging-label crop was also inspected; glare/occlusion or handwriting prevents treating small label entries as a verified photographic timestamp. Packaging, laboratory, case and item identifiers are not camera timestamps or a supported issue day for this photograph. Any collection/handling/seal date on a pictured object would concern that component, not independently establish capture or creation of this PDF. No date propagated from the March 11, 2025 title sheet EFTA00008409 or neighboring file order. Embedded-camera metadata and external source-family linkage were not examined. No package opened, hidden content inferred, custody/authenticity certified or native text repaired; primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. Magnified packaging-label crops also inspected for EFTA00008425 and EFTA00008449. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00008425",
+          "native_text_sha256": "3ceb0fdd3953f2563e8d509274359c65f4e773446c8d8d532731085f127e09d9"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008433",
+      "dataset": 5,
+      "source_sha256": "9de6abca30274db2b1ecef1c1c6e4bc52cdbeb6c8b4d69273fa7840771dd128a",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00008433",
+      "notes": "Single-page photograph showing a closed envelope; full rendered page inspected at PDFium scale 1.8 for explicit date evidence. Packaging, laboratory, case and item identifiers are not camera timestamps or a supported issue day for this photograph. Any collection/handling/seal date on a pictured object would concern that component, not independently establish capture or creation of this PDF. No date propagated from the March 11, 2025 title sheet EFTA00008409 or neighboring file order. Embedded-camera metadata and external source-family linkage were not examined. No package opened, hidden content inferred, custody/authenticity certified or native text repaired; primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. Magnified packaging-label crops also inspected for EFTA00008425 and EFTA00008449. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00008433",
+          "native_text_sha256": "1a43f11232f4954f0b0b0e4ad92522cdb2dd7bd2037e5a94cb978146bb8c9cc1"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008449",
+      "dataset": 5,
+      "source_sha256": "025aaa2fd7334dd1e0e7985cf88190e5233359eed613bec8362ad6bce75d8c15",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00008449",
+      "notes": "Single-page photograph showing a taped evidence box with laboratory labels; full rendered page inspected at PDFium scale 1.8 for explicit date evidence. A magnified packaging-label crop was also inspected; glare/occlusion or handwriting prevents treating small label entries as a verified photographic timestamp. Packaging, laboratory, case and item identifiers are not camera timestamps or a supported issue day for this photograph. Any collection/handling/seal date on a pictured object would concern that component, not independently establish capture or creation of this PDF. No date propagated from the March 11, 2025 title sheet EFTA00008409 or neighboring file order. Embedded-camera metadata and external source-family linkage were not examined. No package opened, hidden content inferred, custody/authenticity certified or native text repaired; primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. Magnified packaging-label crops also inspected for EFTA00008425 and EFTA00008449. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00008449",
+          "native_text_sha256": "c6dbc54c63b39584774fc9be61ebb007c8642d86601f90dbba9d0fe2166d67e0"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008457",
+      "dataset": 5,
+      "source_sha256": "3b38a13ff7f9bb4c9f4bd69ab466daf7c4c3a2264df4784b88c3fbcca8ae5952",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00008457",
+      "notes": "Single-page photograph showing a closed envelope; full rendered page inspected at PDFium scale 1.8 for explicit date evidence. Packaging, laboratory, case and item identifiers are not camera timestamps or a supported issue day for this photograph. Any collection/handling/seal date on a pictured object would concern that component, not independently establish capture or creation of this PDF. No date propagated from the March 11, 2025 title sheet EFTA00008409 or neighboring file order. Embedded-camera metadata and external source-family linkage were not examined. No package opened, hidden content inferred, custody/authenticity certified or native text repaired; primary date uncertain.",
+      "review_method": "Codex full-page source-render/native-text comparison at PDFium scale 1.8. All six pages of six single-page photograph PDFs visually inspected for date evidence. Magnified packaging-label crops also inspected for EFTA00008425 and EFTA00008449. No embedded-camera metadata, external linkage, independent authentication or native text repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00008457",
+          "native_text_sha256": "d98067be0b3547b27c5f333c295d1530c5c91455535eadbb8bc852e3b8d7f6d9"
+        }
+      ]
+    }
+  ]
+}
