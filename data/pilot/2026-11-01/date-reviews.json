@@ -1110,6 +1110,103 @@
           "native_text_sha256": "95c8187f4d1a130f94b38c4a82ea8574a29820dbc35478de96204d73514ca8e1"
         }
       ]
+    },
+    {
+      "file_id": "EFTA01262895",
+      "dataset": 10,
+      "source_sha256": "0899bfff2c9ba6bf5f34cab24b22173bfe962a5a8cfd9eec248fc9c98a308b80",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Date and time issued:",
+      "notes": "Five-page warrant/return/AttachmentApacket,all pages date-role compared. Handwritten issuance field is faint and not normalized with sufficient confidence; native extraction omits its digits. Primary day remains uncertain. July12,2019is an execute-on-or-before deadline,not issue or execution day. Application reference supplies no separate application day;no separate filing timestamp established. Page2return/execution/inventory/certification fields unfilled,not evidence execution did or did not occur. AO93Rev01/17 and attachment2017.08.02are template/version markers. No signature authenticity,current legal force,service,search completion,inventory accuracy,device contents,identity or guilt verified; source commands not executed.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date and time issued:",
+          "native_text_sha256": "dd36da7432f1ad4643d63da7d2e5d56bc9d492cb12a4cf70d70f37a07fba077c"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "July 12, 2019",
+          "native_text_sha256": "dd36da7432f1ad4643d63da7d2e5d56bc9d492cb12a4cf70d70f37a07fba077c"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "Date and time warrant executed:",
+          "native_text_sha256": "5ea5e38def95fa6b9ca731f5933264e37d0a5b65fc2179a8a940f54b3775717d"
+        },
+        {
+          "pdf_page": 3,
+          "quote": "2017.08.02",
+          "native_text_sha256": "f582b772da062ce435bafbffcc7db45354161376716d64240bec4d2a5ef8d7cc"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA01263093",
+      "dataset": 10,
+      "source_sha256": "cf19861c90eae8983084143402f567c4f3e136df71d8aa8948d417407c80cd67",
+      "status": "dated",
+      "primary_date": "2020-06-26",
+      "date_type": "court_order",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Date and and time issued: 6/26/2020 9:11 am",
+      "notes": "Nine-page warrant/return/AttachmentApacket,all pages date-role compared. Explicit Date and time issued establishes June26,2020calendar day. Application is referenced but no separately dated application or filing stamp is established. Execute-on-or-before line and page2return/execution/inventory/certification fields unfilled;no actual execution day or completed search inferred. Historical seizure dates differ from issuance;coverJuly6,2019versus AttachmentAJuly6,2020is an apparent source-year discrepancy retained,not silently corrected. Other historicalJuly11/August12,2019dates and template2017markers remain separate. No signature authenticity,current legal force,service,ownership,device contents,identity or guilt independently verified;source instructions not executed.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Date and and time issued: 6/26/2020 9:11 am",
+          "native_text_sha256": "d5b4ffc292d00b4aa991e2ac3160f15818acb050885c9a7216434029bdd2c1d4"
+        },
+        {
+          "pdf_page": 1,
+          "quote": "July 6, 2019",
+          "native_text_sha256": "d5b4ffc292d00b4aa991e2ac3160f15818acb050885c9a7216434029bdd2c1d4"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "Date and time warrant executed:",
+          "native_text_sha256": "be0e09b74c0631280e739ab0116ecab98ccd3c1a817bacd8a925d9555b91f552"
+        },
+        {
+          "pdf_page": 3,
+          "quote": "July 6, 2020",
+          "native_text_sha256": "bd277ee143455379ab349b3018948c7ae2c81725c56d99013e4311ebd16a1030"
+        },
+        {
+          "pdf_page": 6,
+          "quote": "August 12, 2019",
+          "native_text_sha256": "94180361ca664ca42333e7591184b6ceafc1db7275899ce4a3da158f181f2247"
+        }
+      ]
     }
   ]
 }

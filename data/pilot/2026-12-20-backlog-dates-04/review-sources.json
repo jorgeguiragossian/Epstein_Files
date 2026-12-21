@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "source_batch": "data/pilot/2026-11-01",
+  "reviewed_on": "2026-12-20",
+  "backlog_checkpoint": "data/pilot/2026-12-20-backlog-dates-03-completion/date-review-backlog.json",
+  "backlog_checkpoint_sha256": "46b5273bd4d5ef264dd9a8cf48503b5e687389475c86952a63fa20aa7c142128",
+  "published_baseline_sha256": "944562f985bf8498807c4673479bbfffc4cab999caf77c6dfb06acede14996a9",
+  "consolidated_base_date_reviews_sha256": "21d307bed022801b08209cb8489ed5545c59734610897b33a57495d8456c90bb",
+  "source_files": [
+    {
+      "file_id": "EFTA01262895",
+      "dataset": 10,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds10-EFTA01262895.pdf",
+      "source_sha256": "0899bfff2c9ba6bf5f34cab24b22173bfe962a5a8cfd9eec248fc9c98a308b80",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds10-EFTA01262895.json",
+      "native_extraction_sha256": "426219097aee7597a7b74a5ecde9f959c54022a2549bcedca6d7cd88720aa411",
+      "inspected_page_text_sha256": {
+        "1": "dd36da7432f1ad4643d63da7d2e5d56bc9d492cb12a4cf70d70f37a07fba077c",
+        "2": "5ea5e38def95fa6b9ca731f5933264e37d0a5b65fc2179a8a940f54b3775717d",
+        "3": "f582b772da062ce435bafbffcc7db45354161376716d64240bec4d2a5ef8d7cc",
+        "4": "d2a1e85d1cba889edcb0180bbdac95d61258f82a2edf24657346c6c1e3cf7e0c",
+        "5": "8f0e3c1393c9d305644ec1317e82836cf76ac2c1d5e03f013181fcc7cf2b93f6"
+      }
+    },
+    {
+      "file_id": "EFTA01263093",
+      "dataset": 10,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds10-EFTA01263093.pdf",
+      "source_sha256": "cf19861c90eae8983084143402f567c4f3e136df71d8aa8948d417407c80cd67",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds10-EFTA01263093.json",
+      "native_extraction_sha256": "30e5dee275b706860a964f79289f1a3fa1fe2e4f175a3fdffd992fb92460996b",
+      "inspected_page_text_sha256": {
+        "1": "d5b4ffc292d00b4aa991e2ac3160f15818acb050885c9a7216434029bdd2c1d4",
+        "2": "be0e09b74c0631280e739ab0116ecab98ccd3c1a817bacd8a925d9555b91f552",
+        "3": "bd277ee143455379ab349b3018948c7ae2c81725c56d99013e4311ebd16a1030",
+        "4": "052a9e58d80db94af8816d4811f60d8cfa870482bfc493f67023d36d05224a2a",
+        "5": "a607c43794c9adde9ce10718cc87e55875c3e1cab818e66140cd4167f84a5810",
+        "6": "94180361ca664ca42333e7591184b6ceafc1db7275899ce4a3da158f181f2247",
+        "7": "84199b6a1b719417f0eda2e71630794f430726bc6e3c7e8061a868526755582d",
+        "8": "fb4a716a817c24233f859f1c10437e0e09d065fdef2f644a509bf3a505c5b7de",
+        "9": "2510f960eb1cea731eed8153614ba40c0f4f2fddbc9ddab59979bb76686b7d78"
+      }
+    }
+  ],
+  "scope": "Byte-identical source/native copies for bounded private restore verification;not new acquisition. Original base metadata snapshot retained privately;originals unchanged."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "scope": "Date-role editorial observations on two source-bound warrants only;not authentication,legal-status review or proof of execution. All fourteen source pages visually compared;native unchanged.",
+  "reviews": [
+    {
+      "file_id": "EFTA01262895",
+      "source_sha256": "0899bfff2c9ba6bf5f34cab24b22173bfe962a5a8cfd9eec248fc9c98a308b80",
+      "application_date": null,
+      "issuance_date": null,
+      "issuance_status": "handwritten_field_not_confidently_normalized",
+      "filing_date": null,
+      "execution_date": null,
+      "execution_deadline": "2019-07-12",
+      "deadline_pdf_page": 1,
+      "deadline_native_quote": "July 12, 2019",
+      "return_pdf_page": 2,
+      "return_status": "unfilled_execution_inventory_and_certification_fields",
+      "form_version_status": "not_primary_date",
+      "issue_field_crop": {
+        "local_path": "extractions/62895-issue-date.png",
+        "sha256": "b01a2e2e0d1ecbfcdeb3c994d8a91ad0a8d1dd6ee6e54388c9dd1a52bc5d36b0"
+      }
+    },
+    {
+      "file_id": "EFTA01263093",
+      "source_sha256": "cf19861c90eae8983084143402f567c4f3e136df71d8aa8948d417407c80cd67",
+      "application_date": null,
+      "issuance_date": "2020-06-26",
+      "issuance_pdf_page": 1,
+      "issuance_native_quote": "Date and and time issued: 6/26/2020 9:11 am",
+      "filing_date": null,
+      "execution_date": null,
+      "execution_deadline": null,
+      "return_pdf_page": 2,
+      "return_status": "unfilled_execution_inventory_and_certification_fields",
+      "source_year_discrepancy": {
+        "cover_pdf_page": 1,
+        "cover_native_quote": "July 6, 2019",
+        "attachment_pdf_page": 3,
+        "attachment_native_quote": "July 6, 2020",
+        "resolution": "unresolved_source_wording_retained"
+      }
+    }
+  ]
+}
