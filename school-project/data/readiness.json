@@ -1,0 +1,33 @@
+{
+  "source_bundle_sha256": "68be343f3d6bef60c3ba43749ed315c6a9d26efb334ed17b0a985632f7f9ac5d",
+  "source_build": {
+    "source_revision": "ad09079e0ee1ec9913a245aab94a0e5d633a3fc8",
+    "base_path": "/Epstein_Files/",
+    "documents": 265,
+    "pages": 3434,
+    "name_phrases": 22,
+    "email_candidates": 275,
+    "data_bytes": 8760293,
+    "publication": "public full pilot; no source PDF copies or credentials"
+  },
+  "documents": 265,
+  "pdf_pages": 3434,
+  "classification_input": "Opening PDF page only;one example per source PDF;page1classification,not full packet classification",
+  "readiness_counts": {
+    "image_or_sparse": 83,
+    "text_adequate": 150,
+    "text_limited": 32
+  },
+  "candidate_counts": {
+    "manual_screen": 50,
+    "correspondence": 65,
+    "legal": 20,
+    "financial": 15
+  },
+  "overlap_pairs": 4,
+  "overlap_kinds": {
+    "high_opening_overlap": 4
+  },
+  "ground_truth_labels_created": 0,
+  "warning": "Rules are annotation-routing suggestions,not gold labels or evaluated classifier results. Non-random pilot;class and quality coverage limits must be reported."
+}

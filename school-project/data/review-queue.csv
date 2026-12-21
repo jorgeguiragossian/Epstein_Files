@@ -1,0 +1,55 @@
+file_id,suggested_label,pdf_page,gold_label,group_id,reviewer,rationale
+EFTA00008874,legal,1,legal,legal_indictments,Codex (AI-assisted editorial source review),Court caption and indictment heading on opening page.
+EFTA00008998,legal,1,legal,legal_indictments,Codex (AI-assisted editorial source review),Court caption and indictment heading on opening page.
+EFTA00009329,legal,1,legal,legal_transcripts,Codex (AI-assisted editorial source review),Hearing transcript cover or line-numbered Q/A transcript.
+EFTA00009654,legal,1,legal,legal_court_orders,Codex (AI-assisted editorial source review),Court caption and order language on opening page.
+EFTA00009658,legal,1,legal,legal_court_orders,Codex (AI-assisted editorial source review),Court caption and order language on opening page.
+EFTA00009664,legal,1,legal,legal_court_orders,Codex (AI-assisted editorial source review),Court caption and order language on opening page.
+EFTA00009747,legal,1,legal,legal_indictments,Codex (AI-assisted editorial source review),Court caption and indictment heading on opening page.
+EFTA00009794,legal,1,legal,EFTA00009794,Codex (AI-assisted editorial source review),"Numbered regulation extract, rather than addressed correspondence."
+EFTA00018844,legal,1,legal,legal_court_orders,Codex (AI-assisted editorial source review),Court caption and order language on opening page.
+EFTA00027884,legal,1,legal,legal_transcripts,Codex (AI-assisted editorial source review),Hearing transcript cover or line-numbered Q/A transcript.
+EFTA00039826,legal,1,legal,EFTA00039826,Codex (AI-assisted editorial source review),Letter submitted BY ECF to a judge: legal function takes priority over letter layout.
+EFTA00075976,legal,1,legal,legal_court_orders,Codex (AI-assisted editorial source review),Court caption and order language on opening page.
+EFTA01262784,legal,1,legal,legal_pen_applications,Codex (AI-assisted editorial source review),Court-directed pen-register application with statutory references.
+EFTA01262791,legal,1,legal,legal_pen_applications,Codex (AI-assisted editorial source review),Court-directed pen-register application with statutory references.
+EFTA01262798,legal,1,legal,legal_pen_applications,Codex (AI-assisted editorial source review),Court-directed pen-register application with statutory references.
+EFTA01262895,legal,1,legal,legal_search_warrants,Codex (AI-assisted editorial source review),Search and seizure warrant form with court caption.
+EFTA01263093,legal,1,legal,legal_search_warrants,Codex (AI-assisted editorial source review),Search and seizure warrant form with court caption.
+EFTA02857524,legal,1,legal,EFTA02857524,Codex (AI-assisted editorial source review),Prosecution memorandum seeking approval of an indictment: legal function.
+EFTA00083989,financial,1,exclude_ocr,EFTA00083989,Codex (AI-assisted editorial source review),"Source image is a bank account application, but native text is dominated by garbled extraction; excluded before evaluation."
+EFTA01280951,financial,1,financial,EFTA01280951,Codex (AI-assisted editorial source review),Fifth Third bank statement with account summary and transaction tables.
+EFTA01285058,financial,1,financial,financial_db_statements,Codex (AI-assisted editorial source review),Bank account summary and transaction/balance table.
+EFTA01285834,financial,1,financial,financial_db_statements,Codex (AI-assisted editorial source review),Bank account summary and transaction/balance table.
+EFTA01285837,financial,1,financial,financial_db_statements,Codex (AI-assisted editorial source review),Bank account summary and transaction/balance table.
+EFTA01286095,financial,1,financial,financial_db_statements,Codex (AI-assisted editorial source review),Bank account summary and transaction/balance table.
+EFTA01287122,financial,1,financial,financial_db_statements,Codex (AI-assisted editorial source review),Bank account summary and transaction/balance table.
+EFTA01288145,financial,1,financial,financial_db_statements,Codex (AI-assisted editorial source review),Bank account summary and transaction/balance table.
+EFTA01288148,financial,1,financial,financial_db_statements,Codex (AI-assisted editorial source review),Bank account summary and transaction/balance table.
+EFTA01288151,financial,1,financial,financial_db_statements,Codex (AI-assisted editorial source review),Bank account summary and transaction/balance table.
+EFTA01288154,financial,1,financial,financial_db_statements,Codex (AI-assisted editorial source review),Bank account summary and transaction/balance table.
+EFTA01291697,financial,1,financial,EFTA01291697,Codex (AI-assisted editorial source review),Portfolio statement with account value and asset allocation tables.
+EFTA01294998,financial,1,financial,financial_kyc,Codex (AI-assisted editorial source review),Bank AML due-diligence search checklist with KYC instructions.
+EFTA01296188,financial,1,financial,financial_kyc,Codex (AI-assisted editorial source review),Bank AML due-diligence search checklist with KYC instructions.
+EFTA01297550,financial,1,financial,financial_kyc,Codex (AI-assisted editorial source review),Bank AML due-diligence search checklist with KYC instructions.
+EFTA00005707,correspondence,1,correspondence,EFTA00005707,Codex (AI-assisted editorial source review),Addressed internal agency communication with To/From routing and synopsis.
+EFTA00009823,correspondence,1,correspondence,EFTA00009823,Codex (AI-assisted editorial source review),Visible From/To/Subject or Date headers and addressed email/reply text.
+EFTA00009865,correspondence,1,correspondence,EFTA00009865,Codex (AI-assisted editorial source review),Visible From/To/Subject or Date headers and addressed email/reply text.
+EFTA00019484,correspondence,1,correspondence,EFTA00019484,Codex (AI-assisted editorial source review),Visible From/To/Subject or Date headers and addressed email/reply text.
+EFTA00027912,correspondence,1,correspondence,EFTA00027912,Codex (AI-assisted editorial source review),Visible From/To/Subject or Date headers and addressed email/reply text.
+EFTA00039023,correspondence,1,correspondence,EFTA00039023,Codex (AI-assisted editorial source review),Visible From/To/Subject or Date headers and addressed email/reply text.
+EFTA00039419,correspondence,1,correspondence,EFTA00039419,Codex (AI-assisted editorial source review),Visible From/To/Subject or Date headers and addressed email/reply text.
+EFTA00064578,correspondence,1,correspondence,EFTA00064578,Codex (AI-assisted editorial source review),Visible From/To/Subject or Date headers and addressed email/reply text.
+EFTA00072577,correspondence,1,correspondence,EFTA00072577,Codex (AI-assisted editorial source review),Visible From/To/Subject or Date headers and addressed email/reply text.
+EFTA00082132,correspondence,1,correspondence,EFTA00082132,Codex (AI-assisted editorial source review),Visible From/To/Subject or Date headers and addressed email/reply text.
+EFTA00085769,correspondence,1,correspondence,EFTA00085769,Codex (AI-assisted editorial source review),Visible From/To/Subject or Date headers and addressed email/reply text.
+EFTA02212883,correspondence,1,correspondence,correspondence_private_exports,Codex (AI-assisted editorial source review),Visible addressed email headers and message/reply text.
+EFTA02212946,correspondence,1,correspondence,correspondence_private_exports,Codex (AI-assisted editorial source review),Visible addressed email headers and message/reply text.
+EFTA02213471,correspondence,1,correspondence,correspondence_private_exports,Codex (AI-assisted editorial source review),Visible addressed email headers and message/reply text.
+EFTA02215611,correspondence,1,correspondence,correspondence_private_exports,Codex (AI-assisted editorial source review),Visible addressed email headers and message/reply text.
+EFTA02218452,correspondence,1,correspondence,correspondence_private_exports,Codex (AI-assisted editorial source review),Visible addressed email headers and message/reply text.
+EFTA02731477,correspondence,1,correspondence,correspondence_referral_followups,Codex (AI-assisted editorial source review),Email headers and referral/follow-up messages; memo appears within an email.
+EFTA02731484,correspondence,1,correspondence,correspondence_referral_followups,Codex (AI-assisted editorial source review),Email headers and referral/follow-up messages; memo appears within an email.
+EFTA02731593,correspondence,1,correspondence,correspondence_referral_followups,Codex (AI-assisted editorial source review),Email headers and referral/follow-up messages; memo appears within an email.
+EFTA02731646,correspondence,1,correspondence,correspondence_referral_followups,Codex (AI-assisted editorial source review),Email headers and referral/follow-up messages; memo appears within an email.
+EFTA02731729,correspondence,1,correspondence,correspondence_referral_followups,Codex (AI-assisted editorial source review),Email headers and referral/follow-up messages; memo appears within an email.

@@ -1,0 +1,5 @@
+file_a,file_b,kind,jaccard,containment,group_review
+EFTA00008874,EFTA00008998,high_opening_overlap,0.8141,0.9101,required_before_evaluation
+EFTA01262784,EFTA01262791,high_opening_overlap,0.8192,0.9098,required_before_evaluation
+EFTA01262784,EFTA01262798,high_opening_overlap,0.8358,0.918,required_before_evaluation
+EFTA01262791,EFTA01262798,high_opening_overlap,0.9644,0.9839,required_before_evaluation

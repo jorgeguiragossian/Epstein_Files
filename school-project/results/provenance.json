@@ -1,0 +1,82 @@
+{
+  "seed": 1729,
+  "python": "3.12.14",
+  "versions": {
+    "nltk": "3.9.2",
+    "scikit-learn": "1.7.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.10.7"
+  },
+  "input_sha256": "09bd38f5423ea4f1862fc409544fecfa01c0a56966332a0f507de24fbdc13f4c",
+  "classes": [
+    "correspondence",
+    "financial",
+    "legal"
+  ],
+  "samples": 53,
+  "class_counts": {
+    "legal": 18,
+    "financial": 14,
+    "correspondence": 21
+  },
+  "groups": 25,
+  "groups_per_class": {
+    "correspondence": 13,
+    "financial": 4,
+    "legal": 8
+  },
+  "splitter": "StratifiedGroupKFold(n_splits=3, shuffle=True, random_state=1729)",
+  "configs": {
+    "nb_raw_unigrams_1000": {
+      "clean": false,
+      "k": 1000,
+      "bigrams": 0,
+      "structure": false,
+      "algorithm": "nb"
+    },
+    "nb_clean_unigrams_500": {
+      "clean": true,
+      "k": 500,
+      "bigrams": 0,
+      "structure": false,
+      "algorithm": "nb"
+    },
+    "nb_clean_unigrams_1000": {
+      "clean": true,
+      "k": 1000,
+      "bigrams": 0,
+      "structure": false,
+      "algorithm": "nb"
+    },
+    "nb_clean_bigrams": {
+      "clean": true,
+      "k": 1000,
+      "bigrams": 500,
+      "structure": false,
+      "algorithm": "nb"
+    },
+    "nb_clean_structure": {
+      "clean": true,
+      "k": 1000,
+      "bigrams": 0,
+      "structure": true,
+      "algorithm": "nb"
+    },
+    "nb_combined": {
+      "clean": true,
+      "k": 1000,
+      "bigrams": 500,
+      "structure": true,
+      "algorithm": "nb"
+    },
+    "svm_combined": {
+      "clean": true,
+      "k": 1000,
+      "bigrams": 500,
+      "structure": true,
+      "algorithm": "svm"
+    }
+  },
+  "selection": "Predeclared feature configurations; no independent final test set. Exploratory comparison."
+}

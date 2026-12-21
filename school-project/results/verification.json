@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "comparison": "Byte-identical independent second execution in the recorded runtime",
+  "files": [
+    {
+      "path": "comparison.csv",
+      "sha256": "5e3378bd63e83e686be43fe5d743d5322ee1b83937f15e91254705fd5e7dcdec"
+    },
+    {
+      "path": "folds.json",
+      "sha256": "020ac5509e465ef039b72a2ea28a2a04ffcec2ac48851aea12d023de61bcb294"
+    },
+    {
+      "path": "metrics.json",
+      "sha256": "091d47add9352eb5b88097c81c2962b9a4d580d0faa554b6f040dcc7999cbba7"
+    },
+    {
+      "path": "predictions.csv",
+      "sha256": "645eb9b3439cf7ec1a1719e65f9dcbe9b5ea2b0c168f7ff84214a3a0c5da5db5"
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "e2248f683425655f6d40ce107abdea2efab92b1aa4a35b02029e3db15bfdd529"
+    },
+    {
+      "path": "vocabularies/nb_clean_bigrams-fold-1.json",
+      "sha256": "a91b4b3c1f22797da4231abac5c31c828c02c2bcffa67d6e09885563a371d3e9"
+    },
+    {
+      "path": "vocabularies/nb_clean_bigrams-fold-2.json",
+      "sha256": "44fb3ee5dd0825a494351e202a0d4618e91923d7cf0c45c1e26d06863594706f"
+    },
+    {
+      "path": "vocabularies/nb_clean_bigrams-fold-3.json",
+      "sha256": "b963464481747991b5665c65da8229ebf0986f9f032d31dc31919a36806ede5a"
+    },
+    {
+      "path": "vocabularies/nb_clean_structure-fold-1.json",
+      "sha256": "82972e802e656ce9d77cfd549adee46bddffac29d5aec48956024a2ff5b8cd48"
+    },
+    {
+      "path": "vocabularies/nb_clean_structure-fold-2.json",
+      "sha256": "1b23f112c70a4a51f7f63e4d03d9955bb4016abef685c2c9f4537bceba2ce256"
+    },
+    {
+      "path": "vocabularies/nb_clean_structure-fold-3.json",
+      "sha256": "6a7919b8a165b1c5c1433c9d815fc2d286d97a8f35715d651a060f50f337562f"
+    },
+    {
+      "path": "vocabularies/nb_clean_unigrams_1000-fold-1.json",
+      "sha256": "78a510e2edc512b1eaec466edb674c65883e723721a8584508c98d0bb50d9708"
+    },
+    {
+      "path": "vocabularies/nb_clean_unigrams_1000-fold-2.json",
+      "sha256": "b1c80691743110b2074d1c37faa65593385ce33e9d9d46a0456a3177fdc1537a"
+    },
+    {
+      "path": "vocabularies/nb_clean_unigrams_1000-fold-3.json",
+      "sha256": "585656ea85b9c8267e40a7a21e879a0b00a1e35f1d31b4c9db0e22ac3197ba1b"
+    },
+    {
+      "path": "vocabularies/nb_clean_unigrams_500-fold-1.json",
+      "sha256": "38a3d5b7170d7ee473c1c259b926a93df5620d344ed653a19c25ccf367640cd7"
+    },
+    {
+      "path": "vocabularies/nb_clean_unigrams_500-fold-2.json",
+      "sha256": "5a2d7f38ab67ba07cadd3a9488bf6d2b0989e1dec7ed479f0aef5015f3845978"
+    },
+    {
+      "path": "vocabularies/nb_clean_unigrams_500-fold-3.json",
+      "sha256": "22efd213b014159399a42f82cd743c61760ebcad7d32066a3d4f382377058ece"
+    },
+    {
+      "path": "vocabularies/nb_combined-fold-1.json",
+      "sha256": "9e0a56df9da905eb3dd28e3bb6230f23ab7117b0adf1e2ad36ed218219b7a3c0"
+    },
+    {
+      "path": "vocabularies/nb_combined-fold-2.json",
+      "sha256": "eeeb4c85ad5eaa9fabbea78af6d9555ea2ede61ef9fe6b37cf64b7e130cc86cf"
+    },
+    {
+      "path": "vocabularies/nb_combined-fold-3.json",
+      "sha256": "86d168da8938a4f81127e1cf2328c52d64cbe4b76de61deb935386cf07139805"
+    },
+    {
+      "path": "vocabularies/nb_raw_unigrams_1000-fold-1.json",
+      "sha256": "04ecc5388aec964f1a6b03d19954d343c08c0402d6a89eb617a385538e500a29"
+    },
+    {
+      "path": "vocabularies/nb_raw_unigrams_1000-fold-2.json",
+      "sha256": "5632eda53ce294d63e2e90674d1acad73dd0a53835491c75ba626eb5b0e314e9"
+    },
+    {
+      "path": "vocabularies/nb_raw_unigrams_1000-fold-3.json",
+      "sha256": "c0012bc0718bd8cfd07c6a4b50124c0ada24700f3f642ceabd1116fbb6c98d5b"
+    },
+    {
+      "path": "vocabularies/svm_combined-fold-1.json",
+      "sha256": "31562774e0a783dfd9afacecfc1b66cacfb44e8cab7d83b3b279e2b4d4c6e3cd"
+    },
+    {
+      "path": "vocabularies/svm_combined-fold-2.json",
+      "sha256": "5daea23870380626364a7c5f031fee053e6bc86a13c037ed38d961b7da782306"
+    },
+    {
+      "path": "vocabularies/svm_combined-fold-3.json",
+      "sha256": "dc4b2a3a4f56268bb3f34665982ea4d776c7017db07d73816be97413abc507da"
+    }
+  ],
+  "invariant_checks": "python -m unittest discover -s school-project -p test_study.py: 2 tests passed"
+}
