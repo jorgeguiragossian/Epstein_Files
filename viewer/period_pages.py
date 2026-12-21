@@ -66,7 +66,11 @@ def attach_page_scopes(prepared, manifest):
     by_id = {m['file_id']: (m, ex) for m, _, ex, _ in prepared}
     seen = set()
     updates = []
-    for review in manifest['reviews']:
+    reviews = [(r, True) for r in manifest['reviews']]
+    reviews += [(r, False) for r in manifest.get('deferred_reviews', [])]
+    if not reviews:
+        raise ValueError('Reporting-period review is empty.')
+    for review, accepted in reviews:
         fid = review['file_id']
         if fid in seen or fid not in by_id:
             raise ValueError('Duplicate or unknown reporting-period source.')
@@ -84,6 +88,15 @@ def attach_page_scopes(prepared, manifest):
         quality = metric.get('source_quality_review', {})
         observations = quality.get('date_observations', [])
         period_observations = [o for o in observations if o['role'] in ROLES and o.get('period_start') and o.get('period_end')]
+        if not accepted:
+            periods = [{k: o[k] for k in ('role','period_start','period_end','pdf_page')} for o in period_observations]
+            if (review.get('status') != 'unresolved' or not periods or review.get('periods') != periods
+                    or any('page_scope' in o for o in period_observations)
+                    or 'components' in review or 'page_scope' in review
+                    or not review.get('scope') or 'reporting_period_boundary_review' in quality):
+                raise ValueError('Unresolved boundary review changed or promotes a page range.')
+            updates.append((quality, review, None))
+            continue
         if len(review['components']) != len(period_observations):
             raise ValueError('Reviewed reporting-period coverage changed.')
         covered = set()
@@ -110,6 +123,13 @@ def attach_page_scopes(prepared, manifest):
             raise ValueError('Statement page partition is incomplete.')
         updates.append((quality, review, pending))
     for quality, review, pending in updates:
+        if pending is None:
+            quality['reporting_period_boundary_review'] = dict(status='unresolved',
+                method=manifest['method'], reviewed_on=manifest['reviewed_on'],
+                source_sha256=review['source_sha256'],
+                inspected_pdf_pages=sorted(p['pdf_page'] for p in review['page_evidence']),
+                scope=review['scope'])
+            continue
         for observation, scope in pending:
             observation['page_scope'] = scope
         quality['reporting_period_page_review'] = dict(method=manifest['method'],

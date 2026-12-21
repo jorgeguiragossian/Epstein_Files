@@ -1,6 +1,7 @@
 """Write local Python API reference responses for the static-adapter tests."""
 import json
 import sys
+from datetime import date,timedelta
 from pathlib import Path
 from urllib.parse import urlsplit,parse_qs
 ROOT=Path(__file__).resolve().parents[1]
@@ -84,6 +85,21 @@ for month, first, last in [(1,88,94),(2,81,87),(12,1,9)]:
     result=catalog.search(q='EFTA01291697',period_from=f'2015-{month:02d}-01',period_to=f'2015-{month:02d}-01')
     assert result['results'][0]['matching_pages']==list(range(first,last+1))
     assert result['results'][0]['reporting_period_scope']['mode']=='reviewed_pages'
+page_review=json.loads((ROOT/'data/pilot/2026-12-21-reporting-period-pages-02/review.json').read_text(encoding='utf-8'))
+for row in page_review['reviews']:
+    fid=row['file_id'];component=row['components'][0]
+    for day in [component['period_start'],component['period_end']]:
+        query=f'/api/search?q={fid}&period_from={day}&period_to={day}'
+        paths.append(query)
+        result=catalog.search(q=fid,period_from=day,period_to=day)
+        assert result['results'][0]['matching_pages']==list(range(1,row['pdf_pages']+1))
+        assert result['results'][0]['reporting_period_scope']['mode']=='reviewed_pages'
+    after=(date.fromisoformat(component['period_end'])+timedelta(days=1)).isoformat()
+    paths.extend([f'/api/search?q={fid}&period_from={after}',f'/api/documents/{fid}?page={row["pdf_pages"]}'])
+    assert catalog.search(q=fid,period_from=after)['total_documents']==0
+paths+=['/api/documents/EFTA01283668?page=7','/api/documents/EFTA01283668?page=14',
+        '/api/search?q=EFTA01283668&period_from=2018-06-30&period_to=2018-06-30',
+        '/api/words?date_basis=reporting_period&date_from=2018-06-01&date_to=2018-06-30']
 for path in paths:
     url=urlsplit(path);q={k:v[0] for k,v in parse_qs(url.query).items()}
     if url.path=='/api/overview':result=catalog.overview()

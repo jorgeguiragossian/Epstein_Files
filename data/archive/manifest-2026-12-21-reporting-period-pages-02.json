@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "bucket": "epstein-files-archive",
+  "batch": "2026-12-21-reporting-period-pages-02",
+  "source_revision": "a2c7f3aa31257653343a7f2db4ed7aca07083edf",
+  "scope": "Every current file in the selected batch (or all data/pilot if no batch), including PDFs, native/OCR evidence and metadata. Excludes Downloads, temporary QA sheets, software dependencies, credentials and Git internals.",
+  "files": [
+    {
+      "local_path": "data/pilot/2026-12-21-reporting-period-pages-02/review.json",
+      "bytes": 25072,
+      "sha256": "ed09cf723910cbd2604774dfbde3b1c80084aa6a5694662bae5d68d8ccfcaee8",
+      "object_key": "evidence/sha256/ed09cf723910cbd2604774dfbde3b1c80084aa6a5694662bae5d68d8ccfcaee8"
+    }
+  ],
+  "file_count": 1,
+  "total_bytes": 25072
+}

@@ -42,3 +42,5 @@ Private R2 backup of the **one new review file / 28,742 bytes** was fully restor
 Coverage remains **265 PDFs / 3,434 pages; 122 dated / 100 uncertain / 43 unreviewed**, with 12 reporting-period PDFs. Next: inspect the remaining 11 period PDFs in a bounded pass and add page ranges only where their source pagination supports them. Primary-date backlog and new catalog acquisition remain separate work.
 
 Publication verified: source `62c1a3d3f5def3e3740112410a6bf2a6af8611bd`, gh-pages `98c8a65c8f6a3591c0a3918e1fbe4264885846ca`. GitHub Pages reports built; the complete 8,762,676-byte live data bundle matches the tested build byte-for-byte. Changed live HTML/JavaScript and build metadata match the committed publication bytes (Git normalizes Windows text line endings). Current/historical note labels and whole-PDF fallback badge were separately verified in the local browser. Owned temporary servers stopped.
+
+Follow-up: the [remaining-PDF review](reporting-period-page-scopes-02.md) adds ten verified single-statement ranges and records one unresolved report. Its current coverage supersedes the earlier fallback counts above; the first source review remains unchanged.

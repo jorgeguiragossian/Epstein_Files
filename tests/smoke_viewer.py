@@ -20,8 +20,20 @@ def main():
         result=get(f'/api/search?q=EFTA01291697&period_from=2015-{month:02d}-01&period_to=2015-{month:02d}-01')
         assert result['results'][0]['matching_pages']==list(range(first,last+1))
         assert result['period_scope']==dict(reviewed_page_documents=1,whole_document_fallback_documents=0)
-    fallback=get('/api/search?q=EFTA01288154&period_from=2018-12-31&period_to=2018-12-31')
+    fallback=get('/api/search?q=EFTA01283668&period_from=2018-06-30&period_to=2018-06-30')
     assert fallback['results'][0]['reporting_period_scope']['mode']=='whole_document_fallback'
+    assert fallback['results'][0]['matching_pages']==list(range(1,15))
+    unresolved=get('/api/documents/EFTA01283668')['source_quality_review']
+    assert unresolved['reporting_period_boundary_review']['status']=='unresolved'
+    assert 'reporting_period_page_review' not in unresolved
+    for fid,count in [('EFTA01280951',2),('EFTA01285058',3),('EFTA01285834',3),('EFTA01285837',4),
+                      ('EFTA01286095',2),('EFTA01287122',4),('EFTA01288145',3),('EFTA01288148',3),
+                      ('EFTA01288151',3),('EFTA01288154',3)]:
+        quality=get('/api/documents/'+fid)['source_quality_review']
+        assert quality['reporting_period_page_review']['inspected_pdf_pages']==list(range(1,count+1))
+        period=next(o for o in quality['date_observations'] if o.get('page_scope'))
+        assert period['page_scope']==dict(pdf_page_start=1,pdf_page_end=count)
+        assert get('/api/search?q='+fid+'&period_from='+period['period_start']+'&period_to='+period['period_end'])['results'][0]['reporting_period_scope']['mode']=='reviewed_pages'
     cloud=get('/api/words?date_basis=reporting_period&date_from=2015-02-01&date_to=2015-02-28')
     assert cloud['period_scope']['reviewed_page_documents']==1
     assert all(81<=source['page']<=87 for term in cloud['terms'] for source in term['sources'] if source['file_id']=='EFTA01291697')
@@ -280,9 +292,10 @@ def main():
     assert (words['eligible_dated_documents'],words['excluded_without_reviewed_date'])==(122,143)
     reporting=get('/api/words?date_basis=reporting_period')
     assert (reporting['eligible_reporting_period_documents'],reporting['excluded_without_reviewed_period'],reporting['selected_documents'])==(12,253,12)
+    assert reporting['period_scope']==dict(reviewed_page_documents=11,whole_document_fallback_documents=1)
     selected=get('/api/words?date_basis=reporting_period&date_from=2015-11-30&date_to=2015-11-30')
     assert (selected['selected_documents'],selected['selected_pages'])==(4,17)
-    assert selected['period_scope']==dict(reviewed_page_documents=1,whole_document_fallback_documents=3)
+    assert selected['period_scope']==dict(reviewed_page_documents=4,whole_document_fallback_documents=0)
     assert {s['file_id'] for term in selected['terms'] for s in term['sources']}=={'EFTA01280951','EFTA01285837','EFTA01285834','EFTA01291697'}
     assert get('/api/words?date_basis=reporting_period&date_from=2015-12-01&date_to=2015-12-01')['selected_documents']==1
     assert get('/api/documents/EFTA00039826')['date_review']['date_type']=='letter'

@@ -100,3 +100,53 @@ class PeriodPageTests(unittest.TestCase):
                 if fault=='late_duplicate': manifest['reviews'].append(copy.deepcopy(row))
                 with self.assertRaises(ValueError): attach_page_scopes(prepared,manifest)
                 self.assertEqual(prepared,original)
+
+    def deferred_evidence(self):
+        prepared,manifest=self.evidence()
+        row=manifest['reviews'].pop()
+        row.pop('components')
+        row.update(status='unresolved',scope='Mixed sections: no range accepted.',
+            periods=[{k:o[k] for k in ('role','period_start','period_end','pdf_page')}
+                     for o in prepared[0][0]['source_quality_review']['date_observations']])
+        manifest['deferred_reviews']=[row]
+        return prepared,manifest
+
+    def test_unresolved_review_is_visible_without_promoting_ranges(self):
+        prepared,manifest=self.deferred_evidence()
+        attach_page_scopes(prepared,manifest)
+        quality=prepared[0][0]['source_quality_review']
+        self.assertEqual(quality['reporting_period_boundary_review']['status'],'unresolved')
+        self.assertEqual(quality['reporting_period_boundary_review']['inspected_pdf_pages'],[1,2,3])
+        self.assertNotIn('reporting_period_page_review',quality)
+        self.assertTrue(all('page_scope' not in o for o in quality['date_observations']))
+        doc=dict(page_count=3,source_quality_review=quality)
+        pages,selection=select_period_pages(reviewed_periods(doc),[1,2,3],'2020-01-01','2020-01-31')
+        self.assertEqual(pages,{1,2,3})
+        self.assertEqual(selection['mode'],'whole_document_fallback')
+
+    def test_unresolved_review_rejects_changed_period_status_and_page_evidence(self):
+        for fault in ['period','status','source','page','duplicate','promotion','components']:
+            with self.subTest(fault=fault):
+                prepared,manifest=self.deferred_evidence();original=copy.deepcopy(prepared)
+                row=manifest['deferred_reviews'][0]
+                if fault=='period':row['periods'][0]['period_start']='2019-01-01'
+                if fault=='status':row['status']='accepted'
+                if fault=='source':row['source_sha256']='changed'
+                if fault=='page':row['page_evidence'].pop()
+                if fault=='duplicate':manifest['deferred_reviews'].append(copy.deepcopy(row))
+                if fault=='components':row['components']=[]
+                if fault=='promotion':
+                    prepared[0][0]['source_quality_review']['date_observations'][0]['page_scope']=dict(pdf_page_start=1,pdf_page_end=2)
+                    original=copy.deepcopy(prepared)
+                with self.assertRaises(ValueError):attach_page_scopes(prepared,manifest)
+                self.assertEqual(prepared,original)
+
+    def test_invalid_deferred_review_does_not_partly_attach_accepted_ranges(self):
+        prepared,manifest=self.evidence()
+        other,unresolved=self.deferred_evidence()
+        other[0][0]['file_id']='EFTA00000002'
+        row=unresolved['deferred_reviews'][0];row['file_id']='EFTA00000002'
+        row['periods'][0]['period_start']='changed'
+        prepared+=other;manifest['deferred_reviews']=[row];original=copy.deepcopy(prepared)
+        with self.assertRaises(ValueError):attach_page_scopes(prepared,manifest)
+        self.assertEqual(prepared,original)

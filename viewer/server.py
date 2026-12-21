@@ -157,15 +157,17 @@ def build_index(pilot=PILOT, database=DB):
         raise ValueError('Duplicate document identifiers across batches')
     if pilot.resolve() == PILOT.resolve():
         registry=load(ROOT/'data/pilot/viewer-batches.json')
-        pinned=registry['reporting_period_page_scopes']
-        review_path=(ROOT/pinned['path']).resolve()
-        if not review_path.is_relative_to(ROOT/'data/pilot') or hashlib.sha256(review_path.read_bytes()).hexdigest()!=pinned['sha256']:
-            raise ValueError('Reporting-period page review changed.')
-        scope_review=load(review_path)
-        parent=scope_review['date_role_source'];parent_path=(ROOT/parent['path']).resolve()
-        if not parent_path.is_relative_to(ROOT/'data/pilot') or hashlib.sha256(parent_path.read_bytes()).hexdigest()!=parent['sha256']:
-            raise ValueError('Reporting-period parent evidence changed.')
-        attach_page_scopes(prepared,scope_review)
+        for pinned in [registry['reporting_period_page_scopes'],*registry.get('additional_reporting_period_page_scopes',[])]:
+            review_path=(ROOT/pinned['path']).resolve()
+            if not review_path.is_relative_to(ROOT/'data/pilot') or hashlib.sha256(review_path.read_bytes()).hexdigest()!=pinned['sha256']:
+                raise ValueError('Reporting-period page review changed.')
+            scope_review=load(review_path)
+            parents=scope_review.get('date_role_sources') or [scope_review['date_role_source']]
+            for parent in parents:
+                parent_path=(ROOT/parent['path']).resolve()
+                if not parent_path.is_relative_to(ROOT/'data/pilot') or hashlib.sha256(parent_path.read_bytes()).hexdigest()!=parent['sha256']:
+                    raise ValueError('Reporting-period parent evidence changed.')
+            attach_page_scopes(prepared,scope_review)
     people=load(pilot/'people.json')['people']
     validate_people(people,prepared)
     database.parent.mkdir(parents=True, exist_ok=True)
