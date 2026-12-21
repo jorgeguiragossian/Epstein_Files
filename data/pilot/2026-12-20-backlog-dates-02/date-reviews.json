@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "scope": "Five existing original-pilot PDFs/24source pages;three dated/two uncertain. Evidence archive only,not an acquisition or duplicate registered viewer batch.",
+  "reviews": [
+    {
+      "file_id": "EFTA00006104",
+      "dataset": 4,
+      "source_sha256": "5ff82eb55669159091d1dae5292c3ed12ae3ed72d73fd046ec83ad723a8bd6ad",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Serial Report for Case:",
+      "notes": "Three-page serial index has case/subfile identifiers,serial numbers and record titles without a legible primary date. These numbers/amounts are not dates. Primary uncertain. Requested/subfile/status titles do not verify records delivered,actions completed,ownership or underlying allegations. No lookup,contact or source instructions executed.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Serial Report for Case:",
+          "native_text_sha256": "bdda1c3296cb7fcc57fd099c9ecbfae235cd4f50272fe31a09b3835d9ced8f93"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "AUTOMATED SERIAL PERMANENT CHARGE-OUT",
+          "native_text_sha256": "12f7942ed9a8686a1f3f7257193f23119dd6516414018521c2d49046ee6b5821"
+        },
+        {
+          "pdf_page": 3,
+          "quote": "Serial Report for Case:",
+          "native_text_sha256": "125f43953b725500255360780115eab19a00a1fd91b06e37d388b783510e7001"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008863",
+      "dataset": 6,
+      "source_sha256": "4f29e60129eb5c23a981e2fb848339ef6b86147557e9522dbbfd460386ef2d5f",
+      "status": "dated",
+      "primary_date": "2021-03-29",
+      "date_type": "presentation",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "March 29, 2021 Grand Jury Presentation",
+      "notes": "Presentation cover explicitly displays March29,2021. Embedded shipment/invoice dates,2000/2001flight-exhibit headings and handwritten message dates belong to exhibits,not presentation day. Page2heavily redacted,not blank. Native handwriting/table omissions retained; no passenger or message identity resolution,flight/travel/shipment/contact verification,signature authentication,criminality or legal outcome inferred. Presentation label is source metadata,not proof it was actually delivered.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "March 29, 2021 Grand Jury Presentation",
+          "native_text_sha256": "d24fc3a1cb7416d32fe8b4fcda474cd42d829101d43c6c0b8a2777464b2f6b6d"
+        },
+        {
+          "pdf_page": 3,
+          "quote": "Oct 07, 2002",
+          "native_text_sha256": "ed7d0a376f6c12f73b640e78740f046d2323f3f6bd131f99c8013c0a29ecedc6"
+        },
+        {
+          "pdf_page": 4,
+          "quote": "December 11 & 14, 2000 Flights",
+          "native_text_sha256": "7ac46ed3b896f1d520196010d1aa8d64ec7af14530070e2d911b770ff0b2e99c"
+        },
+        {
+          "pdf_page": 5,
+          "quote": "January 2001 Flights",
+          "native_text_sha256": "381886d3e78e9e0456add9c09db8c582b8e10d0550802a764e282e1f19740c76"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00008870",
+      "dataset": 6,
+      "source_sha256": "77a6d46dd1b71fb3d7260406bcd1a63f022baa2276b3cc8a8c578b459a3276dc",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "Records Listed For: JEFFREY EPSTEIN from 04/11/2005 to 04/11/2005",
+      "notes": "Four-page message-list printout shows a one-day selected-record interval and same-day browser footer. These do not independently establish report generation/issue day or authenticate individual message dates; primary remains uncertain. Row times,quoted message timestamps,proposed future dates,copyright and display controls are separate. No verified identities,relationships,completed calls,meetings,payments,travel,contact ranking or unique messages; redacted phone fields and original parser/native text unchanged. Instructions not executed.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Records Listed For: JEFFREY EPSTEIN from 04/11/2005 to 04/11/2005",
+          "native_text_sha256": "3a2c02006ec33f93d7401ecd8b48e3d0be481baee8899d74845a5a414fabe3c9"
+        },
+        {
+          "pdf_page": 3,
+          "quote": "04/11/2005",
+          "native_text_sha256": "ae3c17f1c73c50d1efffab71100a8cfe3c9eb32da7c078a62b7e67ba94592a2c"
+        },
+        {
+          "pdf_page": 4,
+          "quote": "4/1172005",
+          "native_text_sha256": "501b1c11e98270defac36f23620f939a18b05e3d664fec8ef38e483b339085cd"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00009654",
+      "dataset": 7,
+      "source_sha256": "c8efcca27e17a0f12c90983ddf1f9349ac532bfefd7b9723eaae9139a6052e42",
+      "status": "dated",
+      "primary_date": "2021-11-24",
+      "date_type": "court_filing",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "11/24/21",
+      "notes": "Displayed electronic filing stamp establishes November24,2021. Source dated order area on PDFpage3shows November24,2021 despite damaged nativeyear; same-day corroboration only,not signature authentication or current legal force. Overprinted header/case identifiers and duplex pages2/4 retained. Filing day is separate from allegations,actual production,service,compliance or legal outcome; source restrictions not instructions to execute.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "11/24/21",
+          "native_text_sha256": "64601e7dd910b722fe6e65f59915b0138a58217f5a5bc26984b4528a456f2a10"
+        },
+        {
+          "pdf_page": 3,
+          "quote": "November 24_, 202:",
+          "native_text_sha256": "c9cd6905de2b80104f41b8ff4a1ef612292867c37b831eb5b9139bfe0262336b"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00009658",
+      "dataset": 7,
+      "source_sha256": "8e88155e518f85933c76f5698b0340a389ca44a9edd2ec1cce8785003636d1a1",
+      "status": "dated",
+      "primary_date": "2019-07-25",
+      "date_type": "court_filing",
+      "precision": "day",
+      "evidence_page": 1,
+      "evidence_quote": "Document 38 Filed 07/25/19",
+      "notes": "Repeated electronic filing headers establish July25,2019. Source dated order area and defense consent show July25,while government consent July24is separate; native handwritten-date omissions preserved. Two overlaid docket headers/different internal page sequences do not verify full earlier attachment completeness. PDFpage6sparse duplex reverse not inferred missing content. No current legal force,signature authenticity,service,compliance,identity or legal outcome verified; delete/return/encryption text remains unexecuted source instructions.",
+      "review_method": "Codex visual comparison of all listed source pages with original native text; same-assistant editorial primary-date overlay,not independent authentication or source-transcript repair.",
+      "timezone_policy": "Displayed source calendar day only; no timezone inference/conversion.",
+      "reviewed_on": "2026-12-20",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "Document 38 Filed 07/25/19",
+          "native_text_sha256": "efde037dba600965605f400961009c13a02f097b22790e170d74ca972dfeae8b"
+        },
+        {
+          "pdf_page": 5,
+          "quote": "Document 38 Filed 07/25/19",
+          "native_text_sha256": "b8342e330cfa4658964d02006f164848332db983eebc44fd8e51e84d1627a6e3"
+        },
+        {
+          "pdf_page": 5,
+          "quote": "Dated: July 24, 2019",
+          "native_text_sha256": "b8342e330cfa4658964d02006f164848332db983eebc44fd8e51e84d1627a6e3"
+        }
+      ]
+    }
+  ]
+}

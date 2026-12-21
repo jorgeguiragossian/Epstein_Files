@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "source_batch": "data/pilot/2026-11-01",
+  "reviewed_on": "2026-12-20",
+  "backlog_checkpoint": "data/pilot/2026-12-20-backlog-dates-01-completion/date-review-backlog.json",
+  "backlog_checkpoint_sha256": "804b79cb2ee75e150757f379e9430ec11151e44798c9410a56c0c22b9be61e39",
+  "published_baseline_sha256": "332567d96c02cce9d9fc4ceee1591434db18e5fbdb9c5159b7e44939dba7c649",
+  "consolidated_base_date_reviews_sha256": "b732aae46cf50b9169a1dbde5124577f0d55d5a51b6dbdbbc3fe3e4f4a643f6c",
+  "source_files": [
+    {
+      "file_id": "EFTA00006104",
+      "dataset": 4,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds04-EFTA00006104.pdf",
+      "source_sha256": "5ff82eb55669159091d1dae5292c3ed12ae3ed72d73fd046ec83ad723a8bd6ad",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds04-EFTA00006104.json",
+      "native_extraction_sha256": "8637e618c76b57052e54410a834048feb1fc6d0dfd71e3850bcc586702edd82c",
+      "inspected_page_text_sha256": {
+        "1": "bdda1c3296cb7fcc57fd099c9ecbfae235cd4f50272fe31a09b3835d9ced8f93",
+        "2": "12f7942ed9a8686a1f3f7257193f23119dd6516414018521c2d49046ee6b5821",
+        "3": "125f43953b725500255360780115eab19a00a1fd91b06e37d388b783510e7001"
+      }
+    },
+    {
+      "file_id": "EFTA00008863",
+      "dataset": 6,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds06-EFTA00008863.pdf",
+      "source_sha256": "4f29e60129eb5c23a981e2fb848339ef6b86147557e9522dbbfd460386ef2d5f",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds06-EFTA00008863.json",
+      "native_extraction_sha256": "59636d84aab0d51504133a9f94494fd14bfbb07c696812ccec7871deb5ba7218",
+      "inspected_page_text_sha256": {
+        "1": "d24fc3a1cb7416d32fe8b4fcda474cd42d829101d43c6c0b8a2777464b2f6b6d",
+        "2": "a3f31822a8aff720d3119025a762aff033a6a52d229dc29d76bd3394cb2668dc",
+        "3": "ed7d0a376f6c12f73b640e78740f046d2323f3f6bd131f99c8013c0a29ecedc6",
+        "4": "7ac46ed3b896f1d520196010d1aa8d64ec7af14530070e2d911b770ff0b2e99c",
+        "5": "381886d3e78e9e0456add9c09db8c582b8e10d0550802a764e282e1f19740c76",
+        "6": "504ac59fd307ccdbf788773694aed2c9545af448eef17b13a5b5e9137b8513f7",
+        "7": "d6e95aa65a1b7ca3778639a48fa0c57ed18ff9796935f5f2305efbef84b10e64"
+      }
+    },
+    {
+      "file_id": "EFTA00008870",
+      "dataset": 6,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds06-EFTA00008870.pdf",
+      "source_sha256": "77a6d46dd1b71fb3d7260406bcd1a63f022baa2276b3cc8a8c578b459a3276dc",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds06-EFTA00008870.json",
+      "native_extraction_sha256": "4b3aa583b65c3c15469096be1232e8ded56f2264ff06714fa03d01888599cf36",
+      "inspected_page_text_sha256": {
+        "1": "3a2c02006ec33f93d7401ecd8b48e3d0be481baee8899d74845a5a414fabe3c9",
+        "2": "c70971121534adb9228307ca09a6bdb783ee8f18d943ad981e04578e29d5abea",
+        "3": "ae3c17f1c73c50d1efffab71100a8cfe3c9eb32da7c078a62b7e67ba94592a2c",
+        "4": "501b1c11e98270defac36f23620f939a18b05e3d664fec8ef38e483b339085cd"
+      }
+    },
+    {
+      "file_id": "EFTA00009654",
+      "dataset": 7,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds07-EFTA00009654.pdf",
+      "source_sha256": "c8efcca27e17a0f12c90983ddf1f9349ac532bfefd7b9723eaae9139a6052e42",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds07-EFTA00009654.json",
+      "native_extraction_sha256": "5235b31f2f39ddce9e15f934cd043905251c48793eb2aa3286b3a9aabb2ff9c0",
+      "inspected_page_text_sha256": {
+        "1": "64601e7dd910b722fe6e65f59915b0138a58217f5a5bc26984b4528a456f2a10",
+        "2": "440c392c5901bc90416d6b50799bf1878a64499358a51571573aab23a2cf5784",
+        "3": "c9cd6905de2b80104f41b8ff4a1ef612292867c37b831eb5b9139bfe0262336b",
+        "4": "6b9563109b7fa4268cf32d4071eb52e940d99a5dd16e532a71e79729aa50e880"
+      }
+    },
+    {
+      "file_id": "EFTA00009658",
+      "dataset": 7,
+      "source_pdf_path": "data/pilot/2026-11-01/cache/ds07-EFTA00009658.pdf",
+      "source_sha256": "8e88155e518f85933c76f5698b0340a389ca44a9edd2ec1cce8785003636d1a1",
+      "native_extraction_path": "data/pilot/2026-11-01/extractions/ds07-EFTA00009658.json",
+      "native_extraction_sha256": "0212d22594b987147a1a783a63c456c2fc645bb548141a358f07721d572b60e4",
+      "inspected_page_text_sha256": {
+        "1": "efde037dba600965605f400961009c13a02f097b22790e170d74ca972dfeae8b",
+        "2": "d953ad80a1159ba4bcc523944c238dd930f54ce48daed33fccd779a9cfdb0d90",
+        "3": "f34b0f435873a5d737b512c0a7fc50b6daa013ae3a2c54c39d0ecd14be9ec51a",
+        "4": "f0e1e45aade7a5271045d5aabb4effa21c82ffa9dd4f4100ec6ccdb37ea22f0a",
+        "5": "b8342e330cfa4658964d02006f164848332db983eebc44fd8e51e84d1627a6e3",
+        "6": "e87d88b7196281d0d643e0dbb6afb21d02338246031768c73cffb294804adeba"
+      }
+    }
+  ],
+  "scope": "Byte-identical source/native copies for bounded private restore verification;not new acquisition. Original base metadata snapshot retained privately;originals unchanged."
+}
