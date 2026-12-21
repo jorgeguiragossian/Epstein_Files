@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "audited_on": "2026-12-20",
+  "source_revision": "1a7964cbae303cac87abb3ac02f7d83d670289fc",
+  "scope": "Offline pinned catalog/registry/public bundle/local archive-proof audit;no fresh DOJ availability/completeness or remote R2 listing/billing check.",
+  "public_bundle_sha256": "86b2800a180f824d01dceea76d357e9452c9ec1883435d8b8bca20f5fd99b627",
+  "registry_sha256": "44b882c8f7767e187ad65dc31e10bd7741a0f7ccb05ed0b4263be17fbcfa60ae",
+  "phase_04_selection_sha256": "16f368ce4af8bd369d326c89f390b3a24b86e7f97756d8ac836953fd55b58efb",
+  "prior_completion_audit_sha256": "3965b8458dc565d182a3cb458532d26074d2759e9b682ba97256c16806af1521",
+  "historical_catalog_sha256": "d87502768f24036dc00053b0d1653720117fe39661308f26f7c180cc44940042",
+  "historical_provenance_sha256": "00890ac29b383ea569a13f4c84cd0f641c121b6f7fefe43158e45949b606be7d",
+  "catalog_passes": [
+    {
+      "dataset": 9,
+      "catalog_pass": "data/catalog/2026-12-20-dataset-9-pages-61-70/catalog-pass.json",
+      "catalog_pass_sha256": "5789abb959c1188f006ceba01e7e7c41560ee13d13a5de42dc0be356d50f4194",
+      "files_csv_sha256": "96924e7df99f785223ac7ea42b95d5a4508bc396ced3e25d097f15602b8ea7fc",
+      "observed_pages": 10,
+      "next_unobserved_listing_page": 71
+    },
+    {
+      "dataset": 10,
+      "catalog_pass": "data/catalog/2026-12-20-dataset-10-pages-61-70/catalog-pass.json",
+      "catalog_pass_sha256": "d6ca80f4f679806ab278b0be97c9deb7bfae12b063b6f15c8e45a9fae776f065",
+      "files_csv_sha256": "10d231f8d3c709bc1e7dd6e982ff972da03a62722732bc82bc6fdbcea6995f52",
+      "observed_pages": 10,
+      "next_unobserved_listing_page": 71
+    },
+    {
+      "dataset": 11,
+      "catalog_pass": "data/catalog/2026-12-20-dataset-11-pages-61-70/catalog-pass.json",
+      "catalog_pass_sha256": "d2a97c2b35942c35abb3a24887cd4029d0df2e2d8266ad355d5caa95c771955f",
+      "files_csv_sha256": "c506284d61262ebb809a1c5dade6d7c7d9413fdf0c893d4da45f22b8e53b0d99",
+      "observed_pages": 10,
+      "next_unobserved_listing_page": 71
+    }
+  ],
+  "last_observed_at": "2026-12-20T23:28:27.432Z",
+  "published_pdfs": 265,
+  "published_pages": 3434,
+  "observed_url_pairs": 25947,
+  "observed_pdf_url_pairs": 25479,
+  "remaining_observed_pdf_url_pairs": 25214,
+  "other_format_url_pairs": 468,
+  "current_release_total": null,
+  "date_status_counts": {
+    "dated": 116,
+    "uncertain": 89,
+    "unreviewed": 60
+  },
+  "correspondence": {
+    "occurrences": 275,
+    "scoped_reviews": 201,
+    "lossless_partitions": 130,
+    "without_scoped_review": 74,
+    "without_body_partition": 145,
+    "verified_unique_messages": null,
+    "contact_rankings_ready": false
+  },
+  "source_checked_briefs": 36,
+  "date_evidence_only": 80,
+  "reporting_period_documents": 12,
+  "phase_04": {
+    "selected": 15,
+    "acquired": 15,
+    "integrated": 15,
+    "primary_date_reviewed": 15,
+    "date_status_counts": {
+      "dated": 10,
+      "uncertain": 5
+    },
+    "source_bytes": 16969555,
+    "pages": 162,
+    "acquisition_inspected_pages": 40,
+    "local_ocr_attempts": 14,
+    "scoped_correspondence_reviews": 13,
+    "body_partitions": 12,
+    "unique_current_archive_objects": 122,
+    "unique_current_archive_bytes": 27128281,
+    "waves": [
+      {
+        "wave": 21,
+        "source_bytes": 454388,
+        "pages": 10,
+        "acquisition_inspected_pages": 10,
+        "local_ocr_attempts": 4,
+        "correspondence_occurrences": 6,
+        "scoped_reviews": 6,
+        "body_partitions": 5,
+        "archive_files": 39,
+        "archive_bytes": 2236433,
+        "manifest_sha256": "0e910250c3d82acebb3eb6247914b79d1a412467c958b48e935ee2fd9580213e",
+        "verification_sha256": "19981882ad3c88e6c0f953bdd78198864b4d13dfc02154aa0c3bd2941af31a9a"
+      },
+      {
+        "wave": 22,
+        "source_bytes": 415281,
+        "pages": 6,
+        "acquisition_inspected_pages": 6,
+        "local_ocr_attempts": 3,
+        "correspondence_occurrences": 7,
+        "scoped_reviews": 7,
+        "body_partitions": 7,
+        "archive_files": 35,
+        "archive_bytes": 2688185,
+        "manifest_sha256": "9377a412057f3782befab1e053f362446708e4fef7715a8007648376e247604d",
+        "verification_sha256": "b70e84ba688991cdb84caf53909011df483cdad758bacf5cbbba206be0ec50e5"
+      },
+      {
+        "wave": 23,
+        "source_bytes": 16099886,
+        "pages": 146,
+        "acquisition_inspected_pages": 24,
+        "local_ocr_attempts": 7,
+        "correspondence_occurrences": 0,
+        "scoped_reviews": 0,
+        "body_partitions": 0,
+        "archive_files": 48,
+        "archive_bytes": 22203663,
+        "manifest_sha256": "60b85618322af20f5a261316530b1a67faf9221daab751136448bc5a84ad05c6",
+        "verification_sha256": "57c7e81fd42d53ebc7ff1f46dfcbe6643240f8a97d86215abdce064d26068152"
+      }
+    ]
+  },
+  "active_local_pilot_bytes_before_audit": 649123929,
+  "active_cache_limit_bytes": 2147483648,
+  "active_cache_headroom_bytes": 1498359719,
+  "free_disk_bytes_at_audit": 323304804352,
+  "limits": "64MiB/file,128MiB/wave,512MiB/phase,120sec native extraction/file,2GiBactivepilot,1GiBfree disk. Pilot bytes exclude Downloads,tmpQA,dependencies;archive bytes cover three final snapshots only,not wholebucket/billing. No cleanup,paidOCR or liveAI.",
+  "datasets": [
+    {
+      "dataset": 1,
+      "observed_pdf_url_pairs": 3147,
+      "published_pdfs": 17,
+      "published_pages": 17,
+      "remaining_observed_pdf_url_pairs": 3130,
+      "date_status_counts": {
+        "dated": 0,
+        "uncertain": 10,
+        "unreviewed": 7
+      },
+      "correspondence_occurrences": 0,
+      "scoped_reviews": 0,
+      "lossless_partitions": 0,
+      "next_unobserved_listing_page": null,
+      "listing_scope": "all_advertised_pages_observed"
+    },
+    {
+      "dataset": 2,
+      "observed_pdf_url_pairs": 565,
+      "published_pdfs": 17,
+      "published_pages": 18,
+      "remaining_observed_pdf_url_pairs": 548,
+      "date_status_counts": {
+        "dated": 0,
+        "uncertain": 10,
+        "unreviewed": 7
+      },
+      "correspondence_occurrences": 0,
+      "scoped_reviews": 0,
+      "lossless_partitions": 0,
+      "next_unobserved_listing_page": null,
+      "listing_scope": "all_advertised_pages_observed"
+    },
+    {
+      "dataset": 3,
+      "observed_pdf_url_pairs": 76,
+      "published_pdfs": 17,
+      "published_pages": 509,
+      "remaining_observed_pdf_url_pairs": 59,
+      "date_status_counts": {
+        "dated": 1,
+        "uncertain": 9,
+        "unreviewed": 7
+      },
+      "correspondence_occurrences": 0,
+      "scoped_reviews": 0,
+      "lossless_partitions": 0,
+      "next_unobserved_listing_page": null,
+      "listing_scope": "all_advertised_pages_observed"
+    },
+    {
+      "dataset": 4,
+      "observed_pdf_url_pairs": 151,
+      "published_pdfs": 17,
+      "published_pages": 337,
+      "remaining_observed_pdf_url_pairs": 134,
+      "date_status_counts": {
+        "dated": 2,
+        "uncertain": 11,
+        "unreviewed": 4
+      },
+      "correspondence_occurrences": 0,
+      "scoped_reviews": 0,
+      "lossless_partitions": 0,
+      "next_unobserved_listing_page": null,
+      "listing_scope": "all_advertised_pages_observed"
+    },
+    {
+      "dataset": 5,
+      "observed_pdf_url_pairs": 118,
+      "published_pdfs": 17,
+      "published_pages": 17,
+      "remaining_observed_pdf_url_pairs": 101,
+      "date_status_counts": {
+        "dated": 0,
+        "uncertain": 10,
+        "unreviewed": 7
+      },
+      "correspondence_occurrences": 0,
+      "scoped_reviews": 0,
+      "lossless_partitions": 0,
+      "next_unobserved_listing_page": null,
+      "listing_scope": "all_advertised_pages_observed"
+    },
+    {
+      "dataset": 6,
+      "observed_pdf_url_pairs": 13,
+      "published_pdfs": 13,
+      "published_pages": 487,
+      "remaining_observed_pdf_url_pairs": 0,
+      "date_status_counts": {
+        "dated": 7,
+        "uncertain": 0,
+        "unreviewed": 6
+      },
+      "correspondence_occurrences": 0,
+      "scoped_reviews": 0,
+      "lossless_partitions": 0,
+      "next_unobserved_listing_page": null,
+      "listing_scope": "all_advertised_pages_observed"
+    },
+    {
+      "dataset": 7,
+      "observed_pdf_url_pairs": 17,
+      "published_pdfs": 17,
+      "published_pages": 660,
+      "remaining_observed_pdf_url_pairs": 0,
+      "date_status_counts": {
+        "dated": 8,
+        "uncertain": 0,
+        "unreviewed": 9
+      },
+      "correspondence_occurrences": 0,
+      "scoped_reviews": 0,
+      "lossless_partitions": 0,
+      "next_unobserved_listing_page": null,
+      "listing_scope": "all_advertised_pages_observed"
+    },
+    {
+      "dataset": 8,
+      "observed_pdf_url_pairs": 10595,
+      "published_pdfs": 27,
+      "published_pages": 179,
+      "remaining_observed_pdf_url_pairs": 10568,
+      "date_status_counts": {
+        "dated": 20,
+        "uncertain": 5,
+        "unreviewed": 2
+      },
+      "correspondence_occurrences": 41,
+      "scoped_reviews": 34,
+      "lossless_partitions": 19,
+      "next_unobserved_listing_page": null,
+      "listing_scope": "all_advertised_pages_observed"
+    },
+    {
+      "dataset": 9,
+      "observed_pdf_url_pairs": 3522,
+      "published_pdfs": 32,
+      "published_pages": 288,
+      "remaining_observed_pdf_url_pairs": 3490,
+      "date_status_counts": {
+        "dated": 26,
+        "uncertain": 4,
+        "unreviewed": 2
+      },
+      "correspondence_occurrences": 70,
+      "scoped_reviews": 68,
+      "lossless_partitions": 40,
+      "next_unobserved_listing_page": 71,
+      "listing_scope": "Historical0\u201360 plus separate December61\u201370 observations,not refreshed complete release"
+    },
+    {
+      "dataset": 10,
+      "observed_pdf_url_pairs": 3550,
+      "published_pdfs": 32,
+      "published_pages": 283,
+      "remaining_observed_pdf_url_pairs": 3518,
+      "date_status_counts": {
+        "dated": 5,
+        "uncertain": 22,
+        "unreviewed": 5
+      },
+      "correspondence_occurrences": 76,
+      "scoped_reviews": 11,
+      "lossless_partitions": 0,
+      "next_unobserved_listing_page": 71,
+      "listing_scope": "Historical0\u201360 plus separate December61\u201370 observations,not refreshed complete release"
+    },
+    {
+      "dataset": 11,
+      "observed_pdf_url_pairs": 3550,
+      "published_pdfs": 32,
+      "published_pages": 59,
+      "remaining_observed_pdf_url_pairs": 3518,
+      "date_status_counts": {
+        "dated": 27,
+        "uncertain": 5,
+        "unreviewed": 0
+      },
+      "correspondence_occurrences": 43,
+      "scoped_reviews": 43,
+      "lossless_partitions": 31,
+      "next_unobserved_listing_page": 71,
+      "listing_scope": "Historical0\u201360 plus separate December61\u201370 observations,not refreshed complete release"
+    },
+    {
+      "dataset": 12,
+      "observed_pdf_url_pairs": 175,
+      "published_pdfs": 27,
+      "published_pages": 580,
+      "remaining_observed_pdf_url_pairs": 148,
+      "date_status_counts": {
+        "dated": 20,
+        "uncertain": 3,
+        "unreviewed": 4
+      },
+      "correspondence_occurrences": 45,
+      "scoped_reviews": 45,
+      "lossless_partitions": 40,
+      "next_unobserved_listing_page": null,
+      "listing_scope": "all_advertised_pages_observed"
+    }
+  ]
+}
