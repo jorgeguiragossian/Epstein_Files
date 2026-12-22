@@ -1,6 +1,6 @@
 # Ask this document: private prototype
 
-Prepared, not deployed or model-evaluated. The existing GitHub Pages viewer is unchanged. The user created an OpenAI project with a small enforced budget, created an expiring API key, deployed the placeholder Worker below, and reports saving `OPENAI_API_KEY` as its Cloudflare secret. Secret contents and validity have not been inspected.
+Prepared, not deployed or model-evaluated. The existing GitHub Pages viewer is unchanged. The user created an OpenAI project with a small enforced budget, created an expiring API key, deployed the placeholder Worker below, and reports saving `OPENAI_API_KEY` as its Cloudflare secret. The user also reports saving CHAT_TEST_TOKEN. Secret contents and validity have not been inspected.
 
 Worker: https://epstein-files-chat.jorgeguiragossian.workers.dev/
 
@@ -25,7 +25,7 @@ Twelve offline tests use a fake model response and fake credentials. They verify
 
 The builder verifies the source against the pinned `site-dist/data/pilot.json` baseline and emits `tmp/chatbot-prototype/worker-dashboard.mjs` plus build metadata. If the viewer data changes, review the baseline before updating the source pin. The artifact is self-contained for Cloudflare's dashboard editor; it includes already-public source text and no secrets. Keep source and generated artifact in sync through the builder.
 
-## Next user step: separate testing password
+## Testing password (user reports saved)
 
 In the existing Worker's Settings → Variables and Secrets, add type **Secret**, name `CHAT_TEST_TOKEN`. Generate and save a random password of 32–128 characters using a password manager. This is separate from the OpenAI key. Never send either secret through chat or commit it to Git. Deploy the secret change. The prototype rejects questions if either secret is missing or the test password is shorter than 32 characters.
 
@@ -40,7 +40,7 @@ The test password protects a private prototype, not a public release. It is ente
 5. Enter only the separate prototype test password in the chat page. Ask one evaluation question and check its source-page evidence. Never enter the OpenAI API key into this page.
 6. Record live test results and actual usage before running the remaining evaluation cases. Do not claim all 20 passed unless they were individually assessed.
 
-Deployment, authenticated requests and live model evaluation have **not** occurred yet. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
+Next user step: install the generated self-contained Worker code through the Cloudflare dashboard. Deployment, authenticated requests and live model evaluation have **not** occurred yet. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
 
 ## Evidence rules and limits
 
