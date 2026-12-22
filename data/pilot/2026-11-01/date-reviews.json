@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_on": "2026-11-02",
-  "scope": "Consolidated original-pilot primary-date reviews; prior entries preserved. Six additional source-bound reviews with explicit page coverage on 2026-12-21; dated entries alone participate in primary-date filters.",
+  "scope": "Consolidated original-pilot primary-date reviews; prior entries preserved. Four additional source-bound reviews with explicit page coverage on 2026-12-21; dated entries alone participate in primary-date filters.",
   "reviews": [
     {
       "file_id": "EFTA00008529",
@@ -2411,6 +2411,166 @@
           "pdf_page": 1,
           "quote": "EFTA00008457",
           "native_text_sha256": "d98067be0b3547b27c5f333c295d1530c5c91455535eadbb8bc852e3b8d7f6d9"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00004105",
+      "dataset": 3,
+      "source_sha256": "9e4934584303056ee8afbc2a5ffee008efcd01a8bb654fe53a59823818043cac",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00004105",
+      "notes": "Image packet with a numbered cover and withheld-item placeholder. Top 25% and bottom 20% bands of PDF pages 1, 2, 51 and 52 inspected; other 48 pages and middle 55% of selected pages outside visual scope. The cover identifier 05-1024 does not establish a calendar day. March 10, 2025 on the final placeholder is explicitly a template revision, not a capture, compilation or issue day. No primary day supported in this scope. No image identities, hidden/redacted content or underlying withheld material reconstructed; native text unchanged.",
+      "review_method": "Codex PDFium scale 1.8 source-render/native-text comparison. One full page and eighteen top25%/bottom20% pairs across four PDFs;19pages touched of252. Other233pages and middle55% of regional pages outside visual scope. Not complete-document content review, independent authentication or native repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        51,
+        52
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00004105",
+          "native_text_sha256": "b8deac36c140848336191651165f67cd45869ddf63fc53f8b1fe956e262aa7d9"
+        },
+        {
+          "pdf_page": 52,
+          "quote": "NOT",
+          "native_text_sha256": "ae27747f36cd75b3df0c0362304eec96f4d4dc33ddf663f513567f23e3b5f8b4"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00004250",
+      "dataset": 3,
+      "source_sha256": "c2513e335c5c23c7bfecf26eb52b0fa5dc663b0805fd107281f69a4ef00a4881",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00004250",
+      "notes": "Image/contact-sheet/media packet. Top 25% and bottom 20% bands of pages 1, 2, 97 and 98 inspected; other 94 pages and middle 55% of selected pages outside visual scope. File names and a pictured disc do not establish capture or compilation dates. July 27, 2020 on the missing-scan placeholder is explicitly a template revision. No primary day supported; no hidden content, unscanned item contents, identities or locations reconstructed or authenticated, and no neighboring source date borrowed. Native text unchanged.",
+      "review_method": "Codex PDFium scale 1.8 source-render/native-text comparison. One full page and eighteen top25%/bottom20% pairs across four PDFs;19pages touched of252. Other233pages and middle55% of regional pages outside visual scope. Not complete-document content review, independent authentication or native repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        97,
+        98
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00004250",
+          "native_text_sha256": "268e6e167b9077da48af07bf29ab84928a8c865b02498256e4f5911d9b7afd4d"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "DSCF0037_1.TIF",
+          "native_text_sha256": "a5a7e61ab92772e77d8da3bed487862bb364a0e6a8857d40606f22c723025dc7"
+        },
+        {
+          "pdf_page": 97,
+          "quote": "WAS NOT",
+          "native_text_sha256": "f1ba20b60cb2fdb83c59960c2f00c83bc0cdbba8c3c3a0ce1a76720c05c72fa4"
+        },
+        {
+          "pdf_page": 98,
+          "quote": "EFTA00004347",
+          "native_text_sha256": "86569641f6eac816efe0a66ad11ab41b057df5a6ca373eee3cb74cb376319d77"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA00005878",
+      "dataset": 4,
+      "source_sha256": "65b745c957a223f6ddf4624200c78288d1ffdd5cec992f8e74925175c03f69e0",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 1,
+      "evidence_quote": "EFTA00005878",
+      "notes": "Redacted file-folder packet: full PDF page 1 inspected, plus top 25% and bottom 20% bands of pages 2, 20 and 21. Other 17 pages and middle 55% of three regional pages outside visual scope. The cover contains a received note with a visible partial 3/19, but no unredacted supported year or complete day; no year inferred from other numbers, a vehicle reference, file sequence or redacted text. Other sampled regions are redacted. No complete primary day supported; no hidden identities/content reconstructed, custody authenticated or native text repaired.",
+      "review_method": "Codex PDFium scale 1.8 source-render/native-text comparison. One full page and eighteen top25%/bottom20% pairs across four PDFs;19pages touched of252. Other233pages and middle55% of regional pages outside visual scope. Not complete-document content review, independent authentication or native repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        20,
+        21
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "EFTA00005878",
+          "native_text_sha256": "e84548931e0e279ebbe25494e422ef11ba7de994964b67f21c347b464bf089ec"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "EFTA00005879",
+          "native_text_sha256": "4607eb4a82f7a0493ef0a384d1663893a68a7ad78b0b39815c21dea53c457f1a"
+        },
+        {
+          "pdf_page": 21,
+          "quote": "EFTA00005898",
+          "native_text_sha256": "b9243e3633c77afe0b2b8d9ae9dcc5d39fa8bba6ab727518be14fc29dd545657"
+        }
+      ]
+    },
+    {
+      "file_id": "EFTA02731260",
+      "dataset": 12,
+      "source_sha256": "4707737ba8734d8e86b8e204f44f1ad15a2d5824b7fb5371876aa14be23c8d3f",
+      "status": "uncertain",
+      "primary_date": null,
+      "date_type": null,
+      "precision": null,
+      "evidence_page": 2,
+      "evidence_quote": "MAY 10, 2012",
+      "notes": "Mixed notebook/insert packet: top 25% and bottom 20% bands of pages 1, 2, 37, 40, 59, 80 and 81 inspected; other 74 pages and middle 55% of selected pages outside visual scope. Printed inserts dated May 10 and June 14, 2012 and separate handwritten June/July 2012 entries are component dates, not one established issue, creation or assembly day for the entire PDF. The cover manufacturer copyright is also not an issue day. No first/last-entry date or invented range promoted to primary date; handwriting/native date discrepancies remain unchanged. No author, personal history, identity or source assertions authenticated; primary uncertain.",
+      "review_method": "Codex PDFium scale 1.8 source-render/native-text comparison. One full page and eighteen top25%/bottom20% pairs across four PDFs;19pages touched of252. Other233pages and middle55% of regional pages outside visual scope. Not complete-document content review, independent authentication or native repair.",
+      "timezone_policy": "Use displayed source calendar day; no timezone inference or conversion.",
+      "reviewed_on": "2026-12-21",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        37,
+        40,
+        59,
+        80,
+        81
+      ],
+      "supporting_evidence": [
+        {
+          "pdf_page": 1,
+          "quote": "SHEET",
+          "native_text_sha256": "48e10b24d0cb01b95cc6b4ba16d8fe2a9122bea33bad6ea859d1e9c4702825f1"
+        },
+        {
+          "pdf_page": 2,
+          "quote": "MAY 10, 2012",
+          "native_text_sha256": "0e152fd95eb930bb2a6e3a8d341b2041549764ae41a4b2f7660441f20b72296c"
+        },
+        {
+          "pdf_page": 37,
+          "quote": "June 141h, 2012",
+          "native_text_sha256": "5630aef769c5df9ac761c5525135c3ea076a8a5086909a1b137ed180648f941b"
+        },
+        {
+          "pdf_page": 81,
+          "quote": "EFTA02731340",
+          "native_text_sha256": "c60ee8a7223e5a55131229b16c12cde5e2e7bd1c3fda61266e8e00bed0c303a7"
         }
       ]
     }
