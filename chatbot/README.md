@@ -1,0 +1,60 @@
+# Ask this document: private prototype
+
+Prepared, not deployed or model-evaluated. The existing GitHub Pages viewer is unchanged. The user created an OpenAI project with a small enforced budget, created an expiring API key, deployed the placeholder Worker below, and reports saving `OPENAI_API_KEY` as its Cloudflare secret. Secret contents and validity have not been inspected.
+
+Worker: https://epstein-files-chat.jorgeguiragossian.workers.dev/
+
+## Scope
+
+The first source is EFTA00064578, six pages of an email chain concerning camera documentation at MCC New York. `source.json` contains only native text and editorial metadata already in the published viewer. No original PDFs, private OCR, new extraction, redaction reconstruction or AI-provider file upload was performed.
+
+For this short source, every authenticated question sends all six pages to OpenAI's Responses API. This deliberately postpones vector-store retrieval until basic evidence and answer quality are evaluated. No training or embedding index is involved. It is not collection-wide chat or conversational memory. The document ID is explicit in requests; the source/context boundary can later support selection/retrieval across indexed documents without letting clients supply arbitrary model prompts or source URLs.
+
+Default model: `gpt-6-luna`, selected from current official documentation as a cost-efficient focused text model supporting Responses and structured outputs. Account access is not verified. No automatic model fallback or retries. Requests use `store:false`, no tools/web access, maximum 1,000 question characters, a 4 KB request body, 1,600 output tokens and a 30-second upstream timeout. `store:false` does not promise zero provider retention. Each submitted question can incur charges; refer to current model pricing and project controls.
+
+## Tests and build
+
+Using Node.js 24 and Python 3.12 in the project workspace:
+
+```text
+node --test chatbot/tests/worker.test.mjs
+python scripts/build-chatbot-prototype.py
+```
+
+Twelve offline tests use a fake model response and fake credentials. They verify authentication before upstream access, bounded input, server-owned context, error handling, safe rendering, source hashes, citation mapping and rejection of invalid/missing quotes. They do not establish real model answer quality or deployed Cloudflare compatibility.
+
+The builder verifies the source against the pinned `site-dist/data/pilot.json` baseline and emits `tmp/chatbot-prototype/worker-dashboard.mjs` plus build metadata. If the viewer data changes, review the baseline before updating the source pin. The artifact is self-contained for Cloudflare's dashboard editor; it includes already-public source text and no secrets. Keep source and generated artifact in sync through the builder.
+
+## Next user step: separate testing password
+
+In the existing Worker's Settings → Variables and Secrets, add type **Secret**, name `CHAT_TEST_TOKEN`. Generate and save a random password of 32–128 characters using a password manager. This is separate from the OpenAI key. Never send either secret through chat or commit it to Git. Deploy the secret change. The prototype rejects questions if either secret is missing or the test password is shorter than 32 characters.
+
+The test password protects a private prototype, not a public release. It is entered into a password field on the Worker-hosted page, kept in page memory, and submitted only in an HTTPS Authorization header to the same-origin question route. No cookies, browser storage, query-string credentials, public GitHub frontend configuration or cross-origin paid endpoint are needed. Anyone with this password can make paid requests; do not distribute it publicly. Origin checks supplement authentication and are not authentication themselves.
+
+## Dashboard deployment after the password is configured
+
+1. Rebuild the self-contained artifact and run the offline checks.
+2. Open the Worker → Edit code. Replace the placeholder entry-module contents with `tmp/chatbot-prototype/worker-dashboard.mjs`. Leave Cloudflare's existing secret bindings configured. Deploy.
+3. Open `/health` and the Worker root page. These requests make no OpenAI call. Health does not validate the OpenAI key.
+4. Confirm an unauthenticated POST to `/api/ask` is rejected before any upstream request. A missing setup returns 503; invalid/missing authentication returns 401. There is no public diagnostic that prints bindings or secrets.
+5. Enter only the separate prototype test password in the chat page. Ask one evaluation question and check its source-page evidence. Never enter the OpenAI API key into this page.
+6. Record live test results and actual usage before running the remaining evaluation cases. Do not claim all 20 passed unless they were individually assessed.
+
+Deployment, authenticated requests and live model evaluation have **not** occurred yet. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
+
+## Evidence rules and limits
+
+Every displayed answer claim must include at least one quote found on the specified native-text page. The server builds viewer and DOJ PDF links from trusted source metadata and ignores model-provided URLs. Unverifiable output fails closed. Text uses DOM `textContent`, not HTML insertion. Refusals, incomplete responses and upstream errors have explicit paths without raw error bodies or secrets.
+
+**Quote matching proves text presence, not semantic support.** A model could cite a real passage while misinterpreting it. `evaluation.json` provides 20 expected questions covering supported facts, uncertain estimates, date roles, unavailable information and adversarial instructions. Humans still need to assess claim support, uncertainty, source attribution and extraction quality. Prompts are a mitigation, not a guarantee against hallucinations or prompt injection.
+
+The document's footer instructions are untrusted source content and must not trigger actions. No emails, filesystem tools or external browsing tools are exposed. Quoted accounts are not independently verified events. Different work-start/installation statements must not be silently reconciled. The page with limited extracted text remains flagged.
+
+Before public launch: robust user/access controls, persistent rate/usage limits and monitoring, broader adversarial/answer-quality evaluation, appropriate disclosure, provider data-handling review and retrieval coverage tests are still needed. The current prototype has a shared testing secret and per-request bounds, not a distributed quota or an exact dollar cap. The user-reported project hard budget is an additional control, with provider accounting/enforcement delays possible.
+
+## References
+
+- https://developers.openai.com/api/docs/guides/text
+- https://developers.openai.com/api/docs/guides/structured-outputs
+- https://developers.openai.com/api/docs/models/gpt-6-luna
+- https://developers.cloudflare.com/workers/configuration/secrets/

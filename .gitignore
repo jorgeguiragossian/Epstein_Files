@@ -11,3 +11,9 @@ school-project/private/
 data/catalog/*.sqlite
 data/catalog/*.sqlite-*
 data/catalog/cache/
+
+# Local chatbot credentials and Worker tooling.
+.dev.vars*
+.env*
+.wrangler/
+node_modules/

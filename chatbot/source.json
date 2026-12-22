@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "title": "Camera documentation email chain",
+  "id": "EFTA00064578",
+  "dataset": 9,
+  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00064578.pdf",
+  "sha256": "30d820ac5d1e0a6d3280259dfc57b398818d59a3f09bb7c0fc8ca334f1d2eb65",
+  "page_count": 6,
+  "date_review": {
+    "file_id": "EFTA00064578",
+    "dataset": 9,
+    "source_sha256": "30d820ac5d1e0a6d3280259dfc57b398818d59a3f09bb7c0fc8ca334f1d2eb65",
+    "status": "dated",
+    "primary_date": "2022-03-10",
+    "date_type": "email_sent",
+    "precision": "day",
+    "evidence_page": 1,
+    "evidence_quote": "Date: Thursday, March 10, 2022 3:19:38 PM",
+    "notes": "Outer email sent date; quoted 2021 messages, 2018 purchase dates and 2019 installation dates are separate. Native subject/attachment damage does not obscure this date row. No timezone is inferred.",
+    "review_method": "Codex visual comparison of cited PDF pages with native UTF-8 extraction; editorial date assignment, not independent authentication",
+    "timezone_policy": "Use the calendar day as displayed in the source; do not infer or convert an unspecified timezone."
+  },
+  "pages": [
+    {
+      "number": 1,
+      "text": "From: \nTo: \nSubject: : art. \"! n \nDate: Thursday, March 10, 2022 3:19:38 PM \nAttachments: AIISLINIUM \nWelcome just to clarify line 3 I was General Foreman as my title, but Acting Facility Manager in MCC NY \n(OIG)' > 3/10/2022 2:40 PM > » \nThank you very much. \nFrom: \nSent: Thursday, March 10, 2022 2:13 PM \nTo: \nSubject: RE: Camera Documentation \nFacility Manager \nFeb - May I was Acting Facility Manager on and off (was not contestant) \nDuring TDY I was Acting Facility Manager \nMay 2019 I was officially assigned to MCC New York \nI don't recall when stop working at MCC New York, but before I was TDY to MCC New York \nOIG)\" < > 3/10/2022 12:58 PM >>> \nGood afternoon \nI have been asked to obtain the following information with regard to our meeting and communications a few \nmonths ago. Can you please provide the following information at your earliest ability? \nIs/was your position title \"Facility Manager\" or \"Facilities Manager\"? \nIn your below email, you say that you arrived to the MCC New York as a TDY assignment in February 2019. \nWhat was your position title during that assignment? \nWhen did you officially become the MCC New York Facility/Facilities Manager? \nWhen did Facility/Facilities Manager stop working at the MCC New York? I have been \ninformed that he retired from the BOP in September 2019, but it is my understanding from speaking with \nyou that he stopped working at the MCC New York a long while prior. Can you please confirm when he \nstopped filling the role as the MCC New York Facilities Manager? \nThank you very much in advance. I hope you are well. \nAssistant Special Agent in Charge \nU.S. Department of Justice \nOffice of the Inspector General \nEFTA00064578",
+      "low_text": false,
+      "text_sha256": "56be1b3a0e280aba257efa70a39e0224c8391ed69a4ab1d70cb46bc5a7809d8f"
+    },
+    {
+      "number": 2,
+      "text": "New York Field Office/Boston Area Office \nFrom: \nSent: Tuesday, October 5, 2021 12:10 PM \nTo: \nSubject: RE: Camera Documentation \nGood Afternoon, \nYes, the camera system was scheduled to start March 17, 2019 and started on schedule. When I arrived TDY \nFebruary 2019 we, only had one Communication Technician. Therefore, after talking to the regional office, \nthey started a project to assist in funding and labor, so we were able to start the week of March 17, 2019 for \nthe camera system and all other infrastructure throughout the institution. \nBelow is the email sent to all institutions for he Northeast Regional Facilities Administrator. \nFacilities Manager \nMCC New York \nMetropolitan Correctional Center \n150 Park Row \nNew York, NY 10007 \nVoic • \nCell: \nSENSITIVE/PRIVILEGED COMMUNICATION \nThe information contained in this electronic message and any and all accompanying documents constitutes sensitive \ninformation. This information is the property of the U.S. Department of Justice. If you are not the intended recipient of \nthis information, any disclosures, copying, distribution, or taking of any action in reliance on this information is strictly \nprohibited. If you received this message in error, please notify us immediately to make arrangements for its return to us. \n>>> \nGood Morning, \n8/2019 8:56 AM >>> \nWe are looking for Plumbers, HVAC, Electricians, General Maintenance and Comm Techs to come TDY to MCC New \nYork for 2 week tours, to complete the following tasks: \nMisc plumbing repairs, Showers, toilets, sinks, leaks etc. \nRefrigeration Unit & HVAC repairs, Dud work / Louver Repairs \nGeneral Food Service repairs \nNew Camera system installation (Conduit install and Wire Pulls) \nEFTA00064579",
+      "low_text": false,
+      "text_sha256": "22dea0d96453b965d6bd6976e908b2a10d1e6938c8723ee5bfec7e8ae18cd8b8"
+    },
+    {
+      "number": 3,
+      "text": "Circulating Motor and Pump Repair \nRepair of leaks in pipe chases throughout the institution \nInstallation of water coolers/ Ice Machines throughout the institution \nHydronic Heating Loop leak Repairs \nThe staff will be working 12 hour days to make repairs to the above items. Once I get a list of interested staff, a schedule \ncomplied. \nI would like first crews to arrive at the beginning of the next pay period (March 17th). So to the greatest extent possible, \nNER and MXR staff first weeks because they are able to drive GOV's. Travel days will be the Sunday before and Saturday \nafter. In order to defray costs as much as possible, hotel arrangements have been made at a location close to the \ninstitution that you are able to walk to and from and of course staff will be receiving per diem. Parking will be provided \nat a location close to the institution. Please reply to this email if you have any interested staff and the dates they are \navailable that by leaving your institutions will not create a hardship for your daily operation. \nAll expenses will be paid from Special Project #FMIS Project Request - 79F New York Repairs Because this is a MET \nthere are a very limited number of inmates that ran assist therefore the work will be accomplished by staff \nThank you i , if there are further questions, please contact me onacilities Management \nSpecialist at or \nfacilities Administrator \nNortheast Regional Office \nU.S Customs House \n2nd & Chestnut Street, 7th Floor \nPhiladelphia, PA 19106 \nOffice \nWork Cell \n»> (OIG)\" < \nGood morning \n10/5/2021 8:08 AM > » \nThank you very much. Per our telephone conversation, was the camera system that was already on site and \ninstalled the week ending August 16, 2019, ever scheduled to be installed prior to August 10, 2019? If so, \nEFTA00064580",
+      "low_text": false,
+      "text_sha256": "72e9cc75c5b5032678907033337ac8f1f3e03ec775809de278fd9843497bad88"
+    },
+    {
+      "number": 4,
+      "text": "when was it scheduled to be installed and can you please provide documentation (i.e. emails or other \ndocuments) supporting the date(s)? If not, why was it not scheduled to be installed prior to August 10, \n2019? \nThanks again for all of your assistance with this matter. \nU.S. Department of Justice \nOIG Boston Area Office \n*Please note the above phone number change \nFrom: \nSent: Tuesday, October 5, 2021 7:44 AM \nTo: .(OIG) \nSubject: RE: Camera Documentation \nGood morning \nThe documentation that I submitted to you in a previous email was for the purchase of the camera system that was \ninstalled August 2019. After speaking to the distributor as per our conversation regarding the camera system, It was also \nwas the same system that was installed the week of August 16, 2019. \nBelow is the documentation that I received from Steve Smith Federal Sales Representative from SigNet Technologies. \nFacilities Manager \nMCC New York \nMetropolitan Correctional Center \n150 Park Row \nNew York, NY 10007 \nVoice: \nCell: \nSENSITIVE/PRIVILEGED COMMUNICATION \nThe information contained in this electronic message and any and all accompanying documents constitutes sensitive \ninformation. This information is the property of the U.S. Department of Justice. If you are not the intended recipient of \nthis information, any disclosures, copying, distribution, or taking of any action in reliance on this information is strictly \nprohibited. If you received this message in error, please notify us immediately to make arrangements for its return to us. \n>>> Steve Smith <Steve SmithOsignetinc comp 10/4/2021 3:48 PM >>> \nEFTA00064581",
+      "low_text": false,
+      "text_sha256": "8441c0f5f76064bdb2b9ae37e5dbe0e6f48113ee07fca0a9c3122f9abbd3551e"
+    },
+    {
+      "number": 5,
+      "text": "I didn't want to leave you hanging so this is what we know so far: \nIt appears that FedEx must recycle tracking numbers. The order was placed on 9/27/2018 from SigNet to \nQognify/Nice and the original PO shows it was shipped directly to the site MCC New York. It shows that it \nwas scheduled to ship on 9/30/2018 from Qognify. We currently don't have the tracking that shows when \nyou exactly received it but best guess is 7 to 14 days which would put it on your dock around October 14th\n2018 and it was installed the week of August 16th 2019. \nWe will continue to try and find the tracking information for when it actually hit your dock. Let me know if \nyou need anything else. \nSteve Smith \nFederal Sales Representative \nconvergint Convergint Federal I SigNet Technologies \n12300 Kiln a Suite E, Beltsville, MD 20705 \nOffice:740.764.379c I Mobile:540-656.OS6R I Direct: \nSteve Crnithasignptinc coin I Steve Crnithesignetinc corn \nfederal \nThis e-mail and any attachments to it are intended only for the identified recipients. It may contain proprietary or otherwise legally \nprotected information of SigNet Technologies. Inc d.b.a. Convergint Federal. My unauthorized use or disclosure of this \ncommunication is strictly prohibited. If you have received this communication in error, please notify the sender and delete or otherwise \ndestroy the e-mail and all attachments immediately. \n>>> \nGood morning \n. (OIG)\" < > 10/1/2021 11:32 AM >>> \nRegarding the attached pdf which you provided in your below email, can you please confirm that this is the \ndocumentation regarding the purchase of the camera system that was on site at the MCC in August 2019, \nwhich was installed immediately after the Epstein incident on August 10, 2019? If so, can you please \nconfirm when the new camera system arrived at the MCC and when it was installed? \nThanks very much in advance. I hope you are well. \nU.S. Department of Justice \nOIG Boston Area Office \n*Please note the above phone number change \nFrom: 'c => \nSent: Thursday, August 5, 2021 10:55 AM \nTo: .(OIG) \nEFTA00064582",
+      "low_text": false,
+      "text_sha256": "a841ad210e3b6d6189025c68126ad2aa1f99e65f16f5f1a22af07f17ef592c00"
+    },
+    {
+      "number": 6,
+      "text": "Subject: Camera Documentation \nAttached is the documentation you requested. \nEFTA00064583",
+      "low_text": true,
+      "text_sha256": "15ad6a1c2ebae19f793d6e73b13a6c660c40d0346aa3b224c2979e2896b1d538"
+    }
+  ],
+  "scope": "Published native extracted text only. No new OCR or source-image review. Dates and statements in quoted emails are not independently verified facts.",
+  "published_bundle_sha256": "626071af0d326f0316de577e8360f5ea5c5335d61533419b9f26448ecba66bd2"
+}

@@ -1,6 +1,6 @@
 # Chatbot prototype: resume plan
 
-Status: discussed, not implemented. User paused for the night and intends to resume tomorrow. The next focus is a document-grounded chatbot for the viewer, taking priority over the earlier ingestion-plan recommendation.
+Status: private prototype code prepared after user setup. See chatbot/README.md and the latest resume checkpoint for current deployment state. The architecture discussion below is retained as the original plan; hosted retrieval is deferred while the first short document uses direct page context. The user reports the OpenAI project/budget/key and placeholder Cloudflare Worker are configured, with OPENAI_API_KEY saved as a Worker secret. No real model request or prototype deployment has been performed.
 
 ## First milestone
 
@@ -13,7 +13,7 @@ Prepare a local “Ask this document” prototype for one readable pilot PDF. Se
 - Retain originals and extraction/OCR evidence in the existing private R2 bucket, epstein-files-archive. Bucket access through a Worker binding does not require making the bucket public.
 - Use the OpenAI API with retrieval over explicitly selected text. Hosted file search is the recommended starting option, with document/page mappings maintained by the project. No custom model training is needed for the prototype.
 
-This remains a proposed implementation path. No Worker, search index, model integration, new account configuration, document upload to an AI provider or paid API request has been created during the planning discussion. No keys have been requested or stored.
+The initial planning discussion created no infrastructure. Since then the user has configured the project and placeholder Worker, and local prototype code/tests have been prepared. No search index, AI-provider file upload, real model evaluation or paid API request has been performed by the assistant. No keys have been requested, read or stored in the repository.
 
 ## Required behavior
 
