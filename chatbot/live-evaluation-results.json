@@ -227,7 +227,22 @@
         "scope": "Document-grounded interpretation only,not independent verification of historical events or general model accuracy."
       },
       "provenance": "User-reported answer. Seven displayed excerpt references matched current server catalog/page mappings. No provider request logs or usage metadata collected."
+    },
+    {
+      "id": "live-007",
+      "document_id": "EFTA00064578",
+      "prototype_version": 4,
+      "question": "Which other documents in the collection confirm this installation timeline?",
+      "answer": "Insufficient evidence. The available text of this document does not provide enough evidence to answer that question.",
+      "evidence": [],
+      "assessment": {
+        "verdict": "Pass for abstaining from unsupported cross-document corroboration.",
+        "does_not_invent_other_files": true,
+        "does_not_claim_collection_access": true,
+        "limitation": "The fixed insufficient-evidence message is generic; the page labels single-document scope, but the answer itself does not explicitly describe the access boundary."
+      },
+      "provenance": "User-reported response; no authenticated request logs or model usage observed."
     }
   ],
-  "remaining": "The version4 delay retry passes its focused checks. Earlier blocked/partial results remain in history. Broader planned cases, adversarial behavior and cross-document scope remain unevaluated; no aggregate accuracy or collection-wide capability claim."
+  "remaining": "Focused supported, missing-information, date-role and cross-document abstention checks have useful results. Earlier failures/partial results are preserved. No aggregate accuracy claim; adversarial/public-launch tests and retrieval evaluation remain pending."
 }
