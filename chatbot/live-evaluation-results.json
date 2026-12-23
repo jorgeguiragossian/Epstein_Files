@@ -57,7 +57,56 @@
         "cause": "Unknown: deployed version2 combined incomplete response, JSON parsing and quote/shape validation failures into one message."
       },
       "provenance": "User-reported error only. No underlying model output, request logs, usage or secrets available. Exact failure was not reproduced with a real model."
+    },
+    {
+      "id": "live-004",
+      "document_id": "EFTA00064578",
+      "prototype_version": 3,
+      "retries": "live-003",
+      "question": "Separate the dates in this document: when was the outermost email sent, when was the camera system ordered, and what does the correspondence say about installation timing? Cite the relevant pages and preserve any uncertainty or differences between the accounts.",
+      "answer_claims": [
+        {
+          "text": "The outermost email is dated March 10, 2022; the displayed time is 3:19:38 PM, with no timezone specified.",
+          "evidence_ids": [
+            "EFTA00064578:p1:e1"
+          ]
+        },
+        {
+          "text": "A distributor’s message says the order was placed on September 27, 2018, from SigNet to Qognify/Nice. It says shipment was scheduled for September 30, but the exact receipt date was unknown; the sender’s best guess was 7–14 days later, around October 14, 2018.",
+          "evidence_ids": [
+            "EFTA00064578:p5:e1"
+          ]
+        },
+        {
+          "text": "The correspondence gives differing installation timing accounts: one message says the system was scheduled to start March 17, 2019, and started on schedule; other messages describe it as installed in August 2019, including the week of August 16. The document does not resolve this difference.",
+          "evidence_ids": [
+            "EFTA00064578:p2:e1",
+            "EFTA00064578:p4:e2",
+            "EFTA00064578:p5:e1"
+          ]
+        }
+      ],
+      "related_planned_cases": [
+        "q16"
+      ],
+      "assessment": {
+        "verdict": "Core dates, source attribution and uncertain delivery handled; framing and evidence presentation need refinement.",
+        "source_anchors_verified": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "preserves_receipt_estimate": true,
+        "does_not_invent_timezone": true,
+        "caveats": [
+          "A work-start date and later installation date may describe different milestones; do not imply they necessarily conflict.",
+          "Several fixed-length excerpts end mid-sentence.",
+          "The page5 excerpt cited for installation stops before the installation wording; page4 independently supports the August claim, so the extra page5 reference is redundant/incomplete."
+        ]
+      },
+      "provenance": "User-reported answer; four distinct excerpts match the current server evidence catalog and cited native pages. No authenticated request logs or usage observed."
     }
   ],
-  "remaining": "Two live questions passed their expected checks. The multi-page date question was blocked with unknown cause; retry unchanged after diagnostic/evidence-catalog update. Offline fixtures do not establish live model quality."
+  "remaining": "Two earlier checks passed; the multi-page retry now answers with source-owned excerpts but needs milestone-framing and excerpt-boundary improvements. No aggregate accuracy claim. Follow up on whether the record proves delay, without assuming March work-start and August installation conflict."
 }
