@@ -458,3 +458,5 @@ Hosted-answer-003 saved: user-reported two-document answer correctly gives Fifth
 
 Hosted-answer-004 version 6 blocked by generic ANSWER_SHAPE on unsupported bank-to-camera relationship question; cause unknown, no raw output/logs. Prepared version 7 separates six shape/count diagnostics while preserving all citation/claim validation; explicit prompt requires empty-claims abstention when no retrieved passage establishes relationship. 38 offline mocks pass; rebuilt self-contained Worker and checked syntax. No paid assistant requests or live fix claim. User next redeploys tmp/chatbot-prototype/worker-dashboard.mjs preserving all bindings, then repeats exact question once. Failure preserved in hosted-trial-results.json. No viewer/R2 changes.
 
+Version 7 user-reported deployed and public health verified: diagnostic_version=7, excerpt_version=4, configuration.ready=true, trial_search_configured=true. Unauthenticated answer POST returns 401. No authenticated/model call by assistant. Next user repeats exact bank-statement-to-MCC-camera proof question in Answer mode after mapping check; diagnostic changes do not establish the earlier failure is fixed.
+
