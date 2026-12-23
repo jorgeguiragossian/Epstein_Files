@@ -6,7 +6,7 @@ Worker: https://epstein-files-chat.jorgeguiragossian.workers.dev/
 
 ## Scope
 
-Version3 is prepared locally, not yet deployed. It replaces model-retyped quotations with server-owned source excerpts and typed response errors after the user reported a blocked multi-page date question. The original failure cause is unknown.
+Version3 is deployed: /health reports diagnostic_version3, server-owned-excerpts and ready=true; an unauthenticated question returns401. The unchanged multi-page date question still needs a live retry. It replaces model-retyped quotations with server-owned source excerpts and typed response errors after the user reported a blocked multi-page date question. The original failure cause is unknown.
 
 The first source is EFTA00064578, six pages of an email chain concerning camera documentation at MCC New York. `source.json` contains only native text and editorial metadata already in the published viewer. No original PDFs, private OCR, new extraction, redaction reconstruction or AI-provider file upload was performed.
 
