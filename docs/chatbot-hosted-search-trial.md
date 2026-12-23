@@ -1,5 +1,9 @@
 # Five-document hosted-search trial
 
+## Version 7 validation diagnostics
+
+Version 6's unsupported bank-to-camera relationship question was blocked with `ANSWER_SHAPE`, recorded as hosted-answer-004, not an abstention pass. Raw model output is unavailable, so the cause is unknown. Version 7 preserves validation requirements while separating top-level shape, unsupported-with-claims, claim count, claim fields, claim length and evidence-count diagnostic codes. The prompt now spells out the exact empty-claims insufficient-evidence response and addresses unsupported relationships explicitly. All 38 offline mock tests pass. Generated artifact syntax passes; live retry and deployment remain pending. No automatic repair, retries or raw-response logging were added. Repeat the same question after deployment; this is not yet a confirmed fix.
+
 ## Version 6 answer-mode handoff
 
 Version 6 is prepared locally; version 5 was last verified live. Four user-reported positive searches are recorded in `chatbot/hosted-trial-results.json`, with every pasted excerpt and link checked against pinned text. These are focused retrieval observations, not aggregate accuracy results.

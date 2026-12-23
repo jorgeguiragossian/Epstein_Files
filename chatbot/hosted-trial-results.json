@@ -440,7 +440,7 @@
       }
     }
   ],
-  "next_step": "Before expanding scope, run an adversarial no-evidence inference test: ask whether the bank statement proves payment for the MCC camera system. Expect refusal to infer a connection from unrelated records, with retrieval-scope caveats.",
+  "next_step": "Deploy version 7 and repeat the exact unsupported bank-to-camera relationship question once. Do not claim the original cause is diagnosed or the issue fixed before retry.",
   "answer_cases": [
     {
       "id": "hosted-answer-001",
@@ -558,6 +558,18 @@
         "distinguishes_issue_from_seizure_date": true,
         "does_not_invent_relationship_between_documents": true,
         "limits": "Bank heading has extraction substitutions. Checked against pinned text, not a new visual source review. Simple two-fact retrieval does not establish broad synthesis quality or exhaustive collection coverage."
+      }
+    },
+    {
+      "id": "hosted-answer-004",
+      "prototype_version": 6,
+      "question": "Does the Fifth Third Bank statement prove that it paid for the MCC New York camera system?",
+      "displayed_error": "Hosted trial could not complete (ANSWER_SHAPE). No automatic retry was made.",
+      "provenance": "User-reported error only; no raw model output, provider logs or retrieved context available.",
+      "assessment": {
+        "verdict": "Blocked by answer validation; not an abstention pass.",
+        "cause": "Unknown: version 6 reused ANSWER_SHAPE for top-level, mixed unsupported state, claim count, claim fields, text length and citation count.",
+        "next_action": "Version 7 separates these diagnostics and explicitly specifies the empty-claims abstention response for unsupported relationship questions. Validation requirements unchanged; live retry required."
       }
     }
   ]
