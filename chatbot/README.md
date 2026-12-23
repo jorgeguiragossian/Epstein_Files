@@ -6,6 +6,8 @@ Worker: https://epstein-files-chat.jorgeguiragossian.workers.dev/
 
 ## Scope
 
+Version4 is prepared locally and not yet deployed. It prefers sentence boundaries, uses versioned evidence IDs, avoids printing repeated excerpts again, and strengthens per-claim date/header guidance. The user-reported delay follow-up was appropriately cautious but cited a2022header for a2021-email statement; it is recorded as partial success, not a full pass.
+
 Version3 is deployed: /health reports diagnostic_version3, server-owned-excerpts and ready=true; an unauthenticated question returns401. The unchanged multi-page date question still needs a live retry. It replaces model-retyped quotations with server-owned source excerpts and typed response errors after the user reported a blocked multi-page date question. The original failure cause is unknown.
 
 The first source is EFTA00064578, six pages of an email chain concerning camera documentation at MCC New York. `source.json` contains only native text and editorial metadata already in the published viewer. No original PDFs, private OCR, new extraction, redaction reconstruction or AI-provider file upload was performed.
@@ -23,7 +25,7 @@ node --test chatbot/tests/worker.test.mjs
 python scripts/build-chatbot-prototype.py
 ```
 
-Seventeen offline tests use a fake model response and fake credentials. They verify authentication before upstream access, bounded input, server-owned context, error handling, safe rendering, source hashes, citation mapping and rejection of invalid/missing quotes. They do not establish real model answer quality or deployed Cloudflare compatibility.
+Nineteen offline tests use a fake model response and fake credentials. They verify authentication before upstream access, bounded input, server-owned context, error handling, safe rendering, source hashes, citation mapping and rejection of invalid/missing quotes. They do not establish real model answer quality or deployed Cloudflare compatibility.
 
 The builder verifies the source against the pinned `site-dist/data/pilot.json` baseline and emits `tmp/chatbot-prototype/worker-dashboard.mjs` plus build metadata. If the viewer data changes, review the baseline before updating the source pin. The artifact is self-contained for Cloudflare's dashboard editor; it includes already-public source text and no secrets. Keep source and generated artifact in sync through the builder.
 
@@ -64,3 +66,9 @@ Before public launch: robust user/access controls, persistent rate/usage limits 
 ## Version3 deployment handoff
 
 Replace the dashboard Worker entry with the rebuilt self-contained artifact and Deploy. Preserve existing secret bindings. First verify /health diagnostic_version3/evidence_mode and unauthorized401 without a model request. Then retry the SAME multi-page date question. Two earlier single-question successes do not establish collection-wide or overall accuracy; live-003 is a blocked outcome, not a passed test.
+
+## Version4 handoff
+
+Redeploy the regenerated dashboard artifact; preserve secrets. Verify health diagnostic_version4 and excerpt_version4 plus unauthorized401 before another paid question. Retry the same delay question, checking every factual part against the actual selected excerpt. Sentence endings are preferred within500characters; unpunctuated OCR/header runs still use a word boundary, so excerpts cannot always end at full sentences. All normalized page text remains covered exactly. Repeated evidence is displayed once with links back to it.
+
+Old version3 evidence IDs/quotes are frozen in evidence-catalog-v3.json for audit of previous answers. Version4 IDs include :v4: to avoid changing the meaning of old citations. Prompt instructions now explicitly separate project milestones and require the relevant message header for a claimed sent year. These are guidance, not automatic semantic entailment checks. No second-model verifier or automatic paid retry was added.

@@ -106,7 +106,43 @@
         ]
       },
       "provenance": "User-reported answer; four distinct excerpts match the current server evidence catalog and cited native pages. No authenticated request logs or usage observed."
+    },
+    {
+      "id": "live-005",
+      "document_id": "EFTA00064578",
+      "prototype_version": 3,
+      "question": "Do these records prove that the camera installation was delayed? Explain what the dates can and cannot establish.",
+      "answer_claims": [
+        {
+          "text": "The records do not establish that installation was delayed. One October 2021 message says the camera system was scheduled to start the week of March 17, 2019 and started on schedule; another says the system was installed the week of August 16, 2019. The excerpts do not explain whether those statements describe different stages or schedules.",
+          "evidence_ids": [
+            "EFTA00064578:p2:e1",
+            "EFTA00064578:p5:e2"
+          ]
+        },
+        {
+          "text": "The vendor’s account says the order was placed September 27, 2018, scheduled to ship September 30, and probably arrived around October 14 based on an estimated 7-to-14-day transit. It expressly says the exact receipt date was not known. These dates distinguish purchase, scheduled shipment and estimated receipt from installation; they do not establish when installation was scheduled or prove a delay.",
+          "evidence_ids": [
+            "EFTA00064578:p5:e1",
+            "EFTA00064578:p5:e2"
+          ]
+        },
+        {
+          "text": "The 2021 email dates show when these accounts and questions were exchanged, not when the camera was installed. In particular, the question’s suggestion that installation followed the August 10 incident is a question, not proof of that premise.",
+          "evidence_ids": [
+            "EFTA00064578:p1:e1",
+            "EFTA00064578:p5:e4"
+          ]
+        }
+      ],
+      "assessment": {
+        "verdict": "Partial success: appropriately cautious about delay, but the last claim has a citation mismatch.",
+        "correct_distinction": "Start and installation may be different milestones; no delay proven from those dates alone.",
+        "citation_problem": "The 2021-email claim cites p1:e1, which displays March2022, and p5:e4 lacks a sent-year header. The file has2021headers elsewhere, but the selected citations do not support this part.",
+        "presentation": "Repeated500character excerpts include irrelevant signature/footer text and mid-sentence boundaries."
+      },
+      "provenance": "User-reported answer; IDs/quotes refer to frozen evidence-catalog-v3.json. No underlying usage/request logs observed."
     }
   ],
-  "remaining": "Two earlier checks passed; the multi-page retry now answers with source-owned excerpts but needs milestone-framing and excerpt-boundary improvements. No aggregate accuracy claim. Follow up on whether the record proves delay, without assuming March work-start and August installation conflict."
+  "remaining": "Two early checks passed; one multi-page attempt was blocked, its retry and a delay follow-up had framing or citation issues. Version4 prepares sentence-aware excerpts, reference deduplication and stricter per-claim citation instructions. Live citation correctness remains unproven; no aggregate accuracy claim."
 }
