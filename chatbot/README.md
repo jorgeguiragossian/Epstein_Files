@@ -6,7 +6,7 @@ Worker: https://epstein-files-chat.jorgeguiragossian.workers.dev/
 
 ## Scope
 
-Version4 is prepared locally and not yet deployed. It prefers sentence boundaries, uses versioned evidence IDs, avoids printing repeated excerpts again, and strengthens per-claim date/header guidance. The user-reported delay follow-up was appropriately cautious but cited a2022header for a2021-email statement; it is recorded as partial success, not a full pass.
+Version4 is now deployed and verified: /health reports diagnostic_version4/excerpt_version4/ready=true, and unauthenticated questions return401. The unchanged delay question still needs a live retry. It prefers sentence boundaries, uses versioned evidence IDs, avoids printing repeated excerpts again, and strengthens per-claim date/header guidance. The user-reported delay follow-up was appropriately cautious but cited a2022header for a2021-email statement; it is recorded as partial success, not a full pass.
 
 Version3 is deployed: /health reports diagnostic_version3, server-owned-excerpts and ready=true; an unauthenticated question returns401. The unchanged multi-page date question still needs a live retry. It replaces model-retyped quotations with server-owned source excerpts and typed response errors after the user reported a blocked multi-page date question. The original failure cause is unknown.
 
