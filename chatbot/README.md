@@ -21,7 +21,7 @@ node --test chatbot/tests/worker.test.mjs
 python scripts/build-chatbot-prototype.py
 ```
 
-Twelve offline tests use a fake model response and fake credentials. They verify authentication before upstream access, bounded input, server-owned context, error handling, safe rendering, source hashes, citation mapping and rejection of invalid/missing quotes. They do not establish real model answer quality or deployed Cloudflare compatibility.
+Thirteen offline tests use a fake model response and fake credentials. They verify authentication before upstream access, bounded input, server-owned context, error handling, safe rendering, source hashes, citation mapping and rejection of invalid/missing quotes. They do not establish real model answer quality or deployed Cloudflare compatibility.
 
 The builder verifies the source against the pinned `site-dist/data/pilot.json` baseline and emits `tmp/chatbot-prototype/worker-dashboard.mjs` plus build metadata. If the viewer data changes, review the baseline before updating the source pin. The artifact is self-contained for Cloudflare's dashboard editor; it includes already-public source text and no secrets. Keep source and generated artifact in sync through the builder.
 
@@ -35,12 +35,12 @@ The test password protects a private prototype, not a public release. It is ente
 
 1. Rebuild the self-contained artifact and run the offline checks.
 2. Open the Worker → Edit code. Replace the placeholder entry-module contents with `tmp/chatbot-prototype/worker-dashboard.mjs`. Leave Cloudflare's existing secret bindings configured. Deploy.
-3. Open `/health` and the Worker root page. These requests make no OpenAI call. Health does not validate the OpenAI key.
+3. Open `/health` and the Worker root page. These requests make no OpenAI call. Health does not validate the OpenAI key. Diagnostic version2 reports only booleans: openai_key_present, test_password_present, test_password_length_ok and ready. It does not return either secret, its length or a derived fingerprint.
 4. Confirm an unauthenticated POST to `/api/ask` is rejected before any upstream request. A missing setup returns 503; invalid/missing authentication returns 401. There is no public diagnostic that prints bindings or secrets.
 5. Enter only the separate prototype test password in the chat page. Ask one evaluation question and check its source-page evidence. Never enter the OpenAI API key into this page.
 6. Record live test results and actual usage before running the remaining evaluation cases. Do not claim all 20 passed unless they were individually assessed.
 
-Prototype deployment is now observed. Next user step: confirm the exact secret names OPENAI_API_KEY and CHAT_TEST_TOKEN on the active Worker, with a32–128character test password, then Deploy the secret changes. Authenticated requests and live model evaluation have **not** occurred yet. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
+Prototype deployment is now observed. Next user step: deploy the rebuilt diagnostic-version2 artifact, then inspect /health to identify the missing/invalid binding. The original setup check still returned503 after the user checked settings. Authenticated requests and live model evaluation have **not** occurred yet. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
 
 ## Evidence rules and limits
 
