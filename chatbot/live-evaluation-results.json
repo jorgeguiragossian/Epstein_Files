@@ -42,7 +42,22 @@
         "states_evidence_limit": true
       },
       "provenance": "User-reported response to the requested live question. The pinned source does not establish these requested details; no upstream logs, credentials or usage metadata collected."
+    },
+    {
+      "id": "live-003",
+      "document_id": "EFTA00064578",
+      "question": "Separate the dates in this document: when was the outermost email sent, when was the camera system ordered, and what does the correspondence say about installation timing? Cite the relevant pages and preserve any uncertainty or differences between the accounts.",
+      "answer": "The answer or its quotes could not be validated. Please rephrase and check the source pages. No automatic retry was made.",
+      "evidence": [],
+      "related_planned_cases": [
+        "q16"
+      ],
+      "assessment": {
+        "verdict": "blocked by response validation; not a successful answer",
+        "cause": "Unknown: deployed version2 combined incomplete response, JSON parsing and quote/shape validation failures into one message."
+      },
+      "provenance": "User-reported error only. No underlying model output, request logs, usage or secrets available. Exact failure was not reproduced with a real model."
     }
   ],
-  "remaining": "Two user-reported live questions have passed their expected checks. Other planned behaviors, including multi-page date distinctions and adversarial prompts, remain untested with the live model. No overall accuracy claim."
+  "remaining": "Two live questions passed their expected checks. The multi-page date question was blocked with unknown cause; retry unchanged after diagnostic/evidence-catalog update. Offline fixtures do not establish live model quality."
 }
