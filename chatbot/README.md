@@ -1,5 +1,7 @@
 # Ask this document: private prototype
 
+Version 6 is prepared locally with a separate retrieval-grounded answer mode on `/trial`. The last verified live version is 5. See [the current deployment handoff](../docs/chatbot-hosted-search-trial.md). All 36 offline mock tests pass; real generated answers over the trial index remain untested. Existing credentials and store configuration are reused. No full-pilot indexing or public viewer deployment is included.
+
 ## Prepared collection-search trial
 
 The next version is prepared locally, with deployment still pending. See [the hosted-search setup guide](../docs/chatbot-hosted-search-trial.md). Its ZIP contains 21 native-text page files from four PDFs, within a five-document cohort; the image-only fifth PDF remains a metadata control. This is not a full collection upload.

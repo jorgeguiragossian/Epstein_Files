@@ -1,5 +1,17 @@
 # Five-document hosted-search trial
 
+## Version 6 answer-mode handoff
+
+Version 6 is prepared locally; version 5 was last verified live. Four user-reported positive searches are recorded in `chatbot/hosted-trial-results.json`, with every pasted excerpt and link checked against pinned text. These are focused retrieval observations, not aggregate accuracy results.
+
+The `/trial` page now offers **Search passages** and **Answer with citations (model charges)**. The new protected `/api/trial/answer` route performs the same store-status check and ten-result retrieval, verifies returned chunks against pinned native pages, then makes one Responses request. Empty verified retrieval abstains before generation. There is no conversation memory, new upload, automatic retry or expansion beyond the 21 text pages. Existing single-document chat remains available.
+
+Answer generation uses the existing model and key, `store:false`, no tools, a 1,600-token output limit and a 30-second timeout per provider request. Retrieved text is split into server-owned excerpts of at most 700 characters; contexts above 50,000 characters or 100 excerpts fail rather than silently truncate. The model returns claim text and evidence IDs; the server supplies quotes and trusted links. IDs and text matches validate provenance, not whether the claim logically follows. Source instructions are treated as data; conflicting years, date roles, missing evidence and incomplete retrieval are explicitly addressed in the prompt. These protections need live/adversarial evaluation and are not a public-launch quota system.
+
+All 36 offline JavaScript checks passed with mocks, including seven new answer-route checks. No live generated trial answers or fresh browser layout review have been performed. Deploy the regenerated Worker artifact with the existing three bindings preserved, then open `/trial`, check mappings and choose Answer mode. First live question: “When was the search warrant issued, and how does that differ from the dates when the devices were seized?” Check that it flags the July 6 year discrepancy instead of silently correcting it. Follow with unsupported camera serial-number/price and cross-document comparison questions before expansion.
+
+The remaining sections retain the version 5 retrieval-only setup history; version 6 adds the explicit opt-in answer mode described above.
+
 Status: prepared offline, not uploaded or deployed. The live Worker remains version4. The user authorized proceeding with the small hosted-search trial, not a full265-document upload or public release.
 
 ## Concrete upload scope

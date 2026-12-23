@@ -98,7 +98,7 @@ export function createHandler({fetchImpl=(...args)=>fetch(...args)}={}){
   return async function handle(request,env={}){
     const url=new URL(request.url);
     if(url.pathname==='/trial'||url.pathname.startsWith('/api/trial/'))return handleSearchTrial(request,env,{fetchImpl,authenticate,readJSON:boundedJSON});
-    if(request.method==='GET'&&url.pathname==='/health')return json({ok:true,scope:'single-document prototype',authentication:'required for questions',configuration:configuration(env),diagnostic_version:5,evidence_mode:'server-owned-excerpts',excerpt_version:4,trial_search_configured:typeof env.CHAT_VECTOR_STORE_ID==='string'&&/^vs_[A-Za-z0-9_-]{6,100}$/.test(env.CHAT_VECTOR_STORE_ID)});
+    if(request.method==='GET'&&url.pathname==='/health')return json({ok:true,scope:'single-document prototype',authentication:'required for questions',configuration:configuration(env),diagnostic_version:6,evidence_mode:'server-owned-excerpts',excerpt_version:4,trial_search_configured:typeof env.CHAT_VECTOR_STORE_ID==='string'&&/^vs_[A-Za-z0-9_-]{6,100}$/.test(env.CHAT_VECTOR_STORE_ID)});
     if(request.method==='GET'&&url.pathname==='/'){
       const nonce=crypto.randomUUID();return new Response(pageHTML(nonce),{headers:headers({'Content-Type':'text/html; charset=utf-8','Content-Security-Policy':`default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'`})});
     }
