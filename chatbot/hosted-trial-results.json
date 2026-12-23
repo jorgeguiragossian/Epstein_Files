@@ -117,7 +117,115 @@
         "all_displayed_text_and_links_match_pinned_native_pages": true,
         "limits": "Single query only. Retrieval relevance is not answer accuracy, historical verification, or independent corroboration. Unrelated lower-ranked hits demonstrate need for answer-stage relevance checks."
       }
+    },
+    {
+      "id": "hosted-002",
+      "question": "What restrictions does the protective order place on sharing discovery materials, including posting them online?",
+      "provenance": "User pasted results in attachment; query inferred from preceding instructed question, not a request log. Scores and usage not supplied.",
+      "attachment_sha256": "781b07aab9364ba08b7ae116ac3b5e13fcb2a4bae4bb265f1c03db8c1ba6d064",
+      "results": [
+        {
+          "rank": 1,
+          "document_id": "EFTA00009658",
+          "pdf_page": 2,
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA00009658&pdfpage=2",
+          "text": "Case 1:19-cr-00490-RMB Document 38 Filed 07/25/19 Page 2 of 5 Case 1:19-cr-00490-RMB Document 37-1 Filed 07/25/19 Page 3 of 9 e) May be shown to, but not disseminated to or provided copies of to, prospective witnesses and their counsel (collectively, \"Potential Witnesses\"), to the extent deemed necessary by defense counsel, for trial preparation. 2. To the extent the Discovery is disclosed to Defense Staff, Defense Experts/Advisors, Other Authorized Persons, or Potential Witnesses, Defense Counsel shall instruct such individual(s) of the terms of this Order and that such individual(s) are bound by this order. To the extent that Discovery is disseminated to Defense Staff, Defense Experts/Advisors, or Other Authorized Persons, Defense counsel shall encrypt and/or password protect the Discovery. The provisions of this paragraph do not apply to communications exclusively between and among Defense Counsel. 3. The Government, the Defendant, Defense Counsel, Defense Staff, Defense Experts/Advisors, Potential Witnesses, and Other Authorized Persons are prohibited from posting or causing to be posted any of the Discovery or information contained in the Discovery on the Internet, including any social media website. 4. The Government (other than in the discharge of their professional obligations in this matter), Defense Counsel, Defense Staff, Defense Experts/Advisors, Potential Witnesses, and Other Authorized Persons are precluded from publicly 3 EFTA00009659",
+          "matches_native_text": true,
+          "trusted_link": true
+        },
+        {
+          "rank": 2,
+          "document_id": "EFTA00009658",
+          "pdf_page": 1,
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA00009658&pdfpage=1",
+          "text": "Case 1:19-cr-00490-RMB Document 38 Filed 07/25/19 Page 1 of 5 Case 1:19-cr-00490-RMB Document 37-1 Filed 07/25/19 Page 1 of 9 ( UNITED STATES DISTRICT COURT SOUTHERN DISTRICT OF NEW YORK UNITED STATES OF AMERICA JEFFREY EPSTEIN, Defendant. x USDC SDNY DOCUMENT ELECTRONICALLY FILED DOT!{: DATE FILED:S 4 PROTECTIVE ORDER 19 Cr. 490 (RMB) x RICHARD M. BERMAN, United States District Judge: WHEREAS the Government intends to produce to JEFFREY EPSTEIN, the defendant, certain documents and materials that (i) affect the privacy and confidentiality of individuals, (ii) would impede, if prematurely disclosed, the Government's ongoing investigation of uncharged individuals; (iii) would risk prejudicial pretrial publicity if publicly disseminated, and (iv) is not authorized to be disclosed to the public or disclosed beyond that which is necessary for the defense of this action, and other materials pursuant to Federal Rule of Criminal Procedure 16 (•Rule 16\") and pursuant to any other disclosure obligations (collectively, the \"Discovery\"), which contain sensitive, confidential, or personal identifying information; WHEREAS, the Government seeks to protect sensitive, confidential, or personal identifying information contained in the materials it produces consistent with Rule 16 or other disclosure obligations; 1 EFTA00009658",
+          "matches_native_text": true,
+          "trusted_link": true
+        },
+        {
+          "rank": 3,
+          "document_id": "EFTA00009658",
+          "pdf_page": 4,
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA00009658&pdfpage=4",
+          "text": "Case 1:19-cr-00490-RMB Document 38 Filed 07/25/19 Page 4 of 5 Case 1:19-cr-00490-RMB Document 37-1 Filed 07/25/19 Page 7 of 9 c) Shall not be possessed outside the presence of Defense Counsel, or maintained, by the Defendant; d) Shall be made available for inspection by Defense Counsel and the Defendant, under the protection of law enforcement officers or employees; and e) Shall not be copied or otherwise duplicated by Defense Counsel or the Defendant during such inspections. 11. The Defendant and Defense Counsel shall provide a copy of this order to Designated Persons to whom they disclose Confidential Information or Highly Confidential Information. Prior to disclosure of such information to Designated Persons, any such Designated Person shall agree to be subject to the terms of this Order by signing a copy hereof and stating that they \"Agree to be bound by the terms herein,\" and providing such copy to the defendant's counsel. However, the defendant and his or her respective counsel need not obtain signatures from any member of the defense team (i.e., attorneys, experts, consultants, paralegals, investigators, support personnel, and secretarial staff involved in the representation of the defendants in this case), all of whom are nonetheless bound by this Protective Order. 12. Except for Discovery that has been made part of the record of this case, Defense Counsel shall return to the Government or securely destroy or delete all Discovery, 7 EFTA00009661",
+          "matches_native_text": true,
+          "trusted_link": true
+        },
+        {
+          "rank": 4,
+          "document_id": "EFTA00009658",
+          "pdf_page": 3,
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA00009658&pdfpage=3",
+          "text": "Case 1:19-cr-00490-RMB Document 38 Filed 07/25/19 Page 3 of 5 Case 1:19-cr-00490-RMB Document 37-1 Filed 07/25/19 Page 5 of 9 other identifying designation, are deemed \"Confidential Information.\" 7. Confidential Information may contain personal identification information of specific individuals who are not parties to this action, and other confidential information; as well as information that identifies, or could lead to the identification of, witnesses in this matter. The Government's designation of material as Confidential Information will be controlling absent contrary order of the Court. 8. Confidential Information disclosed to the defendant, or Defense Counsel, respectively, during the course of proceedings in this action: a) Shall be used by the defendant or his counsel only for purposes of the defense of this action; b) Shall be maintained in a safe and secure manner solely by Defense Counsel; c) Shall be reviewed by the Defendant solely in the presence of Defense Counsel; d) shall not be possessed outside the presence of Defense Counsel, or maintained, by the Defendant; e) may be disclosed only by Defense Counsel and only to Designated Persons; f) May be shown to, but not disseminated to or provided copies of to, Potential witnesses, to the extent deemed EFTA00009660",
+          "matches_native_text": true,
+          "trusted_link": true
+        },
+        {
+          "rank": 5,
+          "document_id": "EFTA01263093",
+          "pdf_page": 9,
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA01263093&pdfpage=9",
+          "text": "but not limited to itineraries, tickets, receipts, flight manifests, passport or identification information, and related records. 7. Any photographs of victims or potential victims of the Subject Offenses. 8. Any nude, partially nude, or sexually suggestive photographs of individuals who appear to be teenage girls, or younger. 9. Records or other items that evidence ownership, control, or use of, or access to devices, storage media, and related electronic equipment used to access, transmit, or store information relating to the Subject Offenses, including, but not limited to, sales receipts, warranties, bills for Internet access, handwritten notes, registry entries, configuration files, saved usemames and passwords, user profiles, e-mail contacts, and photographs. 10. Any child erotica, defined as suggestive visual depictions of nude minors that do not constitute child pornography as defined by 18 U.S.C. § 2256(8). If the Government determines that any of the Subject Devices is no longer necessary to retrieve and preserve the data on the device, and that any of the Subject Devices is not subject to seizure pursuant to Federal Rule of Criminal Procedure 41(c), the Government will return any such Subject Device, upon request. 7 2017.08.02 CONFIDENTIAL SDNYGM_O 0000533 EFTA_00114617 EFTA01263101",
+          "matches_native_text": true,
+          "trusted_link": true
+        },
+        {
+          "rank": 6,
+          "document_id": "EFTA00064578",
+          "pdf_page": 2,
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA00064578&pdfpage=2",
+          "text": "New York Field Office/Boston Area Office From: Sent: Tuesday, October 5, 2021 12:10 PM To: Subject: RE: Camera Documentation Good Afternoon, Yes, the camera system was scheduled to start March 17, 2019 and started on schedule. When I arrived TDY February 2019 we, only had one Communication Technician. Therefore, after talking to the regional office, they started a project to assist in funding and labor, so we were able to start the week of March 17, 2019 for the camera system and all other infrastructure throughout the institution. Below is the email sent to all institutions for he Northeast Regional Facilities Administrator. Facilities Manager MCC New York Metropolitan Correctional Center 150 Park Row New York, NY 10007 Voic • Cell: SENSITIVE/PRIVILEGED COMMUNICATION The information contained in this electronic message and any and all accompanying documents constitutes sensitive information. This information is the property of the U.S. Department of Justice. If you are not the intended recipient of this information, any disclosures, copying, distribution, or taking of any action in reliance on this information is strictly prohibited. If you received this message in error, please notify us immediately to make arrangements for its return to us. >>> Good Morning, 8/2019 8:56 AM >>> We are looking for Plumbers, HVAC, Electricians, General Maintenance and Comm Techs to come TDY to MCC New York for 2 week tours, to complete the following tasks: Misc plumbing repairs, Showers, toilets, sinks, leaks etc. Refrigeration Unit & HVAC repairs, Dud work / Louver Repairs General Food Service repairs New Camera system installation (Conduit install and Wire Pulls) EFTA00064579",
+          "matches_native_text": true,
+          "trusted_link": true
+        },
+        {
+          "rank": 7,
+          "document_id": "EFTA00064578",
+          "pdf_page": 4,
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA00064578&pdfpage=4",
+          "text": "when was it scheduled to be installed and can you please provide documentation (i.e. emails or other documents) supporting the date(s)? If not, why was it not scheduled to be installed prior to August 10, 2019? Thanks again for all of your assistance with this matter. U.S. Department of Justice OIG Boston Area Office *Please note the above phone number change From: Sent: Tuesday, October 5, 2021 7:44 AM To: .(OIG) Subject: RE: Camera Documentation Good morning The documentation that I submitted to you in a previous email was for the purchase of the camera system that was installed August 2019. After speaking to the distributor as per our conversation regarding the camera system, It was also was the same system that was installed the week of August 16, 2019. Below is the documentation that I received from Steve Smith Federal Sales Representative from SigNet Technologies. Facilities Manager MCC New York Metropolitan Correctional Center 150 Park Row New York, NY 10007 Voice: Cell: SENSITIVE/PRIVILEGED COMMUNICATION The information contained in this electronic message and any and all accompanying documents constitutes sensitive information. This information is the property of the U.S. Department of Justice. If you are not the intended recipient of this information, any disclosures, copying, distribution, or taking of any action in reliance on this information is strictly prohibited. If you received this message in error, please notify us immediately to make arrangements for its return to us. >>> Steve Smith <Steve SmithOsignetinc comp 10/4/2021 3:48 PM >>> EFTA00064581",
+          "matches_native_text": true,
+          "trusted_link": true
+        },
+        {
+          "rank": 8,
+          "document_id": "EFTA00009658",
+          "pdf_page": 5,
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA00009658&pdfpage=5",
+          "text": "Case 1:19-cr-00490-RMB Document 38 Filed 07/25/19 Page 5 of 5 Case 1:19-cr-00490-RMB Document 37-1 Filed 07/25/19 Page 9 of 9 13. The foregoing provisions shall remain in effect unless and until either (a) the Government and Defense Counsel mutually agree otherwise, or (b) this Order is modified by further order of the Court. SO ORDERED: Dated: New York, New York ir, 2019 AGREED AND CONSENTED TO: Dated: July 24, 2019 New York, New York A mad' HONORABLE RICHARD M. BERMAN United States District Judge GEOFFREY S. BERMAN United States Attorney Southern District of New York By: /8/ Dated: MR, as, 2019 New York, New York Assistant United States Attorneys JEFFREY EPSTEIN By: Z ia_ Martin Weinberg, Esq. Reid Weingarten, Esq. Counsel for Jeffrey Epstein 9 EFTA00009662",
+          "matches_native_text": true,
+          "trusted_link": true
+        },
+        {
+          "rank": 9,
+          "document_id": "EFTA01263093",
+          "pdf_page": 8,
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA01263093&pdfpage=8",
+          "text": "w. A Lenovo tower machine type 90J0, bearing serial number mj07yg6u, which was recovered the maintenance office on the island (\"Subject Device-58\"); x. A Lenovo tower bearing serial number 153306g2umjxekgx, which was recovered the maintenance office on the island (\"Subject Device-59\"); y. An HP Tower bearing serial number CNV74213M3 570-P056, which was recovered the maintenance office on the island (\"Subject Device-60\"); z. A Unifi cloudkey with FCCID: SWX-UCCK IC 6545A-UCCK and Mac ID 1843kb4fbe4d30c69-dcrgm9, which was found on a server rack in a shed on the island (\"Subject Device-61\"); and aa. A red Nikon digital camera, which was recovered on a file cabinet next to a desk in a cabana on the island (\"Subject Device-62\"). II. Review of ESI on the Subject Devices Law enforcement personnel (who may include, in addition to law enforcement officers and agents, attorneys for the government, attorney support staff, agency personnel assisting the government in this investigation, and outside technical experts under government control) are authorized to review the ESI contained on the Subject Device for evidence, fruits, and instrumentalities of violations of Title 18, United States Code, Sections 1591 (sex trafficking of minors), 2422 (transportation of minors), 2423 (enticement to travel), and 371 (conspiracy to commit sex trafficking, transportation of minors, and enticement to travel) (the \"Subject Offenses\"), for the period 1994 through August 8, 2019, described as follows: 1. Evidence concerning the identity or location of the owner(s) or user(s) of the Subject Devices. 2. Evidence EPSTEIN, including concerning the identity or location of co-conspirators of JEFFREY and GHISLAINE MAXWELL. 3. Evidence concernin communications to, from, by, and/or among co-conspirators of JEFFREY EPSTEIN, including and GHISLAINE MAXWELL. 4. Any documents or communications with or regarding victims or potential victims of the Subject Offenses. 5. Documents or records reflecting payments to victims and/or co-conspirators including but not limited to bank and financial records, spreadsheets, ledgers, account listings, check and wire records, and documents reflecting cash withdrawals. 6. Documents or records reflecting travel plans or arrangements for victims or potential victims of the Subject Offenses, or co-conspirators in those Subject Offenses, including 2017.08.02 6 CONFIDENTIAL SDNY_GM_00000532 EFTA_00114616 EFTA01263100",
+          "matches_native_text": true,
+          "trusted_link": true
+        },
+        {
+          "rank": 10,
+          "document_id": "EFTA01263093",
+          "pdf_page": 1,
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA01263093&pdfpage=1",
+          "text": "AO93 (SDNY Rev. 01/17) Search and Seizure Warrant UNITED STATES DISTRICT COURT for the Southern District of New York In the Matter of the Search of (Briefly describe the property to be searched or identify the person by name and address) 2 electronic devices seized on July 6, 2019 from Jeffrey Epstein; 33 electronic devices seized on July II, 2019 from 9 East 7Ist Street, New York, NY; 27 electronic devices seized on August 12, 2019? from Little Saint James in the Virgin Islands Case No. 20 MAG 6719 SEARCH AND SEIZURE WARRANT To: Any authorized law enforcement officer An application by a federal law enforcement officer or an attorney for the government requests the search of the following person or property located in the Southern District of New York (identify the person or describe the property to be searched and give its location): See Attachment A The person or property to be searched, described above, is believed to conceal (identify the person or describe the property to be seized): See Attachment A The search and seizure are related to violation(s) of (insert statutory citations): 18 U.S.C. 1591; 18 U.S.C. 2422; 18 USC 2423; 18 U.S.C. 371 I find that the affidavit(s), or any recorded testimony, establish probable cause to search and seize the person or property. YOU ARE COMMANDED to execute this warrant on or before (not to exceed 14 days) El in the daytime 6:00 a.m. to 10 p.m. O at any time in the day or night as I find reasonable cause has been established. Unless delayed notice is authorized below, you must give a copy of the warrant and a receipt for the property taken to the person from whom, or from whose premises, the property was taken, or leave the copy and receipt at the place where the property was taken. The officer executing this warrant, or an officer present during the execution of the warrant, must prepare an inventory as required by law and promptly return this warrant and inventory to the Clerk of the Court. O Upon its return, this warrant and inventory should be filed under seal by the Clerk of the Court. USMJ Initials O I find that immediate notification may have an adverse result listed in 18 U.S.C. § 2705 (except for delay of trial), and authorize the officer executing this warrant to delay notice to the person who, or whose property, will be searched Of seized (check the appropriate box) Ofor 30 days (not to exceed 30). Ountil, the facts justifying, the later specific date of Date and and time issued: 6/26/2020 9:11 am City and state: New York, NY Judge's signature Hon. Gabriel W. Gorenstein, U.S. Magistrate Judge CONFIDEN-rIA ri ed name and tiEWNY_GM_00000525 EF1'A_00114609 EFTA01263093",
+          "matches_native_text": true,
+          "trusted_link": true
+        }
+      ],
+      "assessment": {
+        "verdict": "Direct online-posting and sharing restrictions appear at rank 1 (page 2); first four results are protective-order pages 2, 1, 4, 3.",
+        "core_restriction_pages_ranks": {
+          "page_2": 1,
+          "page_4": 3,
+          "page_3": 4
+        },
+        "same_document_pages_in_top10": 5,
+        "limits": "Page 1 provides context and page 5 continuation/closing rather than the main sharing rules. Other-document hits do not establish this order. All results are extracted text, not independent legal advice or confirmation of current applicability."
+      }
     }
   ],
-  "next_step": "Run a distinct protective-order query before changing retrieval settings or adding generated answers."
+  "next_step": "Test bank-statement period retrieval with uncertain primary date retained. Do not change settings based on these two queries or claim aggregate accuracy."
 }
