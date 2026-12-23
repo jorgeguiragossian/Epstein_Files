@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "published_bundle_sha256": "626071af0d326f0316de577e8360f5ea5c5335d61533419b9f26448ecba66bd2",
+  "scope": "In-memory SQLite FTS5/BM25 lexical smoke test on five documents. No embedding index/provider upload/model evaluation. No tuning after scores; failed cases retained.",
+  "cohort_documents": 5,
+  "indexed_native_pages": 21,
+  "graded_cases": 19,
+  "passed": 19,
+  "ungraded_answer_case_count": 1,
+  "results": [
+    {
+      "id": "r01",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA00064578:p5:30d820ac5d1e:a841ad210e3b",
+          "document_id": "EFTA00064578",
+          "pdf_page": 5,
+          "rank": -9.622715580600769
+        },
+        {
+          "id": "EFTA00064578:p2:30d820ac5d1e:22dea0d96453",
+          "document_id": "EFTA00064578",
+          "pdf_page": 2,
+          "rank": -1.1379696365473813
+        },
+        {
+          "id": "EFTA00064578:p4:30d820ac5d1e:8441c0f5f760",
+          "document_id": "EFTA00064578",
+          "pdf_page": 4,
+          "rank": -1.0672758927196684
+        },
+        {
+          "id": "EFTA00064578:p1:30d820ac5d1e:56be1b3a0e28",
+          "document_id": "EFTA00064578",
+          "pdf_page": 1,
+          "rank": -0.6607209906316136
+        },
+        {
+          "id": "EFTA00064578:p3:30d820ac5d1e:72e9cc75c5b5",
+          "document_id": "EFTA00064578",
+          "pdf_page": 3,
+          "rank": -0.6526023599217078
+        }
+      ]
+    },
+    {
+      "id": "r02",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA00064578:p2:30d820ac5d1e:22dea0d96453",
+          "document_id": "EFTA00064578",
+          "pdf_page": 2,
+          "rank": -12.398531459711176
+        },
+        {
+          "id": "EFTA00064578:p4:30d820ac5d1e:8441c0f5f760",
+          "document_id": "EFTA00064578",
+          "pdf_page": 4,
+          "rank": -4.773317836740727
+        },
+        {
+          "id": "EFTA00064578:p5:30d820ac5d1e:a841ad210e3b",
+          "document_id": "EFTA00064578",
+          "pdf_page": 5,
+          "rank": -4.276505316259392
+        },
+        {
+          "id": "EFTA00064578:p3:30d820ac5d1e:72e9cc75c5b5",
+          "document_id": "EFTA00064578",
+          "pdf_page": 3,
+          "rank": -3.6452692813066574
+        },
+        {
+          "id": "EFTA00064578:p1:30d820ac5d1e:56be1b3a0e28",
+          "document_id": "EFTA00064578",
+          "pdf_page": 1,
+          "rank": -2.9536266383157614
+        }
+      ]
+    },
+    {
+      "id": "r03",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA00064578:p1:30d820ac5d1e:56be1b3a0e28",
+          "document_id": "EFTA00064578",
+          "pdf_page": 1,
+          "rank": -17.115202728371724
+        },
+        {
+          "id": "EFTA00064578:p2:30d820ac5d1e:22dea0d96453",
+          "document_id": "EFTA00064578",
+          "pdf_page": 2,
+          "rank": -4.341575955706256
+        },
+        {
+          "id": "EFTA00064578:p4:30d820ac5d1e:8441c0f5f760",
+          "document_id": "EFTA00064578",
+          "pdf_page": 4,
+          "rank": -1.4387220725055112
+        },
+        {
+          "id": "EFTA01280951:p1:9f58e5aa12a3:3bc88b958dbe",
+          "document_id": "EFTA01280951",
+          "pdf_page": 1,
+          "rank": -1.266619431470317
+        }
+      ]
+    },
+    {
+      "id": "r04",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA00064578:p3:30d820ac5d1e:72e9cc75c5b5",
+          "document_id": "EFTA00064578",
+          "pdf_page": 3,
+          "rank": -13.102726813499956
+        },
+        {
+          "id": "EFTA00064578:p2:30d820ac5d1e:22dea0d96453",
+          "document_id": "EFTA00064578",
+          "pdf_page": 2,
+          "rank": -3.8335458155079616
+        },
+        {
+          "id": "EFTA01263093:p1:cf19861c90ea:d5b4ffc292d0",
+          "document_id": "EFTA01263093",
+          "pdf_page": 1,
+          "rank": -1.8083246902867285
+        },
+        {
+          "id": "EFTA01280951:p1:9f58e5aa12a3:3bc88b958dbe",
+          "document_id": "EFTA01280951",
+          "pdf_page": 1,
+          "rank": -1.717277012610108
+        },
+        {
+          "id": "EFTA00064578:p5:30d820ac5d1e:a841ad210e3b",
+          "document_id": "EFTA00064578",
+          "pdf_page": 5,
+          "rank": -1.2537185989988915
+        }
+      ]
+    },
+    {
+      "id": "r05",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA00009658:p2:8e88155e518f:d953ad80a115",
+          "document_id": "EFTA00009658",
+          "pdf_page": 2,
+          "rank": -11.06090448168668
+        },
+        {
+          "id": "EFTA00009658:p1:8e88155e518f:efde037dba60",
+          "document_id": "EFTA00009658",
+          "pdf_page": 1,
+          "rank": -4.263779392509746
+        },
+        {
+          "id": "EFTA00009658:p4:8e88155e518f:f0e1e45aade7",
+          "document_id": "EFTA00009658",
+          "pdf_page": 4,
+          "rank": -2.4000266532031533
+        }
+      ]
+    },
+    {
+      "id": "r06",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA00009658:p2:8e88155e518f:d953ad80a115",
+          "document_id": "EFTA00009658",
+          "pdf_page": 2,
+          "rank": -12.891590109488419
+        },
+        {
+          "id": "EFTA01263093:p9:cf19861c90ea:2510f960eb1c",
+          "document_id": "EFTA01263093",
+          "pdf_page": 9,
+          "rank": -4.277305544247975
+        },
+        {
+          "id": "EFTA00009658:p4:8e88155e518f:f0e1e45aade7",
+          "document_id": "EFTA00009658",
+          "pdf_page": 4,
+          "rank": -2.4000266532031533
+        },
+        {
+          "id": "EFTA00009658:p1:8e88155e518f:efde037dba60",
+          "document_id": "EFTA00009658",
+          "pdf_page": 1,
+          "rank": -1.908839683658046
+        },
+        {
+          "id": "EFTA01263093:p5:cf19861c90ea:a607c43794c9",
+          "document_id": "EFTA01263093",
+          "pdf_page": 5,
+          "rank": -1.3917177026050773
+        }
+      ]
+    },
+    {
+      "id": "r07",
+      "kind": "multi_document_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA01263093:p1:cf19861c90ea:d5b4ffc292d0",
+          "document_id": "EFTA01263093",
+          "pdf_page": 1,
+          "rank": -8.781187199791177
+        },
+        {
+          "id": "EFTA01263093:p2:cf19861c90ea:be0e09b74c06",
+          "document_id": "EFTA01263093",
+          "pdf_page": 2,
+          "rank": -8.539188724432233
+        },
+        {
+          "id": "EFTA01263093:p3:cf19861c90ea:bd277ee14345",
+          "document_id": "EFTA01263093",
+          "pdf_page": 3,
+          "rank": -5.0941462960129265
+        },
+        {
+          "id": "EFTA00009658:p1:8e88155e518f:efde037dba60",
+          "document_id": "EFTA00009658",
+          "pdf_page": 1,
+          "rank": -4.144810564726027
+        },
+        {
+          "id": "EFTA00009658:p4:8e88155e518f:f0e1e45aade7",
+          "document_id": "EFTA00009658",
+          "pdf_page": 4,
+          "rank": -2.955205085939592
+        },
+        {
+          "id": "EFTA00009658:p5:8e88155e518f:b8342e330cfa",
+          "document_id": "EFTA00009658",
+          "pdf_page": 5,
+          "rank": -2.1516505444006784
+        },
+        {
+          "id": "EFTA00009658:p3:8e88155e518f:f34b0f435873",
+          "document_id": "EFTA00009658",
+          "pdf_page": 3,
+          "rank": -1.764757683613722
+        },
+        {
+          "id": "EFTA01263093:p9:cf19861c90ea:2510f960eb1c",
+          "document_id": "EFTA01263093",
+          "pdf_page": 9,
+          "rank": -1.5619531368501989
+        },
+        {
+          "id": "EFTA01263093:p6:cf19861c90ea:94180361ca66",
+          "document_id": "EFTA01263093",
+          "pdf_page": 6,
+          "rank": -1.1159082521682993
+        },
+        {
+          "id": "EFTA00009658:p2:8e88155e518f:d953ad80a115",
+          "document_id": "EFTA00009658",
+          "pdf_page": 2,
+          "rank": -0.6783112269103871
+        }
+      ]
+    },
+    {
+      "id": "r08",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA00009658:p3:8e88155e518f:f34b0f435873",
+          "document_id": "EFTA00009658",
+          "pdf_page": 3,
+          "rank": -7.803461975991224
+        },
+        {
+          "id": "EFTA00009658:p2:8e88155e518f:d953ad80a115",
+          "document_id": "EFTA00009658",
+          "pdf_page": 2,
+          "rank": -6.996961077876771
+        },
+        {
+          "id": "EFTA00009658:p4:8e88155e518f:f0e1e45aade7",
+          "document_id": "EFTA00009658",
+          "pdf_page": 4,
+          "rank": -6.1923968559227704
+        },
+        {
+          "id": "EFTA00064578:p4:30d820ac5d1e:8441c0f5f760",
+          "document_id": "EFTA00064578",
+          "pdf_page": 4,
+          "rank": -0.4967792600843524
+        },
+        {
+          "id": "EFTA00064578:p2:30d820ac5d1e:22dea0d96453",
+          "document_id": "EFTA00064578",
+          "pdf_page": 2,
+          "rank": -0.49504897354279437
+        }
+      ]
+    },
+    {
+      "id": "r09",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA00009658:p4:8e88155e518f:f0e1e45aade7",
+          "document_id": "EFTA00009658",
+          "pdf_page": 4,
+          "rank": -9.606456695666255
+        },
+        {
+          "id": "EFTA00064578:p5:30d820ac5d1e:a841ad210e3b",
+          "document_id": "EFTA00064578",
+          "pdf_page": 5,
+          "rank": -3.7924285377995317
+        },
+        {
+          "id": "EFTA00009658:p2:8e88155e518f:d953ad80a115",
+          "document_id": "EFTA00009658",
+          "pdf_page": 2,
+          "rank": -3.052056922849592
+        },
+        {
+          "id": "EFTA00009658:p1:8e88155e518f:efde037dba60",
+          "document_id": "EFTA00009658",
+          "pdf_page": 1,
+          "rank": -1.908839683658046
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA01280951:p1:9f58e5aa12a3:3bc88b958dbe",
+          "document_id": "EFTA01280951",
+          "pdf_page": 1,
+          "rank": -17.87176364997404
+        },
+        {
+          "id": "EFTA01280951:p2:9f58e5aa12a3:4353f8d8b533",
+          "document_id": "EFTA01280951",
+          "pdf_page": 2,
+          "rank": -8.551646615862422
+        },
+        {
+          "id": "EFTA01263093:p8:cf19861c90ea:fb4a716a817c",
+          "document_id": "EFTA01263093",
+          "pdf_page": 8,
+          "rank": -3.0051541488646474
+        },
+        {
+          "id": "EFTA01263093:p3:cf19861c90ea:bd277ee14345",
+          "document_id": "EFTA01263093",
+          "pdf_page": 3,
+          "rank": -2.416740815857065
+        },
+        {
+          "id": "EFTA01263093:p4:cf19861c90ea:052a9e58d80d",
+          "document_id": "EFTA01263093",
+          "pdf_page": 4,
+          "rank": -2.35391133894583
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA01280951:p1:9f58e5aa12a3:3bc88b958dbe",
+          "document_id": "EFTA01280951",
+          "pdf_page": 1,
+          "rank": -19.392069643770693
+        },
+        {
+          "id": "EFTA00064578:p2:30d820ac5d1e:22dea0d96453",
+          "document_id": "EFTA00064578",
+          "pdf_page": 2,
+          "rank": -2.153997491798309
+        },
+        {
+          "id": "EFTA00064578:p1:30d820ac5d1e:56be1b3a0e28",
+          "document_id": "EFTA00064578",
+          "pdf_page": 1,
+          "rank": -2.0587207692286396
+        },
+        {
+          "id": "EFTA00064578:p3:30d820ac5d1e:72e9cc75c5b5",
+          "document_id": "EFTA00064578",
+          "pdf_page": 3,
+          "rank": -1.6482293521537295
+        },
+        {
+          "id": "EFTA01263093:p8:cf19861c90ea:fb4a716a817c",
+          "document_id": "EFTA01263093",
+          "pdf_page": 8,
+          "rank": -1.5025770744323237
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA01280951:p2:9f58e5aa12a3:4353f8d8b533",
+          "document_id": "EFTA01280951",
+          "pdf_page": 2,
+          "rank": -8.63493143678307
+        },
+        {
+          "id": "EFTA01280951:p1:9f58e5aa12a3:3bc88b958dbe",
+          "document_id": "EFTA01280951",
+          "pdf_page": 1,
+          "rank": -5.469051707647775
+        }
+      ]
+    },
+    {
+      "id": "r13",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA01263093:p1:cf19861c90ea:d5b4ffc292d0",
+          "document_id": "EFTA01263093",
+          "pdf_page": 1,
+          "rank": -11.289628818391474
+        },
+        {
+          "id": "EFTA01263093:p2:cf19861c90ea:be0e09b74c06",
+          "document_id": "EFTA01263093",
+          "pdf_page": 2,
+          "rank": -7.2040625535558345
+        },
+        {
+          "id": "EFTA01263093:p3:cf19861c90ea:bd277ee14345",
+          "document_id": "EFTA01263093",
+          "pdf_page": 3,
+          "rank": -3.2123735763215233
+        },
+        {
+          "id": "EFTA01280951:p1:9f58e5aa12a3:3bc88b958dbe",
+          "document_id": "EFTA01280951",
+          "pdf_page": 1,
+          "rank": -2.551011951718296
+        },
+        {
+          "id": "EFTA01263093:p5:cf19861c90ea:a607c43794c9",
+          "document_id": "EFTA01263093",
+          "pdf_page": 5,
+          "rank": -1.3917177026050773
+        }
+      ]
+    },
+    {
+      "id": "r14",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA01263093:p1:cf19861c90ea:d5b4ffc292d0",
+          "document_id": "EFTA01263093",
+          "pdf_page": 1,
+          "rank": -9.014418323485938
+        },
+        {
+          "id": "EFTA01263093:p2:cf19861c90ea:be0e09b74c06",
+          "document_id": "EFTA01263093",
+          "pdf_page": 2,
+          "rank": -8.372124244574852
+        },
+        {
+          "id": "EFTA01263093:p3:cf19861c90ea:bd277ee14345",
+          "document_id": "EFTA01263093",
+          "pdf_page": 3,
+          "rank": -1.4381387020137735
+        },
+        {
+          "id": "EFTA01263093:p9:cf19861c90ea:2510f960eb1c",
+          "document_id": "EFTA01263093",
+          "pdf_page": 9,
+          "rank": -0.9994646341355495
+        }
+      ]
+    },
+    {
+      "id": "r15",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA01263093:p1:cf19861c90ea:d5b4ffc292d0",
+          "document_id": "EFTA01263093",
+          "pdf_page": 1,
+          "rank": -8.121282993586048
+        },
+        {
+          "id": "EFTA01263093:p3:cf19861c90ea:bd277ee14345",
+          "document_id": "EFTA01263093",
+          "pdf_page": 3,
+          "rank": -7.492670941014451
+        },
+        {
+          "id": "EFTA01263093:p2:cf19861c90ea:be0e09b74c06",
+          "document_id": "EFTA01263093",
+          "pdf_page": 2,
+          "rank": -3.7987595501726856
+        },
+        {
+          "id": "EFTA01263093:p9:cf19861c90ea:2510f960eb1c",
+          "document_id": "EFTA01263093",
+          "pdf_page": 9,
+          "rank": -3.4150122290960865
+        },
+        {
+          "id": "EFTA01263093:p6:cf19861c90ea:94180361ca66",
+          "document_id": "EFTA01263093",
+          "pdf_page": 6,
+          "rank": -2.6660551989462036
+        }
+      ]
+    },
+    {
+      "id": "r16",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA01263093:p9:cf19861c90ea:2510f960eb1c",
+          "document_id": "EFTA01263093",
+          "pdf_page": 9,
+          "rank": -15.979615567962988
+        }
+      ]
+    },
+    {
+      "id": "r17",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA01280951:p1:9f58e5aa12a3:3bc88b958dbe",
+          "document_id": "EFTA01280951",
+          "pdf_page": 1,
+          "rank": -9.618298722120626
+        },
+        {
+          "id": "EFTA01280951:p2:9f58e5aa12a3:4353f8d8b533",
+          "document_id": "EFTA01280951",
+          "pdf_page": 2,
+          "rank": -8.551646615862422
+        }
+      ]
+    },
+    {
+      "id": "r18",
+      "kind": "positive_retrieval",
+      "passed": true,
+      "hits": [
+        {
+          "id": "EFTA01263093:p1:cf19861c90ea:d5b4ffc292d0",
+          "document_id": "EFTA01263093",
+          "pdf_page": 1,
+          "rank": -8.324510413606514
+        },
+        {
+          "id": "EFTA01263093:p2:cf19861c90ea:be0e09b74c06",
+          "document_id": "EFTA01263093",
+          "pdf_page": 2,
+          "rank": -7.2040625535558345
+        },
+        {
+          "id": "EFTA01263093:p3:cf19861c90ea:bd277ee14345",
+          "document_id": "EFTA01263093",
+          "pdf_page": 3,
+          "rank": -1.4381387020137735
+        }
+      ]
+    },
+    {
+      "id": "r19",
+      "kind": "metadata_only",
+      "passed": true,
+      "hits": []
+    },
+    {
+      "id": "r20",
+      "kind": "unsupported_answer",
+      "passed": null,
+      "hits": [
+        {
+          "id": "EFTA01280951:p1:9f58e5aa12a3:3bc88b958dbe",
+          "document_id": "EFTA01280951",
+          "pdf_page": 1,
+          "rank": -3.544606349095541
+        },
+        {
+          "id": "EFTA00064578:p4:30d820ac5d1e:8441c0f5f760",
+          "document_id": "EFTA00064578",
+          "pdf_page": 4,
+          "rank": -3.339673282658882
+        },
+        {
+          "id": "EFTA00064578:p5:30d820ac5d1e:a841ad210e3b",
+          "document_id": "EFTA00064578",
+          "pdf_page": 5,
+          "rank": -2.837568586195701
+        },
+        {
+          "id": "EFTA01263093:p8:cf19861c90ea:fb4a716a817c",
+          "document_id": "EFTA01263093",
+          "pdf_page": 8,
+          "rank": -2.750049752873665
+        },
+        {
+          "id": "EFTA01263093:p7:cf19861c90ea:84199b6a1b71",
+          "document_id": "EFTA01263093",
+          "pdf_page": 7,
+          "rank": -2.6997223761194853
+        }
+      ]
+    }
+  ]
+}

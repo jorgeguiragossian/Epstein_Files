@@ -1,0 +1,54 @@
+{
+  "cohort": {
+    "schema_version": 1,
+    "scope": "cohort",
+    "published_bundle_sha256": "626071af0d326f0316de577e8360f5ea5c5335d61533419b9f26448ecba66bd2",
+    "document_count": 5,
+    "cataloged_pdf_pages": 24,
+    "exported_native_pages": 21,
+    "screened_out_pages": 3,
+    "documents_without_exported_text": 1,
+    "policy": "At least20alphabetic tokens after EFTA-footer removal. Screening only,not OCR-quality validation. No native text repair. Editorial annotations stored separately in catalog. All selected metadata retained regardless of date uncertainty.",
+    "publication": "Local offline artifacts only; no provider upload, hosted index or paid API request.",
+    "files": {
+      "documents.json": {
+        "bytes": 10917,
+        "sha256": "2f1fd668cad779a629445b3e7f2253501b7fee3a4d673c361f95772e583af96b"
+      },
+      "page-coverage.jsonl": {
+        "bytes": 13627,
+        "sha256": "ec814a5f9db99e19f6eb6f688c90aa8bde1e38d894df46c23803f9c5cf6a5ae9"
+      },
+      "native-pages.jsonl": {
+        "bytes": 51200,
+        "sha256": "e9ca5245d6c34e5f4f69165c8f432ff644d1061f9a60bdc96871a17670a40b96"
+      }
+    }
+  },
+  "pilot": {
+    "schema_version": 1,
+    "scope": "pilot",
+    "published_bundle_sha256": "626071af0d326f0316de577e8360f5ea5c5335d61533419b9f26448ecba66bd2",
+    "document_count": 265,
+    "cataloged_pdf_pages": 3434,
+    "exported_native_pages": 2817,
+    "screened_out_pages": 617,
+    "documents_without_exported_text": 61,
+    "policy": "At least20alphabetic tokens after EFTA-footer removal. Screening only,not OCR-quality validation. No native text repair. Editorial annotations stored separately in catalog. All selected metadata retained regardless of date uncertainty.",
+    "publication": "Local offline artifacts only; no provider upload, hosted index or paid API request.",
+    "files": {
+      "documents.json": {
+        "bytes": 616611,
+        "sha256": "bf148d716975923d7f0f53de3afb3ba659416da3408487a8ab8e70e2b81db9ff"
+      },
+      "page-coverage.jsonl": {
+        "bytes": 1957399,
+        "sha256": "31ca84cafb44ed7e16fbc79fdd044a67fc29980fad7163f2875858a7c89337a3"
+      },
+      "native-pages.jsonl": {
+        "bytes": 6115813,
+        "sha256": "c7580f8c2418ada00a20106e78bb04df0dd103dc99fb7bad03525843be3b2e0c"
+      }
+    }
+  }
+}

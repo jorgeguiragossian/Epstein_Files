@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "scope": "Predeclared five-document offline lexical smoke cases,not a semantic-retrieval benchmark or model evaluation.",
+  "cases": [
+    {
+      "id": "r01",
+      "query": "camera delivery tracking best guess",
+      "expected_pages": [
+        {
+          "document_id": "EFTA00064578",
+          "pdf_page": 5
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r02",
+      "query": "camera scheduled March 17 communication technician",
+      "expected_pages": [
+        {
+          "document_id": "EFTA00064578",
+          "pdf_page": 2
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r03",
+      "query": "General Foreman Acting Facility Manager",
+      "expected_pages": [
+        {
+          "document_id": "EFTA00064578",
+          "pdf_page": 1
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r04",
+      "query": "12 hour days hydronic heating repairs",
+      "expected_pages": [
+        {
+          "document_id": "EFTA00064578",
+          "pdf_page": 3
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r05",
+      "query": "Discovery encrypt password protect",
+      "expected_pages": [
+        {
+          "document_id": "EFTA00009658",
+          "pdf_page": 2
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r06",
+      "query": "posting Internet social media Discovery",
+      "expected_pages": [
+        {
+          "document_id": "EFTA00009658",
+          "pdf_page": 2
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r07",
+      "query": "court protective order search seizure warrant",
+      "expected_pages": [],
+      "filters": {},
+      "k": 10,
+      "kind": "multi_document_retrieval",
+      "expected_documents": [
+        "EFTA00009658",
+        "EFTA01263093"
+      ]
+    },
+    {
+      "id": "r08",
+      "query": "Confidential Information witnesses Designated Persons",
+      "expected_pages": [
+        {
+          "document_id": "EFTA00009658",
+          "pdf_page": 3
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r09",
+      "query": "securely destroy delete Discovery",
+      "expected_pages": [
+        {
+          "document_id": "EFTA00009658",
+          "pdf_page": 4
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r10",
+      "query": "FIFTH THIRD BANK Statement Period SCIO VERUM",
+      "expected_pages": [
+        {
+          "document_id": "EFTA01280951",
+          "pdf_page": 1
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r11",
+      "query": "Analysis Period monthly service charge waived",
+      "expected_pages": [
+        {
+          "document_id": "EFTA01280951",
+          "pdf_page": 1
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r12",
+      "query": "Daily Balance Summary",
+      "expected_pages": [
+        {
+          "document_id": "EFTA01280951",
+          "pdf_page": 2
+        }
+      ],
+      "filters": {
+        "document_id": "EFTA01280951"
+      },
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r13",
+      "query": "warrant Date time issued 6/26/2020",
+      "expected_pages": [
+        {
+          "document_id": "EFTA01263093",
+          "pdf_page": 1
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r14",
+      "query": "Return inventory execution warrant",
+      "expected_pages": [
+        {
+          "document_id": "EFTA01263093",
+          "pdf_page": 2
+        }
+      ],
+      "filters": {
+        "document_id": "EFTA01263093"
+      },
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r15",
+      "query": "Attachment A Devices Subject Search Seizure",
+      "expected_pages": [
+        {
+          "document_id": "EFTA01263093",
+          "pdf_page": 3
+        }
+      ],
+      "filters": {
+        "document_id": "EFTA01263093"
+      },
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r16",
+      "query": "itineraries tickets receipts flight manifests",
+      "expected_pages": [
+        {
+          "document_id": "EFTA01263093",
+          "pdf_page": 9
+        }
+      ],
+      "filters": {},
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r17",
+      "query": "FIFTH THIRD BANK Statement Period",
+      "expected_pages": [
+        {
+          "document_id": "EFTA01280951",
+          "pdf_page": 1
+        }
+      ],
+      "filters": {
+        "date_status": "uncertain"
+      },
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r18",
+      "query": "warrant Date time issued",
+      "expected_pages": [
+        {
+          "document_id": "EFTA01263093",
+          "pdf_page": 1
+        }
+      ],
+      "filters": {
+        "date_from": "2020-06-26",
+        "date_to": "2020-06-26"
+      },
+      "k": 5,
+      "kind": "positive_retrieval"
+    },
+    {
+      "id": "r19",
+      "query": "room screens photograph",
+      "expected_pages": [],
+      "filters": {
+        "document_id": "EFTA00000017"
+      },
+      "k": 5,
+      "kind": "metadata_only",
+      "expected_catalog_document": "EFTA00000017"
+    },
+    {
+      "id": "r20",
+      "query": "What are the exact camera serial number and total purchase price?",
+      "expected_pages": [],
+      "filters": {},
+      "k": 5,
+      "kind": "unsupported_answer",
+      "expected_behavior": "Retrieval may return camera-related candidates. A later answerer must still decline missing serial number/price; candidate presence is not evidence of those details."
+    }
+  ]
+}
