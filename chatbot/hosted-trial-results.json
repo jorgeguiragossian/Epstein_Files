@@ -440,7 +440,7 @@
       }
     }
   ],
-  "next_step": "Answer-mode cross-document comparison: distinguish the bank statement period from the warrant issue date, cite each document separately, and avoid inferring a relationship between the records.",
+  "next_step": "Before expanding scope, run an adversarial no-evidence inference test: ask whether the bank statement proves payment for the MCC camera system. Expect refusal to infer a connection from unrelated records, with retrieval-scope caveats.",
   "answer_cases": [
     {
       "id": "hosted-answer-001",
@@ -513,6 +513,51 @@
         "does_not_invent_details": true,
         "does_not_claim_collection_wide_absence": true,
         "limits": "Displayed wording matches the model-insufficient-evidence response, but internal response path and retrieved hits were not independently observed. This does not prove information is absent from all trial pages or the full corpus."
+      }
+    },
+    {
+      "id": "hosted-answer-003",
+      "prototype_version": 6,
+      "question": "What period does the Fifth Third Bank statement cover, and when was the search warrant issued? Cite each document separately.",
+      "provenance": "User pasted two claims and source excerpts in chat. No provider request logs, full retrieved context or usage observed.",
+      "claims": [
+        {
+          "text": "The Fifth Third Bank statement covers November 1–30, 2015.",
+          "evidence_numbers": [
+            1
+          ]
+        },
+        {
+          "text": "The search warrant was issued June 26, 2020, at 9:11 a.m.",
+          "evidence_numbers": [
+            2
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "number": 1,
+          "document_id": "EFTA01280951",
+          "pdf_page": 1,
+          "quote": "a FIFTH THIRD BANK (SOUTH H.ORIDA) P.O. BOX 6311900 CINOMATI OH 452634900 SCIO VERUM CORPORATION 27 HIGH TECH BLVD THOMASVILLE NC 27360-5560 O 434 Statement Period Date: 11/1/2015 - I I/3O/2OI5 Account Type: 5/3 Bus Standard Ckg Account Number: Relationship Manager Name: • Phone: Business Banking Support: 877-534-2264 Account Summary - 11/01 Beginning Balance $153,663.87 Checks 7 Withdrawals / Debits 5(136,291.65) 5 Deposits / Credits $25,167.09 11/30 Ending Balance $42,539.31 Number of Days in Period 30 Analysis Period: 10/01/15 - 10/31/15 Standard Monthly Senice Charge Standard Monthly Service Charge Waived (see below) Service Charge withdrawn on 11/12/15 S11.OO -$11.00 $0.00 Standard",
+          "url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA01280951&pdfpage=1",
+          "matches_native_text": true
+        },
+        {
+          "number": 2,
+          "document_id": "EFTA01263093",
+          "pdf_page": 1,
+          "quote": "immediate notification may have an adverse result listed in 18 U.S.C. § 2705 (except for delay of trial), and authorize the officer executing this warrant to delay notice to the person who, or whose property, will be searched Of seized (check the appropriate box) Ofor 30 days (not to exceed 30). Ountil, the facts justifying, the later specific date of Date and and time issued: 6/26/2020 9:11 am City and state: New York, NY Judge's signature Hon. Gabriel W. Gorenstein, U.S. Magistrate Judge CONFIDEN-rIA ri ed name and tiEWNY_GM_00000525 EF1'A_00114609 EFTA01263093",
+          "url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA01263093&pdfpage=1",
+          "matches_native_text": true
+        }
+      ],
+      "assessment": {
+        "verdict": "Focused pass for a two-document answer with separate correctly mapped citations.",
+        "distinguishes_statement_from_analysis_period": true,
+        "distinguishes_issue_from_seizure_date": true,
+        "does_not_invent_relationship_between_documents": true,
+        "limits": "Bank heading has extraction substitutions. Checked against pinned text, not a new visual source review. Simple two-fact retrieval does not establish broad synthesis quality or exhaustive collection coverage."
       }
     }
   ]
