@@ -1,6 +1,6 @@
 # Ask this document: private prototype
 
-User reports code deployed; public page and health verified. Diagnostic version2 now reports all configuration flags true. An unauthenticated question returns401 as expected; the first authenticated model request remains pending. Not model-evaluated. The existing GitHub Pages viewer is unchanged. The user created an OpenAI project with a small enforced budget, created an expiring API key, deployed the placeholder Worker below, and reports saving `OPENAI_API_KEY` as its Cloudflare secret. The user also reports saving CHAT_TEST_TOKEN. Secret contents and validity have not been inspected.
+User reports code deployed; public page and health verified. Diagnostic version2 now reports all configuration flags true. An unauthenticated question returns401 as expected; the user has now supplied the first live answer. One user-reported live answer has passed a pinned-source quote/uncertainty check; broader live evaluation remains pending. The existing GitHub Pages viewer is unchanged. The user created an OpenAI project with a small enforced budget, created an expiring API key, deployed the placeholder Worker below, and reports saving `OPENAI_API_KEY` as its Cloudflare secret. The user also reports saving CHAT_TEST_TOKEN. Secret contents and validity have not been inspected.
 
 Worker: https://epstein-files-chat.jorgeguiragossian.workers.dev/
 
@@ -40,7 +40,7 @@ The test password protects a private prototype, not a public release. It is ente
 5. Enter only the separate prototype test password in the chat page. Ask one evaluation question and check its source-page evidence. Never enter the OpenAI API key into this page.
 6. Record live test results and actual usage before running the remaining evaluation cases. Do not claim all 20 passed unless they were individually assessed.
 
-Prototype deployment is now observed. Next user step: open the Worker-hosted chat, enter only the separate test password, submit one delivery-uncertainty question and inspect its page5citation. Authenticated requests and live model evaluation have **not** occurred yet. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
+Prototype deployment is now observed. Next user step: open the Worker-hosted chat, enter only the separate test password, submit one delivery-uncertainty question and inspect its page5citation. The user performed one authenticated live question. Its answer is recorded in live-evaluation-results.json and passes the source-grounding/uncertainty check for that question. Broader live evaluation remains pending. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
 
 ## Evidence rules and limits
 

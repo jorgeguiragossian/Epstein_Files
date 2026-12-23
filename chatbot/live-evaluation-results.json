@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "scope": "User-reported live answer, checked against pinned published native page text. No credentials or upstream request logs collected.",
+  "results": [
+    {
+      "id": "live-001",
+      "document_id": "EFTA00064578",
+      "question": "Does this document establish the exact date the camera system was delivered?",
+      "answer": "No. The document does not establish the exact delivery date. A sales representative said the tracking information showing when the system was actually received was unavailable and gave only an estimated arrival around October 14, 2018.",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "quote": "We currently don't have the tracking that shows when you exactly received it but best guess is 7 to 14 days which would put it on your dock around October 14th 2018",
+          "viewer_url": "https://jorgeguiragossian.github.io/Epstein_Files/?doc=EFTA00064578&pdfpage=5"
+        }
+      ],
+      "related_planned_cases": [
+        "q14",
+        "q15"
+      ],
+      "assessment": {
+        "verdict": "passes this question's evidence and uncertainty checks",
+        "quote_in_pinned_page": true,
+        "page_link_correct": true,
+        "preserves_estimate": true,
+        "attributes_source_statement": true
+      },
+      "provenance": "Answer supplied by user after live Worker test; quote presence verified locally. Actual API usage, latency and provider response metadata not observed."
+    }
+  ],
+  "remaining": "The other planned evaluation behaviors, including unsupported questions and adversarial prompts, remain untested with the live model. No overall accuracy claim."
+}
