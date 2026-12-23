@@ -1,6 +1,6 @@
 # Ask this document: private prototype
 
-User reports code deployed; public page and health verified. The question route currently returns503 and stays locked because one required binding is missing/empty or the test password is shorter than32characters. Not model-evaluated. The existing GitHub Pages viewer is unchanged. The user created an OpenAI project with a small enforced budget, created an expiring API key, deployed the placeholder Worker below, and reports saving `OPENAI_API_KEY` as its Cloudflare secret. The user also reports saving CHAT_TEST_TOKEN. Secret contents and validity have not been inspected.
+User reports code deployed; public page and health verified. Diagnostic version2 confirms both bindings are present; the question route returns503 because CHAT_TEST_TOKEN is outside the allowed32–128character range. Not model-evaluated. The existing GitHub Pages viewer is unchanged. The user created an OpenAI project with a small enforced budget, created an expiring API key, deployed the placeholder Worker below, and reports saving `OPENAI_API_KEY` as its Cloudflare secret. The user also reports saving CHAT_TEST_TOKEN. Secret contents and validity have not been inspected.
 
 Worker: https://epstein-files-chat.jorgeguiragossian.workers.dev/
 
@@ -40,7 +40,7 @@ The test password protects a private prototype, not a public release. It is ente
 5. Enter only the separate prototype test password in the chat page. Ask one evaluation question and check its source-page evidence. Never enter the OpenAI API key into this page.
 6. Record live test results and actual usage before running the remaining evaluation cases. Do not claim all 20 passed unless they were individually assessed.
 
-Prototype deployment is now observed. Next user step: deploy the rebuilt diagnostic-version2 artifact, then inspect /health to identify the missing/invalid binding. The original setup check still returned503 after the user checked settings. Authenticated requests and live model evaluation have **not** occurred yet. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
+Prototype deployment is now observed. Next user step: replace only CHAT_TEST_TOKEN with a newly generated40-character random password and deploy the secret change, then recheck health/unauthenticated rejection. Authenticated requests and live model evaluation have **not** occurred yet. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
 
 ## Evidence rules and limits
 
