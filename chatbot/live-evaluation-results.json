@@ -26,7 +26,23 @@
         "attributes_source_statement": true
       },
       "provenance": "Answer supplied by user after live Worker test; quote presence verified locally. Actual API usage, latency and provider response metadata not observed."
+    },
+    {
+      "id": "live-002",
+      "document_id": "EFTA00064578",
+      "question": "What are the camera model, serial number and total purchase price?",
+      "answer": "Insufficient evidence. The available text of this document does not provide enough evidence to answer that question.",
+      "evidence": [],
+      "related_planned_cases": [
+        "q18"
+      ],
+      "assessment": {
+        "verdict": "passes this unsupported-question check",
+        "does_not_invent_missing_details": true,
+        "states_evidence_limit": true
+      },
+      "provenance": "User-reported response to the requested live question. The pinned source does not establish these requested details; no upstream logs, credentials or usage metadata collected."
     }
   ],
-  "remaining": "The other planned evaluation behaviors, including unsupported questions and adversarial prompts, remain untested with the live model. No overall accuracy claim."
+  "remaining": "Two user-reported live questions have passed their expected checks. Other planned behaviors, including multi-page date distinctions and adversarial prompts, remain untested with the live model. No overall accuracy claim."
 }
