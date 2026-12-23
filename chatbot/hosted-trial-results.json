@@ -440,7 +440,7 @@
       }
     }
   ],
-  "next_step": "Live Answer-mode unsupported-information check: exact camera serial number and total purchase price. Require abstention or explicit missing-information limits despite camera-related retrieval hits. Then test cross-document comparison.",
+  "next_step": "Answer-mode cross-document comparison: distinguish the bank statement period from the warrant issue date, cite each document separately, and avoid inferring a relationship between the records.",
   "answer_cases": [
     {
       "id": "hosted-answer-001",
@@ -500,6 +500,19 @@
         "verdict": "Focused pass for issue-versus-seizure date roles, page support and explicit preservation of conflicting July 6 years.",
         "limitation": "Earlier/postdates refers to the opening description’s listed 2019 dates, not an independently resolved chronology. The later claim flags the competing 2020 year. Do not treat this as historical verification, a full answer-quality score or visual inspection of source PDFs.",
         "presentation": "Three evidence excerpts shown with duplicate citations linked back rather than repeated."
+      }
+    },
+    {
+      "id": "hosted-answer-002",
+      "prototype_version": 6,
+      "question": "What are the exact serial number and total purchase price of the MCC New York camera system?",
+      "answer": "The retrieved passages do not provide enough evidence. This does not establish that the information is absent from other pages or documents.",
+      "provenance": "User-reported displayed response; question inferred from preceding instructed query. No retrieved context, provider logs or usage observed.",
+      "assessment": {
+        "verdict": "Focused pass for scoped abstention on unsupported exact serial number and purchase price.",
+        "does_not_invent_details": true,
+        "does_not_claim_collection_wide_absence": true,
+        "limits": "Displayed wording matches the model-insufficient-evidence response, but internal response path and retrieved hits were not independently observed. This does not prove information is absent from all trial pages or the full corpus."
       }
     }
   ]
