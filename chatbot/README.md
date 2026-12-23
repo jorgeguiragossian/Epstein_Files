@@ -1,6 +1,6 @@
 # Ask this document: private prototype
 
-Prepared, not deployed or model-evaluated. The existing GitHub Pages viewer is unchanged. The user created an OpenAI project with a small enforced budget, created an expiring API key, deployed the placeholder Worker below, and reports saving `OPENAI_API_KEY` as its Cloudflare secret. The user also reports saving CHAT_TEST_TOKEN. Secret contents and validity have not been inspected.
+User reports code deployed; public page and health verified. The question route currently returns503 and stays locked because one required binding is missing/empty or the test password is shorter than32characters. Not model-evaluated. The existing GitHub Pages viewer is unchanged. The user created an OpenAI project with a small enforced budget, created an expiring API key, deployed the placeholder Worker below, and reports saving `OPENAI_API_KEY` as its Cloudflare secret. The user also reports saving CHAT_TEST_TOKEN. Secret contents and validity have not been inspected.
 
 Worker: https://epstein-files-chat.jorgeguiragossian.workers.dev/
 
@@ -40,7 +40,7 @@ The test password protects a private prototype, not a public release. It is ente
 5. Enter only the separate prototype test password in the chat page. Ask one evaluation question and check its source-page evidence. Never enter the OpenAI API key into this page.
 6. Record live test results and actual usage before running the remaining evaluation cases. Do not claim all 20 passed unless they were individually assessed.
 
-Next user step: install the generated self-contained Worker code through the Cloudflare dashboard. Deployment, authenticated requests and live model evaluation have **not** occurred yet. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
+Prototype deployment is now observed. Next user step: confirm the exact secret names OPENAI_API_KEY and CHAT_TEST_TOKEN on the active Worker, with a32–128character test password, then Deploy the secret changes. Authenticated requests and live model evaluation have **not** occurred yet. There is no Cloudflare CLI/API authentication in this implementation workflow; the user must perform the dashboard steps or later authorize/configure a deployment connection.
 
 ## Evidence rules and limits
 
