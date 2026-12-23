@@ -440,5 +440,67 @@
       }
     }
   ],
-  "next_step": "Four positive hosted searches now cover all four text-bearing trial PDFs. Next build a protected retrieved-evidence answer path, then evaluate grounded answers, unsupported questions, conflicting dates and cross-document claims. Image-only fifth PDF remains metadata-only; no full-pilot readiness claim."
+  "next_step": "Live Answer-mode unsupported-information check: exact camera serial number and total purchase price. Require abstention or explicit missing-information limits despite camera-related retrieval hits. Then test cross-document comparison.",
+  "answer_cases": [
+    {
+      "id": "hosted-answer-001",
+      "prototype_version": 6,
+      "question": "When was the search warrant issued, and how does that differ from the dates when the devices were seized?",
+      "provenance": "User pasted generated answer and three quoted excerpts in chat. No authenticated request logs, full retrieved context, model usage or provider response metadata observed.",
+      "claims": [
+        {
+          "text": "The warrant was issued on June 26, 2020, at 9:11 a.m. in New York, according to the warrant form.",
+          "evidence": [
+            {
+              "number": 1,
+              "document_id": "EFTA01263093",
+              "pdf_page": 1
+            }
+          ]
+        },
+        {
+          "text": "The warrant’s description lists devices seized earlier: two devices from Epstein on July 6, 2019; 33 devices from 9 East 71st Street on July 11, 2019; and 27 devices from Little Saint James on or about August 12, 2019. The warrant issue date therefore postdates those listed seizure dates.",
+          "evidence": [
+            {
+              "number": 2,
+              "document_id": "EFTA01263093",
+              "pdf_page": 1
+            },
+            {
+              "number": 1,
+              "document_id": "EFTA01263093",
+              "pdf_page": 1
+            }
+          ]
+        },
+        {
+          "text": "There is a discrepancy in the warrant materials: Attachment A says the two devices were seized during Epstein’s arrest on or about July 6, 2020, while the warrant’s opening description says July 6, 2019. The excerpts do not resolve that conflict.",
+          "evidence": [
+            {
+              "number": 3,
+              "document_id": "EFTA01263093",
+              "pdf_page": 3
+            },
+            {
+              "number": 2,
+              "document_id": "EFTA01263093",
+              "pdf_page": 1
+            }
+          ]
+        }
+      ],
+      "source_checks": {
+        "issue_datetime": true,
+        "opening_arrest_year": true,
+        "attachment_arrest_year": true,
+        "residence_seizure": true,
+        "island_seizure": true
+      },
+      "assessment": {
+        "verdict": "Focused pass for issue-versus-seizure date roles, page support and explicit preservation of conflicting July 6 years.",
+        "limitation": "Earlier/postdates refers to the opening description’s listed 2019 dates, not an independently resolved chronology. The later claim flags the competing 2020 year. Do not treat this as historical verification, a full answer-quality score or visual inspection of source PDFs.",
+        "presentation": "Three evidence excerpts shown with duplicate citations linked back rather than repeated."
+      }
+    }
+  ]
 }
