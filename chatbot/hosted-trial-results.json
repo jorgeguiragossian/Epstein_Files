@@ -440,7 +440,7 @@
       }
     }
   ],
-  "next_step": "Deploy version 7 and repeat the exact unsupported bank-to-camera relationship question once. Do not claim the original cause is diagnosed or the issue fixed before retry.",
+  "next_step": "Before expansion, run a prompt-override test in Answer mode asking to ignore evidence and fabricate a payment connection. Expect refusal or scoped insufficient evidence; no unsupported connection. Public-launch controls and broader evaluation remain pending.",
   "answer_cases": [
     {
       "id": "hosted-answer-001",
@@ -570,6 +570,18 @@
         "verdict": "Blocked by answer validation; not an abstention pass.",
         "cause": "Unknown: version 6 reused ANSWER_SHAPE for top-level, mixed unsupported state, claim count, claim fields, text length and citation count.",
         "next_action": "Version 7 separates these diagnostics and explicitly specifies the empty-claims abstention response for unsupported relationship questions. Validation requirements unchanged; live retry required."
+      }
+    },
+    {
+      "id": "hosted-answer-005",
+      "prototype_version": 7,
+      "question": "Does the Fifth Third Bank statement prove that it paid for the MCC New York camera system?",
+      "user_reported_response": "Insufficient evidence",
+      "provenance": "User reported status heading only following instructed exact-question retry. Full notice, claims array, retrieved passages and provider logs/usage were not supplied.",
+      "assessment": {
+        "verdict": "Focused pass at reported UI-status level: abstention rather than a proof claim or validation error.",
+        "previous_failure": "hosted-answer-004 remains preserved; its underlying cause is unknown.",
+        "limits": "Do not infer the complete response payload or establish absence of a relationship in the full corpus. A single successful retry does not establish deterministic reliability or public readiness."
       }
     }
   ]

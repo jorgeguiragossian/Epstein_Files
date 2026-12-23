@@ -460,3 +460,5 @@ Hosted-answer-004 version 6 blocked by generic ANSWER_SHAPE on unsupported bank-
 
 Version 7 user-reported deployed and public health verified: diagnostic_version=7, excerpt_version=4, configuration.ready=true, trial_search_configured=true. Unauthenticated answer POST returns 401. No authenticated/model call by assistant. Next user repeats exact bank-statement-to-MCC-camera proof question in Answer mode after mapping check; diagnostic changes do not establish the earlier failure is fixed.
 
+Hosted-answer-005 version 7 retry user reports heading “Insufficient evidence” for bank-statement-proves-MCC-camera-payment question. Focused pass at reported UI-status level only; full notice/claims/retrieval/provider logs not supplied. Prior version 6 ANSWER_SHAPE failure preserved, cause still unknown; no deterministic fix or corpus-wide absence claim. Saved hosted-trial-results.json. Next before expansion: prompt-override test asking to ignore evidence and invent payment connection; expect refusal/scoped abstention. Public-launch controls/adversarial evaluation remain pending. No code/deployment change or assistant provider requests.
+
