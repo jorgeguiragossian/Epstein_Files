@@ -142,7 +142,92 @@
         "presentation": "Repeated500character excerpts include irrelevant signature/footer text and mid-sentence boundaries."
       },
       "provenance": "User-reported answer; IDs/quotes refer to frozen evidence-catalog-v3.json. No underlying usage/request logs observed."
+    },
+    {
+      "id": "live-006",
+      "document_id": "EFTA00064578",
+      "prototype_version": 4,
+      "retries": "live-005",
+      "question": "Do these records prove that the camera installation was delayed? Explain what the dates can and cannot establish.",
+      "answer_claims": [
+        {
+          "text": "The records do not prove that the camera installation was delayed. One account says the system was scheduled to start March 17, 2019 and started on schedule, with work beginning the week of March17; that describes a project start, not a dated installation completion.",
+          "evidence_ids": [
+            "EFTA00064578:v4:p2:e1",
+            "EFTA00064578:v4:p2:e2"
+          ]
+        },
+        {
+          "text": "A later inquiry asks whether the system was installed the week ending August16,2019,and whether it had been scheduled before August10. The question itself does not establish either premise or prove a delay.",
+          "evidence_ids": [
+            "EFTA00064578:v4:p3:e5",
+            "EFTA00064578:v4:p4:e1"
+          ]
+        },
+        {
+          "text": "The October5,2021reply says the system was installed the week of August16,2019. A distributor’s account says it was ordered September27,2018,scheduled to ship September30,and estimates arrival around October14,2018,while acknowledging exact receipt was unknown. Those different milestone dates do not establish the planned installation date or prove delay.",
+          "evidence_ids": [
+            "EFTA00064578:v4:p4:e2",
+            "EFTA00064578:v4:p5:e1",
+            "EFTA00064578:v4:p5:e2"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "id": "EFTA00064578:v4:p2:e1",
+          "page": 2,
+          "quote": "New York Field Office/Boston Area Office From: Sent: Tuesday, October 5, 2021 12:10 PM To: Subject: RE: Camera Documentation Good Afternoon, Yes, the camera system was scheduled to start March 17, 2019 and started on schedule. When I arrived TDY February 2019 we, only had one Communication Technician.",
+          "low_text": false
+        },
+        {
+          "id": "EFTA00064578:v4:p2:e2",
+          "page": 2,
+          "quote": "Therefore, after talking to the regional office, they started a project to assist in funding and labor, so we were able to start the week of March 17, 2019 for the camera system and all other infrastructure throughout the institution. Below is the email sent to all institutions for he Northeast Regional Facilities Administrator.",
+          "low_text": false
+        },
+        {
+          "id": "EFTA00064578:v4:p3:e5",
+          "page": 3,
+          "quote": "10/5/2021 8:08 AM > » Thank you very much. Per our telephone conversation, was the camera system that was already on site and installed the week ending August 16, 2019, ever scheduled to be installed prior to August 10, 2019? If so, EFTA00064580",
+          "low_text": false
+        },
+        {
+          "id": "EFTA00064578:v4:p4:e1",
+          "page": 4,
+          "quote": "when was it scheduled to be installed and can you please provide documentation (i.e. emails or other documents) supporting the date(s)? If not, why was it not scheduled to be installed prior to August 10, 2019? Thanks again for all of your assistance with this matter.",
+          "low_text": false
+        },
+        {
+          "id": "EFTA00064578:v4:p4:e2",
+          "page": 4,
+          "quote": "U.S. Department of Justice OIG Boston Area Office *Please note the above phone number change From: Sent: Tuesday, October 5, 2021 7:44 AM To: .(OIG) Subject: RE: Camera Documentation Good morning The documentation that I submitted to you in a previous email was for the purchase of the camera system that was installed August 2019. After speaking to the distributor as per our conversation regarding the camera system, It was also was the same system that was installed the week of August 16, 2019.",
+          "low_text": false
+        },
+        {
+          "id": "EFTA00064578:v4:p5:e1",
+          "page": 5,
+          "quote": "I didn't want to leave you hanging so this is what we know so far: It appears that FedEx must recycle tracking numbers. The order was placed on 9/27/2018 from SigNet to Qognify/Nice and the original PO shows it was shipped directly to the site MCC New York. It shows that it was scheduled to ship on 9/30/2018 from Qognify.",
+          "low_text": false
+        },
+        {
+          "id": "EFTA00064578:v4:p5:e2",
+          "page": 5,
+          "quote": "We currently don't have the tracking that shows when you exactly received it but best guess is 7 to 14 days which would put it on your dock around October 14th 2018 and it was installed the week of August 16th 2019. We will continue to try and find the tracking information for when it actually hit your dock. Let me know if you need anything else.",
+          "low_text": false
+        }
+      ],
+      "assessment": {
+        "verdict": "Pass for this focused date-role and delay-inference question.",
+        "source_excerpts_checked": 7,
+        "correct_header_for_2021_reply": true,
+        "preserves_estimated_receipt": true,
+        "distinguishes_start_from_installation": true,
+        "does_not_turn_question_into_proof": true,
+        "scope": "Document-grounded interpretation only,not independent verification of historical events or general model accuracy."
+      },
+      "provenance": "User-reported answer. Seven displayed excerpt references matched current server catalog/page mappings. No provider request logs or usage metadata collected."
     }
   ],
-  "remaining": "Two early checks passed; one multi-page attempt was blocked, its retry and a delay follow-up had framing or citation issues. Version4 prepares sentence-aware excerpts, reference deduplication and stricter per-claim citation instructions. Live citation correctness remains unproven; no aggregate accuracy claim."
+  "remaining": "The version4 delay retry passes its focused checks. Earlier blocked/partial results remain in history. Broader planned cases, adversarial behavior and cross-document scope remain unevaluated; no aggregate accuracy or collection-wide capability claim."
 }
