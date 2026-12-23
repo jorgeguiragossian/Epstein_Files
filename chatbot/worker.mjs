@@ -1,4 +1,5 @@
 import SOURCE from './source.json' with {type:'json'};
+import {handleSearchTrial} from './search-trial.mjs';
 
 const MODEL='gpt-6-luna';
 const LIMITS={bodyBytes:4096,questionChars:1000,outputTokens:1600};
@@ -59,6 +60,13 @@ async function tokenMatches(given,expected){
   const enc=new TextEncoder();const hashes=await Promise.all([given,expected].map(s=>crypto.subtle.digest('SHA-256',enc.encode(s))));
   const a=new Uint8Array(hashes[0]),b=new Uint8Array(hashes[1]);let diff=0;for(let i=0;i<a.length;i++)diff|=a[i]^b[i];return diff===0;
 }
+async function authenticate(request,env){
+  const origin=request.headers.get('Origin');if(origin&&origin!==new URL(request.url).origin)return error('This testing interface accepts same-origin requests only.',403);
+  if(!configuration(env).ready)return json({error:'Prototype is locked until its secrets are configured. Open /health to identify the setting that needs attention.',configuration:configuration(env)},503);
+  const auth=request.headers.get('Authorization')||'';
+  if(auth.length>300||!auth.startsWith('Bearer ')||!await tokenMatches(auth.slice(7),env.CHAT_TEST_TOKEN))return error('Enter the prototype test password, not the OpenAI API key.',401);
+  return null;
+}
 async function boundedJSON(request){
   const reader=request.body?.getReader();if(!reader)throw new Error('body');
   let bytes=0;const chunks=[];
@@ -89,16 +97,14 @@ export function validateAnswer(answer,source=SOURCE){
 export function createHandler({fetchImpl=(...args)=>fetch(...args)}={}){
   return async function handle(request,env={}){
     const url=new URL(request.url);
-    if(request.method==='GET'&&url.pathname==='/health')return json({ok:true,scope:'single-document prototype',authentication:'required for questions',configuration:configuration(env),diagnostic_version:4,evidence_mode:'server-owned-excerpts',excerpt_version:4});
+    if(url.pathname==='/trial'||url.pathname.startsWith('/api/trial/'))return handleSearchTrial(request,env,{fetchImpl,authenticate,readJSON:boundedJSON});
+    if(request.method==='GET'&&url.pathname==='/health')return json({ok:true,scope:'single-document prototype',authentication:'required for questions',configuration:configuration(env),diagnostic_version:5,evidence_mode:'server-owned-excerpts',excerpt_version:4,trial_search_configured:typeof env.CHAT_VECTOR_STORE_ID==='string'&&/^vs_[A-Za-z0-9_-]{6,100}$/.test(env.CHAT_VECTOR_STORE_ID)});
     if(request.method==='GET'&&url.pathname==='/'){
       const nonce=crypto.randomUUID();return new Response(pageHTML(nonce),{headers:headers({'Content-Type':'text/html; charset=utf-8','Content-Security-Policy':`default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'`})});
     }
     if(url.pathname!=='/api/ask')return error('Not found.',404);
     if(request.method!=='POST')return error('Use POST for questions.',405);
-    const origin=request.headers.get('Origin');if(origin&&origin!==url.origin)return error('This testing interface accepts same-origin requests only.',403);
-    if(!configuration(env).ready)return json({error:'Prototype is locked until its secrets are configured. Open /health to identify the setting that needs attention.',configuration:configuration(env)},503);
-    const auth=request.headers.get('Authorization')||'';
-    if(auth.length>300||!auth.startsWith('Bearer ')||!await tokenMatches(auth.slice(7),env.CHAT_TEST_TOKEN))return error('Enter the prototype test password, not the OpenAI API key.',401);
+    const blocked=await authenticate(request,env);if(blocked)return blocked;
     if(!/^application\/json(?:\s*;|$)/i.test(request.headers.get('Content-Type')||''))return error('Send JSON.',415);
     let body;try{body=await boundedJSON(request);}catch{return error('Invalid JSON or request larger than 4 KB.',400);}
     if(!body||Array.isArray(body)||Object.keys(body).some(k=>!['document_id','question'].includes(k))||body.document_id!==SOURCE.id||typeof body.question!=='string'||!body.question.trim()||body.question.length>LIMITS.questionChars)return error('Choose the prototype document and ask a question of 1–1000 characters.',400);

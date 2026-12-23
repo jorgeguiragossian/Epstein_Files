@@ -1,5 +1,11 @@
 # Ask this document: private prototype
 
+## Prepared collection-search trial
+
+The next version is prepared locally, with deployment still pending. See [the hosted-search setup guide](../docs/chatbot-hosted-search-trial.md). Its ZIP contains 21 native-text page files from four PDFs, within a five-document cohort; the image-only fifth PDF remains a metadata control. This is not a full collection upload.
+
+The separate `/trial` screen checks hosted retrieval and page citations before adding generated answers. It uses the existing test password and a server-configured `CHAT_VECTOR_STORE_ID`. The current live Worker remains version 4; the prepared build reports diagnostic version 5 while retaining excerpt version 4. All 29 offline JavaScript tests passed using mocks. No hosted index, provider upload or live retrieval test has been performed by the assistant.
+
 User reports code deployed; public page and health verified. Diagnostic version2 now reports all configuration flags true. An unauthenticated question returns401 as expected; the user has now supplied the first live answer. Live evaluation records include successful supported/unsupported checks and a version4 date-role retry, along with the earlier blocked/partial results. Broader evaluation remains pending; see live-evaluation-results.json. The existing GitHub Pages viewer is unchanged. The user created an OpenAI project with a small enforced budget, created an expiring API key, deployed the placeholder Worker below, and reports saving `OPENAI_API_KEY` as its Cloudflare secret. The user also reports saving CHAT_TEST_TOKEN. Secret contents and validity have not been inspected.
 
 Worker: https://epstein-files-chat.jorgeguiragossian.workers.dev/

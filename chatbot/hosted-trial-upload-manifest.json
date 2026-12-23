@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "source_bundle_sha256": "626071af0d326f0316de577e8360f5ea5c5335d61533419b9f26448ecba66bd2",
+  "files": [
+    {
+      "filename": "EFTA00009658-p0001-efde037dba60.txt",
+      "bytes": 1369,
+      "file_sha256": "efde037dba600965605f400961009c13a02f097b22790e170d74ca972dfeae8b",
+      "document_id": "EFTA00009658",
+      "pdf_page": 1
+    },
+    {
+      "filename": "EFTA00009658-p0002-d953ad80a115.txt",
+      "bytes": 1500,
+      "file_sha256": "d953ad80a1159ba4bcc523944c238dd930f54ce48daed33fccd779a9cfdb0d90",
+      "document_id": "EFTA00009658",
+      "pdf_page": 2
+    },
+    {
+      "filename": "EFTA00009658-p0003-f34b0f435873.txt",
+      "bytes": 1321,
+      "file_sha256": "f34b0f435873a5d737b512c0a7fc50b6daa013ae3a2c54c39d0ecd14be9ec51a",
+      "document_id": "EFTA00009658",
+      "pdf_page": 3
+    },
+    {
+      "filename": "EFTA00009658-p0004-f0e1e45aade7.txt",
+      "bytes": 1504,
+      "file_sha256": "f0e1e45aade7a5271045d5aabb4effa21c82ffa9dd4f4100ec6ccdb37ea22f0a",
+      "document_id": "EFTA00009658",
+      "pdf_page": 4
+    },
+    {
+      "filename": "EFTA00009658-p0005-b8342e330cfa.txt",
+      "bytes": 797,
+      "file_sha256": "b8342e330cfa4658964d02006f164848332db983eebc44fd8e51e84d1627a6e3",
+      "document_id": "EFTA00009658",
+      "pdf_page": 5
+    },
+    {
+      "filename": "EFTA00064578-p0001-56be1b3a0e28.txt",
+      "bytes": 1692,
+      "file_sha256": "56be1b3a0e280aba257efa70a39e0224c8391ed69a4ab1d70cb46bc5a7809d8f",
+      "document_id": "EFTA00064578",
+      "pdf_page": 1
+    },
+    {
+      "filename": "EFTA00064578-p0002-22dea0d96453.txt",
+      "bytes": 1723,
+      "file_sha256": "22dea0d96453b965d6bd6976e908b2a10d1e6938c8723ee5bfec7e8ae18cd8b8",
+      "document_id": "EFTA00064578",
+      "pdf_page": 2
+    },
+    {
+      "filename": "EFTA00064578-p0003-72e9cc75c5b5.txt",
+      "bytes": 1802,
+      "file_sha256": "72e9cc75c5b5032678907033337ac8f1f3e03ec775809de278fd9843497bad88",
+      "document_id": "EFTA00064578",
+      "pdf_page": 3
+    },
+    {
+      "filename": "EFTA00064578-p0004-8441c0f5f760.txt",
+      "bytes": 1620,
+      "file_sha256": "8441c0f5f76064bdb2b9ae37e5dbe0e6f48113ee07fca0a9c3122f9abbd3551e",
+      "document_id": "EFTA00064578",
+      "pdf_page": 4
+    },
+    {
+      "filename": "EFTA00064578-p0005-a841ad210e3b.txt",
+      "bytes": 2064,
+      "file_sha256": "a841ad210e3b6d6189025c68126ad2aa1f99e65f16f5f1a22af07f17ef592c00",
+      "document_id": "EFTA00064578",
+      "pdf_page": 5
+    },
+    {
+      "filename": "EFTA01263093-p0001-d5b4ffc292d0.txt",
+      "bytes": 2712,
+      "file_sha256": "d5b4ffc292d00b4aa991e2ac3160f15818acb050885c9a7216434029bdd2c1d4",
+      "document_id": "EFTA01263093",
+      "pdf_page": 1
+    },
+    {
+      "filename": "EFTA01263093-p0002-be0e09b74c06.txt",
+      "bytes": 561,
+      "file_sha256": "be0e09b74c0631280e739ab0116ecab98ccd3c1a817bacd8a925d9555b91f552",
+      "document_id": "EFTA01263093",
+      "pdf_page": 2
+    },
+    {
+      "filename": "EFTA01263093-p0003-bd277ee14345.txt",
+      "bytes": 2372,
+      "file_sha256": "bd277ee143455379ab349b3018948c7ae2c81725c56d99013e4311ebd16a1030",
+      "document_id": "EFTA01263093",
+      "pdf_page": 3
+    },
+    {
+      "filename": "EFTA01263093-p0004-052a9e58d80d.txt",
+      "bytes": 2537,
+      "file_sha256": "052a9e58d80db94af8816d4811f60d8cfa870482bfc493f67023d36d05224a2a",
+      "document_id": "EFTA01263093",
+      "pdf_page": 4
+    },
+    {
+      "filename": "EFTA01263093-p0005-a607c43794c9.txt",
+      "bytes": 2426,
+      "file_sha256": "a607c43794c9adde9ce10718cc87e55875c3e1cab818e66140cd4167f84a5810",
+      "document_id": "EFTA01263093",
+      "pdf_page": 5
+    },
+    {
+      "filename": "EFTA01263093-p0006-94180361ca66.txt",
+      "bytes": 2723,
+      "file_sha256": "94180361ca664ca42333e7591184b6ceafc1db7275899ce4a3da158f181f2247",
+      "document_id": "EFTA01263093",
+      "pdf_page": 6
+    },
+    {
+      "filename": "EFTA01263093-p0007-84199b6a1b71.txt",
+      "bytes": 2218,
+      "file_sha256": "84199b6a1b719417f0eda2e71630794f430726bc6e3c7e8061a868526755582d",
+      "document_id": "EFTA01263093",
+      "pdf_page": 7
+    },
+    {
+      "filename": "EFTA01263093-p0008-fb4a716a817c.txt",
+      "bytes": 2487,
+      "file_sha256": "fb4a716a817c24233f859f1c10437e0e09d065fdef2f644a509bf3a505c5b7de",
+      "document_id": "EFTA01263093",
+      "pdf_page": 8
+    },
+    {
+      "filename": "EFTA01263093-p0009-2510f960eb1c.txt",
+      "bytes": 1333,
+      "file_sha256": "2510f960eb1cea731eed8153614ba40c0f4f2fddbc9ddab59979bb76686b7d78",
+      "document_id": "EFTA01263093",
+      "pdf_page": 9
+    },
+    {
+      "filename": "EFTA01280951-p0001-3bc88b958dbe.txt",
+      "bytes": 2055,
+      "file_sha256": "3bc88b958dbea8a8f325aa03e9970ce4df89db1c3e68b6467f5917131b401e4f",
+      "document_id": "EFTA01280951",
+      "pdf_page": 1
+    },
+    {
+      "filename": "EFTA01280951-p0002-4353f8d8b533.txt",
+      "bytes": 488,
+      "file_sha256": "4353f8d8b53317ed7efa705ba246b5b8dd24732834ff90166ceef3065f05f6c4",
+      "document_id": "EFTA01280951",
+      "pdf_page": 2
+    }
+  ],
+  "file_count": 21,
+  "native_text_bytes": 37304,
+  "zip_bytes": 19480,
+  "zip_sha256": "89e0d34048d6b64ae1e337f0c2353ba9ea06aa19e86fd56fc2d0ec0e337ab006",
+  "upload_scope": "Already public native text only; no original PDFs, private OCR, secrets or editorial annotations in uploaded text files.",
+  "provider_state": "Not uploaded. No hosted index or paid request created by this builder.",
+  "retention": "Set store expiry if available; delete trial store and uploaded Files after testing. Store deletion/expiry alone does not promise deletion of underlying Files."
+}
