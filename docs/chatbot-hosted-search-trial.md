@@ -10,6 +10,8 @@ Sources: EFTA00064578 email5pages, EFTA00009658 protective order5pages, EFTA0128
 
 ## User setup
 
+User supplied store ID: `vs_6b2b210294648191a175217e8497d4a8`. This is a resource identifier, not a secret. Upload completion, file mapping, expiration policy and API-key access remain unverified. Next: set this value as the Worker's plain `CHAT_VECTOR_STORE_ID` variable, deploy the prepared version 5 artifact, then run the protected mapping check.
+
 1. Extract the ZIP locally. The folder should contain21`.txt` files; do not edit them.
 2. In OpenAI Platform, select the same **Epstein Files Viewer** project as the Worker's API key. Open **Storage → Vector stores** and create a dedicated store named **Epstein Chat Search Trial**.
 3. Upload only these21text files and wait until all21are indexed/completed. Do not reuse an unrelated store or upload duplicates.
